@@ -9,7 +9,7 @@
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
-    "test": "node --test tests/unit/",
+    "test": "node --test \"tests/unit/**/*.test.mjs\"",
     "test:e2e": "node tests/e2e/run-e2e.mjs",
     "test:backend": "cd backend && .venv/bin/python -m pytest -q",
     "test:eval-py": "evaluation/.venv/bin/python -I -B -m unittest discover -s evaluation/lib -t evaluation -p \"test_*.py\"",
