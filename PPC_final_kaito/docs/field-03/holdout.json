@@ -1,0 +1,10 @@
+{
+  "sourceSHA256": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+  "latestMonth": "11511",
+  "n": 105977,
+  "indexed": 105977,
+  "warnings": 105977,
+  "holdout": 8361,
+  "holdoutGroups": 6158,
+  "unknownWarnings": 0
+}

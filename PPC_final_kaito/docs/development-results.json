@@ -1,0 +1,509 @@
+{
+  "description": "Offline feature inputs. Ages simulated. Not a live product benchmark.",
+  "indexSHA256": "1f1aae48b77104bcafaec7734a65974e5b0387779a221e4402d04355cb082b35",
+  "threshold": 70,
+  "summary": [
+    {
+      "name": "165",
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "recall": 0,
+      "falsePositiveRate": 0,
+      "precision": null,
+      "f1": 0,
+      "missed": [
+        "bank-1",
+        "bank-2",
+        "bank-3",
+        "shop-1",
+        "shop-2",
+        "shop-3",
+        "invest-1",
+        "invest-2",
+        "invest-3",
+        "parcel-1",
+        "parcel-2",
+        "parcel-3"
+      ],
+      "falseAlerts": []
+    },
+    {
+      "name": "+ brand",
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "recall": 0,
+      "falsePositiveRate": 0,
+      "precision": null,
+      "f1": 0,
+      "missed": [
+        "bank-1",
+        "bank-2",
+        "bank-3",
+        "shop-1",
+        "shop-2",
+        "shop-3",
+        "invest-1",
+        "invest-2",
+        "invest-3",
+        "parcel-1",
+        "parcel-2",
+        "parcel-3"
+      ],
+      "falseAlerts": []
+    },
+    {
+      "name": "+ text",
+      "tp": 3,
+      "fp": 0,
+      "tn": 12,
+      "fn": 9,
+      "recall": 0.25,
+      "falsePositiveRate": 0,
+      "precision": 1,
+      "f1": 0.4,
+      "missed": [
+        "bank-1",
+        "bank-2",
+        "bank-3",
+        "shop-2",
+        "shop-3",
+        "invest-2",
+        "parcel-1",
+        "parcel-2",
+        "parcel-3"
+      ],
+      "falseAlerts": []
+    },
+    {
+      "name": "+ forms",
+      "tp": 5,
+      "fp": 0,
+      "tn": 12,
+      "fn": 7,
+      "recall": 0.4167,
+      "falsePositiveRate": 0,
+      "precision": 1,
+      "f1": 0.5882,
+      "missed": [
+        "bank-1",
+        "bank-3",
+        "shop-2",
+        "shop-3",
+        "invest-2",
+        "parcel-2",
+        "parcel-3"
+      ],
+      "falseAlerts": []
+    },
+    {
+      "name": "+ simulated age",
+      "tp": 9,
+      "fp": 0,
+      "tn": 12,
+      "fn": 3,
+      "recall": 0.75,
+      "falsePositiveRate": 0,
+      "precision": 1,
+      "f1": 0.8571,
+      "missed": [
+        "bank-3",
+        "shop-3",
+        "parcel-3"
+      ],
+      "falseAlerts": []
+    }
+  ],
+  "rows": [
+    {
+      "id": "bank-1",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        35,
+        35,
+        55,
+        70
+      ],
+      "reasons": [
+        "brand",
+        "password",
+        "recent"
+      ]
+    },
+    {
+      "id": "bank-2",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        35,
+        35,
+        70,
+        70
+      ],
+      "reasons": [
+        "brand",
+        "password",
+        "otp"
+      ]
+    },
+    {
+      "id": "bank-3",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        35,
+        35,
+        55,
+        55
+      ],
+      "reasons": [
+        "brand",
+        "password"
+      ]
+    },
+    {
+      "id": "shop-1",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        35,
+        85,
+        85,
+        85
+      ],
+      "reasons": [
+        "brand",
+        "private",
+        "urgency"
+      ]
+    },
+    {
+      "id": "shop-2",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        35,
+        45,
+        60,
+        75
+      ],
+      "reasons": [
+        "brand",
+        "card",
+        "urgency",
+        "recent"
+      ]
+    },
+    {
+      "id": "shop-3",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        50,
+        50,
+        65
+      ],
+      "reasons": [
+        "private",
+        "urgency",
+        "recent"
+      ]
+    },
+    {
+      "id": "invest-1",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        90,
+        90,
+        90
+      ],
+      "reasons": [
+        "returns",
+        "group",
+        "payment"
+      ]
+    },
+    {
+      "id": "invest-2",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        60,
+        60,
+        75
+      ],
+      "reasons": [
+        "returns",
+        "group",
+        "recent"
+      ]
+    },
+    {
+      "id": "invest-3",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        70,
+        70,
+        70
+      ],
+      "reasons": [
+        "returns",
+        "payment"
+      ]
+    },
+    {
+      "id": "parcel-1",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        35,
+        55,
+        70,
+        70
+      ],
+      "reasons": [
+        "brand",
+        "card",
+        "delivery"
+      ]
+    },
+    {
+      "id": "parcel-2",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        35,
+        55,
+        55,
+        70
+      ],
+      "reasons": [
+        "brand",
+        "delivery",
+        "recent"
+      ]
+    },
+    {
+      "id": "parcel-3",
+      "risk": true,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        30,
+        45,
+        45
+      ],
+      "reasons": [
+        "card",
+        "delivery",
+        "urgency"
+      ]
+    },
+    {
+      "id": "normal-1",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        0,
+        35,
+        35
+      ],
+      "reasons": [
+        "password",
+        "otp"
+      ]
+    },
+    {
+      "id": "normal-2",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        0,
+        20,
+        20
+      ],
+      "reasons": [
+        "password"
+      ]
+    },
+    {
+      "id": "normal-3",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        0,
+        35,
+        35
+      ],
+      "reasons": [
+        "password",
+        "otp"
+      ]
+    },
+    {
+      "id": "normal-4",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        30,
+        45,
+        45
+      ],
+      "reasons": [
+        "card",
+        "payment",
+        "urgency"
+      ]
+    },
+    {
+      "id": "normal-5",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        20,
+        35,
+        35
+      ],
+      "reasons": [
+        "card",
+        "payment"
+      ]
+    },
+    {
+      "id": "normal-6",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        30,
+        45,
+        45
+      ],
+      "reasons": [
+        "card",
+        "payment",
+        "urgency"
+      ]
+    },
+    {
+      "id": "normal-7",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reasons": []
+    },
+    {
+      "id": "normal-8",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        20,
+        20,
+        20
+      ],
+      "reasons": [
+        "group"
+      ]
+    },
+    {
+      "id": "normal-9",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reasons": []
+    },
+    {
+      "id": "normal-10",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reasons": []
+    },
+    {
+      "id": "normal-11",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        20,
+        35,
+        50
+      ],
+      "reasons": [
+        "card",
+        "delivery",
+        "recent"
+      ]
+    },
+    {
+      "id": "normal-12",
+      "risk": false,
+      "listed": false,
+      "scores": [
+        0,
+        0,
+        30,
+        30,
+        30
+      ],
+      "reasons": [
+        "group",
+        "urgency"
+      ]
+    }
+  ]
+}

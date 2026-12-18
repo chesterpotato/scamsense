@@ -1,0 +1,134 @@
+{
+  "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+  "chrome": "160.0.8195.19",
+  "attempted": 94,
+  "errors": [
+    [
+      "https://www.businessweekly.com.tw/",
+      "page.goto: Timeout 15500ms exceeded."
+    ]
+  ],
+  "full": [
+    {
+      "n": 94,
+      "hosts": 88,
+      "red": 1,
+      "review": 6,
+      "links": 2433,
+      "redLinks": 0,
+      "reviewLinks": 5
+    },
+    {
+      "n": 94,
+      "hosts": 88,
+      "red": 0,
+      "review": 7,
+      "links": 2461,
+      "redLinks": 0,
+      "reviewLinks": 9
+    },
+    {
+      "n": 93,
+      "hosts": 87,
+      "red": 0,
+      "review": 6,
+      "links": 2450,
+      "redLinks": 0,
+      "reviewLinks": 5
+    }
+  ],
+  "paired": [
+    {
+      "n": 93,
+      "hosts": 87,
+      "red": 1,
+      "review": 6,
+      "links": 2428,
+      "redLinks": 0,
+      "reviewLinks": 5
+    },
+    {
+      "n": 93,
+      "hosts": 87,
+      "red": 0,
+      "review": 7,
+      "links": 2456,
+      "redLinks": 0,
+      "reviewLinks": 9
+    },
+    {
+      "n": 93,
+      "hosts": 87,
+      "red": 0,
+      "review": 6,
+      "links": 2450,
+      "redLinks": 0,
+      "reviewLinks": 5
+    }
+  ],
+  "byCategory": {
+    "金融": {
+      "n": 15,
+      "hosts": 15,
+      "red": 0,
+      "review": 0,
+      "links": 379,
+      "redLinks": 0,
+      "reviewLinks": 3
+    },
+    "購物與物流": {
+      "n": 13,
+      "hosts": 13,
+      "red": 0,
+      "review": 0,
+      "links": 377,
+      "redLinks": 0,
+      "reviewLinks": 0
+    },
+    "政府與公共服務": {
+      "n": 19,
+      "hosts": 19,
+      "red": 0,
+      "review": 0,
+      "links": 446,
+      "redLinks": 0,
+      "reviewLinks": 0
+    },
+    "大學": {
+      "n": 14,
+      "hosts": 14,
+      "red": 0,
+      "review": 0,
+      "links": 460,
+      "redLinks": 0,
+      "reviewLinks": 0
+    },
+    "新聞與資訊": {
+      "n": 9,
+      "hosts": 9,
+      "red": 0,
+      "review": 0,
+      "links": 395,
+      "redLinks": 0,
+      "reviewLinks": 0
+    },
+    "常用服務與登入": {
+      "n": 13,
+      "hosts": 13,
+      "red": 0,
+      "review": 0,
+      "links": 210,
+      "redLinks": 0,
+      "reviewLinks": 0
+    },
+    "防詐宣導": {
+      "n": 10,
+      "hosts": 6,
+      "red": 0,
+      "review": 6,
+      "links": 183,
+      "redLinks": 0,
+      "reviewLinks": 2
+    }
+  }
+}

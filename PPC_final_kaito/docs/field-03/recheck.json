@@ -1,0 +1,167 @@
+[
+  {
+    "category": "金融",
+    "url": "https://www.fubon.com/banking/",
+    "measured": "2026-12-18T15:52:06.284Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.fubon.com/banking/personal/",
+    "title": "個人金融-台北富邦銀行",
+    "chars": 1360,
+    "score": 0,
+    "reasons": [],
+    "ms": 9.6,
+    "links": {
+      "total": 51,
+      "high": 0,
+      "review": 2,
+      "same": 38,
+      "sameHigh": 0,
+      "sameReview": 2,
+      "marked": [
+        {
+          "host": "www.fubon.com",
+          "level": "review"
+        },
+        {
+          "host": "www.fubon.com",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "www.fubon.com",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      },
+      {
+        "host": "www.fubon.com",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      }
+    ],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://whoscall.com/zh-hant/blog/articles/1333-whoscall-taishin-expose-common-financial-scams",
+    "measured": "2026-12-18T15:52:06.290Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://whoscall.com/zh-hant/blog/articles/1333-whoscall-taishin-expose-common-financial-scams",
+    "title": "【Whoscall X 台新 】拆穿常見金融詐騙劇本，要求設定「約定帳戶」要小心 | Whoscall 專欄",
+    "chars": 4369,
+    "score": 40,
+    "reasons": [
+      "returns"
+    ],
+    "ms": 10,
+    "links": {
+      "total": 26,
+      "high": 0,
+      "review": 1,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "tw.news.yahoo.com",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "tw.news.yahoo.com",
+        "level": "review",
+        "codes": [
+          "brand"
+        ]
+      }
+    ],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.esunbank.com/",
+    "measured": "2026-12-18T15:52:06.278Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.esunbank.com/zh-tw/personal",
+    "title": "個人金融 - 玉山銀行",
+    "chars": 1963,
+    "score": 0,
+    "reasons": [],
+    "ms": 28.8,
+    "links": {
+      "total": 26,
+      "high": 0,
+      "review": 1,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "efingo.bank",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "efingo.bank",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      }
+    ],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://www.esunbank.com/zh-tw/about/announcement/anti-fraud",
+    "measured": "2026-12-18T15:52:11.591Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.esunbank.com/zh-tw/about/announcement/anti-fraud",
+    "title": "防範詐騙專區 - 玉山銀行",
+    "chars": 6313,
+    "score": 70,
+    "reasons": [
+      "returns",
+      "payment"
+    ],
+    "ms": 83.7,
+    "links": {
+      "total": 21,
+      "high": 0,
+      "review": 1,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "efingo.bank",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "efingo.bank",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      }
+    ],
+    "modalVisible": true,
+    "chrome": "160.0.8195.19"
+  }
+]

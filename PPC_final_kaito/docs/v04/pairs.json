@@ -1,0 +1,204 @@
+[
+  {
+    "key": "tw-seller-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-seller-risk",
+    "score": 90,
+    "level": "high",
+    "reasons": [
+      "seller",
+      "payment"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-installment-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-installment-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "installment"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-withdraw-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-withdraw-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "withdraw"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-job-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-job-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "job"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-authority-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-authority-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "authority"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-loan-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-loan-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "loan"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-impersonation-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-impersonation-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "impersonation"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-romance-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-romance-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "romance"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-benefit-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-benefit-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "benefit",
+      "secretRequest"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-toll-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-toll-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "toll",
+      "secretRequest"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-points-normal",
+    "score": 0,
+    "level": "low",
+    "reasons": [],
+    "open": false
+  },
+  {
+    "key": "tw-points-risk",
+    "score": 70,
+    "level": "high",
+    "reasons": [
+      "points",
+      "secretRequest"
+    ],
+    "open": true
+  },
+  {
+    "key": "tw-parcelData-normal",
+    "score": 35,
+    "level": "review",
+    "reasons": [
+      "card",
+      "delivery"
+    ],
+    "open": false
+  },
+  {
+    "key": "tw-parcelData-risk",
+    "score": 80,
+    "level": "high",
+    "reasons": [
+      "card",
+      "parcelData",
+      "delivery",
+      "urgency"
+    ],
+    "open": true
+  }
+]

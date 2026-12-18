@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "source": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+  "sameIds": true,
+  "165": {
+    "n": 200,
+    "alerts": 200,
+    "withoutList": 0
+  },
+  "public": {
+    "n": 88,
+    "alerts": 0,
+    "withoutList": 0
+  }
+}

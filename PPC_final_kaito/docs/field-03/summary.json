@@ -1,0 +1,176 @@
+{
+  "all": {
+    "attempts": 127,
+    "valid": 94,
+    "high": 1,
+    "review": 6,
+    "link_total": 2433,
+    "link_high": 0,
+    "link_review": 5,
+    "link_same": 1744,
+    "link_sameReview": 2,
+    "link_sameHigh": 0
+  },
+  "groups": {
+    "金融": {
+      "attempts": 24,
+      "valid": 15,
+      "high": 0,
+      "review": 0,
+      "link_total": 376,
+      "link_high": 0,
+      "link_review": 3,
+      "link_same": 277,
+      "link_sameReview": 2,
+      "link_sameHigh": 0
+    },
+    "購物與物流": {
+      "attempts": 22,
+      "valid": 13,
+      "high": 0,
+      "review": 0,
+      "link_total": 377,
+      "link_high": 0,
+      "link_review": 0,
+      "link_same": 301,
+      "link_sameReview": 0,
+      "link_sameHigh": 0
+    },
+    "政府與公共服務": {
+      "attempts": 22,
+      "valid": 19,
+      "high": 0,
+      "review": 0,
+      "link_total": 442,
+      "link_high": 0,
+      "link_review": 0,
+      "link_same": 326,
+      "link_sameReview": 0,
+      "link_sameHigh": 0
+    },
+    "大學": {
+      "attempts": 14,
+      "valid": 14,
+      "high": 0,
+      "review": 0,
+      "link_total": 460,
+      "link_high": 0,
+      "link_review": 0,
+      "link_same": 249,
+      "link_sameReview": 0,
+      "link_sameHigh": 0
+    },
+    "新聞與資訊": {
+      "attempts": 15,
+      "valid": 10,
+      "high": 0,
+      "review": 0,
+      "link_total": 384,
+      "link_high": 0,
+      "link_review": 0,
+      "link_same": 245,
+      "link_sameReview": 0,
+      "link_sameHigh": 0
+    },
+    "常用服務與登入": {
+      "attempts": 20,
+      "valid": 13,
+      "high": 0,
+      "review": 0,
+      "link_total": 211,
+      "link_high": 0,
+      "link_review": 0,
+      "link_same": 189,
+      "link_sameReview": 0,
+      "link_sameHigh": 0
+    },
+    "防詐宣導": {
+      "attempts": 10,
+      "valid": 10,
+      "high": 1,
+      "review": 6,
+      "link_total": 183,
+      "link_high": 0,
+      "link_review": 2,
+      "link_same": 157,
+      "link_sameReview": 0,
+      "link_sameHigh": 0
+    }
+  },
+  "errors": {
+    "thin": 6,
+    "redirect": 4,
+    "page.goto: Timeout 15500ms exceeded.": 2,
+    "HTTP 403": 16,
+    "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR": 2,
+    "page.goto: net::ERR_NAME_NOT_RESOLVED": 1,
+    "page.goto: net::ERR_CONNECTION_RESET": 2
+  },
+  "distinctHosts": 88,
+  "archive": {
+    "phish": {
+      "rows": 550,
+      "hosts": 529,
+      "listed": 0,
+      "review": 0,
+      "high": 0,
+      "max": 20,
+      "password": 154
+    },
+    "phishContent": {
+      "rows": 494,
+      "hosts": 473,
+      "listed": 0,
+      "review": 0,
+      "high": 0,
+      "max": 20,
+      "password": 154
+    },
+    "phishZH": {
+      "rows": 16,
+      "hosts": 16,
+      "listed": 0,
+      "review": 0,
+      "high": 0,
+      "max": 20,
+      "password": 2
+    },
+    "benign": {
+      "rows": 2233,
+      "hosts": 1813,
+      "listed": 0,
+      "review": 0,
+      "high": 0,
+      "max": 20,
+      "password": 315
+    },
+    "benignContent": {
+      "rows": 2184,
+      "hosts": 1796,
+      "listed": 0,
+      "review": 0,
+      "high": 0,
+      "max": 20,
+      "password": 315
+    },
+    "benignZH": {
+      "rows": 3,
+      "hosts": 3,
+      "listed": 0,
+      "review": 0,
+      "high": 0,
+      "max": 20,
+      "password": 1
+    }
+  },
+  "known": {
+    "sourceSHA256": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+    "latestMonth": "11511",
+    "n": 105977,
+    "indexed": 105977,
+    "warnings": 105977,
+    "holdout": 8361,
+    "holdoutGroups": 6158,
+    "unknownWarnings": 0
+  }
+}

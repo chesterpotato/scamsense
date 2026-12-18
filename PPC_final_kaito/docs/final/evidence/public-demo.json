@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-18T21:23:23.763Z",
+  "version": "0.5.0",
+  "sites": {
+    "post": {
+      "url": "https://www.post.gov.tw/post/internet/Postal/",
+      "title": "中華郵政全球資訊網-郵務業務",
+      "score": 0,
+      "level": "low"
+    },
+    "esun": {
+      "url": "https://www.esunbank.com/zh-tw/personal",
+      "title": "個人金融 - 玉山銀行",
+      "score": 0,
+      "level": "low",
+      "rect": {
+        "x": 733.46875,
+        "y": 53,
+        "width": 128.53125,
+        "height": 49
+      },
+      "target": "efingo.bank"
+    }
+  },
+  "links": {
+    "0": {
+      "id": "link-mvdisg",
+      "cofactsId": "d6qchk5s0tos",
+      "listed": true,
+      "level": "high",
+      "rect": {
+        "x": 209,
+        "y": 257.28125,
+        "width": 213,
+        "height": 37
+      },
+      "stayed": true
+    },
+    "6": {
+      "id": "link-ctbc-spoof",
+      "cofactsId": "QLJm7ZkBFga8s_RazQO_",
+      "listed": false,
+      "level": "high",
+      "rect": {
+        "x": 209,
+        "y": 475.703125,
+        "width": 304.421875,
+        "height": 37
+      },
+      "stayed": true
+    }
+  },
+  "requests": 0,
+  "parcel": {
+    "id": "replay-post-parcel",
+    "cofactsId": "Ueygc5wBFWYyqTEo1w_T",
+    "listed": false,
+    "score": 100,
+    "level": "high",
+    "reasons": [
+      "brand",
+      "card",
+      "parcelData",
+      "delivery",
+      "urgency"
+    ]
+  },
+  "capture": "Chromium / ScamSense 0.5.0. Public site screenshots with restricted network. Reports and form reconstructed offline. Highlights, pointer, zoom and captions added during editing.",
+  "requestsScope": "Playwright request events targeting the two reported link hosts during the offline demonstration",
+  "mp4SHA256": "ed1347fca9e056054b4db527aad72bc11ecff16fdf40a8dbb37696c671f9685e"
+}

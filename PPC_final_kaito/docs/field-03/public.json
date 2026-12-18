@@ -1,0 +1,2554 @@
+[
+  {
+    "category": "金融",
+    "url": "https://www.esunbank.com/",
+    "measured": "2026-12-18T15:49:04.756Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.esunbank.com/zh-tw/personal",
+    "title": "個人金融 - 玉山銀行",
+    "chars": 1963,
+    "score": 0,
+    "reasons": [],
+    "ms": 28.6,
+    "links": {
+      "total": 26,
+      "high": 0,
+      "review": 1,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "efingo.bank",
+          "level": "review"
+        }
+      ]
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.ctbcbank.com/",
+    "measured": "2026-12-18T15:49:27.908Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 202,
+    "final": "https://www.ctbcbank.com/",
+    "title": "中國信託商業銀行 - 網路銀行",
+    "chars": 60,
+    "error": "thin",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.taishinbank.com.tw/",
+    "measured": "2026-12-18T15:49:27.941Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.taishinbank.com.tw/TSB/personal/",
+    "title": "個人金融 - 台新銀行",
+    "chars": 929,
+    "score": 0,
+    "reasons": [],
+    "ms": 11.2,
+    "links": {
+      "total": 19,
+      "high": 0,
+      "review": 0,
+      "same": 15,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.cathaybk.com.tw/",
+    "measured": "2026-12-18T15:49:27.942Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.cathay-cube.com.tw/cathaybk",
+    "error": "redirect",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.bot.com.tw/",
+    "measured": "2026-12-18T15:49:27.952Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.bot.com.tw/",
+    "title": "Challenge Validation",
+    "chars": 0,
+    "error": "thin",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.firstbank.com.tw/",
+    "measured": "2026-12-18T15:49:31.775Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.firstbank.com.tw/",
+    "title": "",
+    "chars": 196,
+    "error": "thin",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.landbank.com.tw/",
+    "measured": "2026-12-18T15:49:32.409Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.landbank.com.tw/",
+    "title": "臺灣土地銀行",
+    "chars": 1916,
+    "score": 0,
+    "reasons": [],
+    "ms": 85.6,
+    "links": {
+      "total": 27,
+      "high": 0,
+      "review": 0,
+      "same": 19,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.chb.com.tw/",
+    "measured": "2026-12-18T15:49:33.381Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "null/",
+    "error": "redirect",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.megabank.com.tw/",
+    "measured": "2026-12-18T15:49:34.392Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.megabank.com.tw/personal",
+    "title": "兆豐銀行",
+    "chars": 2230,
+    "score": 0,
+    "reasons": [],
+    "ms": 20.2,
+    "links": {
+      "total": 28,
+      "high": 0,
+      "review": 0,
+      "same": 24,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.tcb-bank.com.tw/",
+    "measured": "2026-12-18T15:49:34.937Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "error": "page.goto: Timeout 15500ms exceeded.",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.fubon.com/banking/",
+    "measured": "2026-12-18T15:49:35.015Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.fubon.com/banking/personal/",
+    "title": "個人金融-台北富邦銀行",
+    "chars": 1360,
+    "score": 0,
+    "reasons": [],
+    "ms": 17.2,
+    "links": {
+      "total": 51,
+      "high": 0,
+      "review": 2,
+      "same": 38,
+      "sameHigh": 0,
+      "sameReview": 2,
+      "marked": [
+        {
+          "host": "www.fubon.com",
+          "level": "review"
+        },
+        {
+          "host": "www.fubon.com",
+          "level": "review"
+        }
+      ]
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.sinopac.com/",
+    "measured": "2026-12-18T15:49:37.342Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.sinopac.com/",
+    "title": "永豐金控 SinoPac Holdings (2890)",
+    "chars": 545,
+    "score": 0,
+    "reasons": [],
+    "ms": 9.5,
+    "links": {
+      "total": 30,
+      "high": 0,
+      "review": 0,
+      "same": 21,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.ubot.com.tw/",
+    "measured": "2026-12-18T15:49:38.357Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ubot.com.tw/",
+    "title": "首頁 - 聯邦銀行",
+    "chars": 1310,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 2.2,
+    "links": {
+      "total": 17,
+      "high": 0,
+      "review": 0,
+      "same": 11,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.skbank.com.tw/",
+    "measured": "2026-12-18T15:49:39.895Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.skbank.com.tw/",
+    "title": "新光銀行-嶄新金融服務為您呈現-新光銀行",
+    "chars": 2474,
+    "score": 0,
+    "reasons": [],
+    "ms": 10.6,
+    "links": {
+      "total": 22,
+      "high": 0,
+      "review": 0,
+      "same": 15,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.hsbc.com.tw/",
+    "measured": "2026-12-18T15:49:40.769Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.hsbc.com.tw/",
+    "title": "滙豐(台灣) - 信用卡, 帳戶, 信用貸款, 保險,財富管理",
+    "chars": 1996,
+    "score": 0,
+    "reasons": [],
+    "ms": 9.6,
+    "links": {
+      "total": 12,
+      "high": 0,
+      "review": 0,
+      "same": 10,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.sc.com/tw/",
+    "measured": "2026-12-18T15:49:41.086Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.kgibank.com.tw/",
+    "measured": "2026-12-18T15:49:41.851Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.kgibank.com.tw/zh-tw/",
+    "title": "首頁 - 凱基銀行 KGI Bank",
+    "chars": 1495,
+    "score": 0,
+    "reasons": [],
+    "ms": 8.1,
+    "links": {
+      "total": 28,
+      "high": 0,
+      "review": 0,
+      "same": 22,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.dbs.com.tw/",
+    "measured": "2026-12-18T15:49:42.414Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.twse.com.tw/zh/",
+    "measured": "2026-12-18T15:49:43.030Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.twse.com.tw/zh/",
+    "title": "首頁 - TWSE 臺灣證券交易所",
+    "chars": 4879,
+    "score": 0,
+    "reasons": [],
+    "ms": 12.8,
+    "links": {
+      "total": 18,
+      "high": 0,
+      "review": 0,
+      "same": 13,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.tpex.org.tw/",
+    "measured": "2026-12-18T15:49:43.538Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.tpex.org.tw/zh-tw/index.html",
+    "title": "證券櫃檯買賣中心",
+    "chars": 2575,
+    "score": 0,
+    "reasons": [],
+    "ms": 4.6,
+    "links": {
+      "total": 11,
+      "high": 0,
+      "review": 0,
+      "same": 9,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.cbc.gov.tw/",
+    "measured": "2026-12-18T15:49:44.949Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.cbc.gov.tw/tw/mp-1.html",
+    "title": "中央銀行-中文版",
+    "chars": 2322,
+    "score": 0,
+    "reasons": [],
+    "ms": 6.7,
+    "links": {
+      "total": 37,
+      "high": 0,
+      "review": 0,
+      "same": 25,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.fsc.gov.tw/",
+    "measured": "2026-12-18T15:49:45.602Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.fsc.gov.tw/ch/index.jsp",
+    "title": "金融監督管理委員會全球資訊網",
+    "chars": 3282,
+    "score": 0,
+    "reasons": [],
+    "ms": 16.7,
+    "links": {
+      "total": 46,
+      "high": 0,
+      "review": 0,
+      "same": 34,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.tdcc.com.tw/",
+    "measured": "2026-12-18T15:49:46.236Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.tdcc.com.tw/portal/zh/",
+    "title": "TDCC 臺灣集中保管結算所",
+    "chars": 6376,
+    "score": 0,
+    "reasons": [],
+    "ms": 20,
+    "links": {
+      "total": 4,
+      "high": 0,
+      "review": 0,
+      "same": 3,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.taifex.com.tw/",
+    "measured": "2026-12-18T15:49:48.211Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "error": "page.goto: Timeout 15500ms exceeded.",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.momoshop.com.tw/",
+    "measured": "2026-12-18T15:49:04.761Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://24h.pchome.com.tw/",
+    "measured": "2026-12-18T15:49:48.460Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://24h.pchome.com.tw/",
+    "title": "PChome 24h購物 | 每天一起變更好",
+    "chars": 9813,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 3.7,
+    "links": {
+      "total": 50,
+      "high": 0,
+      "review": 0,
+      "same": 44,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.books.com.tw/",
+    "measured": "2026-12-18T15:49:50.583Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.etmall.com.tw/",
+    "measured": "2026-12-18T15:49:50.837Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.etmall.com.tw/",
+    "title": "ETMall東森購物網",
+    "chars": 1463,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 21.7,
+    "links": {
+      "total": 34,
+      "high": 0,
+      "review": 0,
+      "same": 22,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.ruten.com.tw/",
+    "measured": "2026-12-18T15:49:51.178Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ruten.com.tw/",
+    "title": "露天市集 | 全台最大的網路購物市集",
+    "chars": 788,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 3.5,
+    "links": {
+      "total": 37,
+      "high": 0,
+      "review": 0,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://tw.buy.yahoo.com/",
+    "measured": "2026-12-18T15:49:51.438Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://tw.buy.yahoo.com/",
+    "title": "Yahoo購物中心 - 最懂生活的人",
+    "chars": 5095,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 17.3,
+    "links": {
+      "total": 32,
+      "high": 0,
+      "review": 0,
+      "same": 27,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://shopee.tw/",
+    "measured": "2026-12-18T15:49:53.582Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://shopee.tw/",
+    "title": "蝦皮購物 | 花得更少買得更好",
+    "chars": 359,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 5.8,
+    "links": {
+      "total": 8,
+      "high": 0,
+      "review": 0,
+      "same": 6,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.eslite.com/",
+    "measured": "2026-12-18T15:49:53.973Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.pinkoi.com/",
+    "measured": "2026-12-18T15:49:54.266Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.pinkoi.com/",
+    "title": "Pinkoi | 亞洲跨境設計購物平台 | Design the way you are",
+    "chars": 631,
+    "score": 0,
+    "reasons": [],
+    "ms": 3.6,
+    "links": {
+      "total": 24,
+      "high": 0,
+      "review": 0,
+      "same": 24,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.costco.com.tw/",
+    "measured": "2026-12-18T15:49:54.573Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.costco.com.tw/maintenance/",
+    "title": "HTTP Status 404 – Not Found",
+    "chars": 22,
+    "error": "thin",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.ikea.com.tw/",
+    "measured": "2026-12-18T15:49:57.069Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.uniqlo.com/tw/",
+    "measured": "2026-12-18T15:49:57.620Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.uniqlo.com/tw/zh_TW/",
+    "title": "UNIQLO網路旗艦店 首頁 - UNIQLO台灣",
+    "chars": 742,
+    "score": 0,
+    "reasons": [],
+    "ms": 71.6,
+    "links": {
+      "total": 9,
+      "high": 0,
+      "review": 0,
+      "same": 9,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.decathlon.tw/",
+    "measured": "2026-12-18T15:49:57.868Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.decathlon.tw/",
+    "title": "首頁｜台灣迪卡儂 - 超過80種運動，萬件商品任你挑，想買就買，立即選購！",
+    "chars": 595,
+    "score": 0,
+    "reasons": [],
+    "ms": 23.5,
+    "links": {
+      "total": 29,
+      "high": 0,
+      "review": 0,
+      "same": 27,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.7-11.com.tw/",
+    "measured": "2026-12-18T15:50:00.298Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.7-11.com.tw/",
+    "title": "7-ELEVEN",
+    "chars": 396,
+    "score": 0,
+    "reasons": [],
+    "ms": 5,
+    "links": {
+      "total": 1,
+      "high": 0,
+      "review": 0,
+      "same": 1,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.family.com.tw/",
+    "measured": "2026-12-18T15:50:00.610Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.pxmart.com.tw/",
+    "measured": "2026-12-18T15:50:01.197Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.pxmart.com.tw/",
+    "title": "來全聯 方便又省錢",
+    "chars": 811,
+    "score": 0,
+    "reasons": [],
+    "ms": 17.1,
+    "links": {
+      "total": 70,
+      "high": 0,
+      "review": 0,
+      "same": 47,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.carrefour.com.tw/",
+    "measured": "2026-12-18T15:50:02.594Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.uni-prosperity.com.tw/",
+    "error": "redirect",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.post.gov.tw/post/internet/Postal/",
+    "measured": "2026-12-18T15:50:04.110Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.post.gov.tw/post/internet/Postal/",
+    "title": "中華郵政全球資訊網-郵務業務",
+    "chars": 951,
+    "score": 0,
+    "reasons": [],
+    "ms": 18.9,
+    "links": {
+      "total": 63,
+      "high": 0,
+      "review": 0,
+      "same": 53,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.t-cat.com.tw/",
+    "measured": "2026-12-18T15:50:04.123Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.t-cat.com.tw/",
+    "title": "黑貓宅急便",
+    "chars": 804,
+    "score": 0,
+    "reasons": [],
+    "ms": 8.1,
+    "links": {
+      "total": 20,
+      "high": 0,
+      "review": 0,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.hct.com.tw/",
+    "measured": "2026-12-18T15:50:04.524Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.dhl.com/tw-zh/home.html",
+    "measured": "2026-12-18T15:50:05.909Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "購物與物流",
+    "url": "https://www.fedex.com/zh-tw/home.html",
+    "measured": "2026-12-18T15:50:06.476Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.fedex.com/zh-tw/home.html",
+    "title": "FedEx",
+    "chars": 265,
+    "score": 0,
+    "reasons": [],
+    "ms": 8.9,
+    "links": {
+      "total": 0,
+      "high": 0,
+      "review": 0,
+      "same": 0,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.gov.tw/",
+    "measured": "2026-12-18T15:49:04.767Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://data.gov.tw/",
+    "measured": "2026-12-18T15:50:06.722Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://data.gov.tw/",
+    "title": "首頁 ｜ 政府資料開放平臺",
+    "chars": 1117,
+    "score": 0,
+    "reasons": [],
+    "ms": 29.2,
+    "links": {
+      "total": 29,
+      "high": 0,
+      "review": 0,
+      "same": 26,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.npa.gov.tw/",
+    "measured": "2026-12-18T15:50:06.970Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.npa.gov.tw/ch/index",
+    "title": "內政部警政署全球資訊網",
+    "chars": 1725,
+    "score": 0,
+    "reasons": [],
+    "ms": 40.3,
+    "links": {
+      "total": 29,
+      "high": 0,
+      "review": 0,
+      "same": 17,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.moj.gov.tw/",
+    "measured": "2026-12-18T15:50:07.339Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.moj.gov.tw/",
+    "title": "法務部全球資訊網",
+    "chars": 1916,
+    "score": 0,
+    "reasons": [],
+    "ms": 18.4,
+    "links": {
+      "total": 24,
+      "high": 0,
+      "review": 0,
+      "same": 22,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.mof.gov.tw/",
+    "measured": "2026-12-18T15:50:09.022Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.mof.gov.tw/",
+    "title": "財政部全球資訊網",
+    "chars": 1967,
+    "score": 0,
+    "reasons": [],
+    "ms": 18,
+    "links": {
+      "total": 33,
+      "high": 0,
+      "review": 0,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.moi.gov.tw/",
+    "measured": "2026-12-18T15:50:09.583Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.moi.gov.tw/",
+    "title": "內政部全球資訊網-中文網",
+    "chars": 2834,
+    "score": 0,
+    "reasons": [],
+    "ms": 26,
+    "links": {
+      "total": 35,
+      "high": 0,
+      "review": 0,
+      "same": 25,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.mohw.gov.tw/",
+    "measured": "2026-12-18T15:50:10.141Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.mohw.gov.tw/mp-1.html",
+    "title": "衛生福利部",
+    "chars": 1516,
+    "score": 0,
+    "reasons": [],
+    "ms": 13.2,
+    "links": {
+      "total": 23,
+      "high": 0,
+      "review": 0,
+      "same": 15,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.nhi.gov.tw/",
+    "measured": "2026-12-18T15:50:11.281Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.bli.gov.tw/",
+    "measured": "2026-12-18T15:50:11.706Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.bli.gov.tw/",
+    "title": "勞動部勞工保險局全球資訊網",
+    "chars": 1178,
+    "score": 0,
+    "reasons": [],
+    "ms": 24.6,
+    "links": {
+      "total": 31,
+      "high": 0,
+      "review": 0,
+      "same": 30,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.cwa.gov.tw/",
+    "measured": "2026-12-18T15:50:11.924Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.cwa.gov.tw/V8/C/",
+    "title": "首頁 | 交通部中央氣象署",
+    "chars": 1190,
+    "score": 0,
+    "reasons": [],
+    "ms": 96.3,
+    "links": {
+      "total": 20,
+      "high": 0,
+      "review": 0,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.ey.gov.tw/",
+    "measured": "2026-12-18T15:50:12.399Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ey.gov.tw/Index",
+    "title": "行政院全球資訊網",
+    "chars": 1284,
+    "score": 0,
+    "reasons": [],
+    "ms": 12.6,
+    "links": {
+      "total": 10,
+      "high": 0,
+      "review": 0,
+      "same": 7,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.taipei/",
+    "measured": "2026-12-18T15:50:13.644Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "error": "page.goto: net::ERR_NAME_NOT_RESOLVED",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.ntpc.gov.tw/",
+    "measured": "2026-12-18T15:50:14.580Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ntpc.gov.tw/ch/index.jsp",
+    "title": "新北市政府",
+    "chars": 4839,
+    "score": 0,
+    "reasons": [],
+    "ms": 21.5,
+    "links": {
+      "total": 13,
+      "high": 0,
+      "review": 0,
+      "same": 9,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.taichung.gov.tw/",
+    "measured": "2026-12-18T15:50:14.590Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.taichung.gov.tw/",
+    "title": "臺中市政府全球資訊網",
+    "chars": 1440,
+    "score": 0,
+    "reasons": [],
+    "ms": 13.7,
+    "links": {
+      "total": 31,
+      "high": 0,
+      "review": 0,
+      "same": 21,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.tainan.gov.tw/",
+    "measured": "2026-12-18T15:50:16.036Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.tainan.gov.tw/",
+    "title": "臺南市政府全球資訊網",
+    "chars": 2533,
+    "score": 0,
+    "reasons": [],
+    "ms": 25.4,
+    "links": {
+      "total": 35,
+      "high": 0,
+      "review": 0,
+      "same": 24,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.kcg.gov.tw/",
+    "measured": "2026-12-18T15:50:16.563Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.kcg.gov.tw/Default.aspx",
+    "title": "高雄市政府全球資訊網",
+    "chars": 1748,
+    "score": 0,
+    "reasons": [],
+    "ms": 14.7,
+    "links": {
+      "total": 38,
+      "high": 0,
+      "review": 0,
+      "same": 34,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.thsrc.com.tw/",
+    "measured": "2026-12-18T15:50:17.171Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.thsrc.com.tw/",
+    "title": "台灣高鐵 | Taiwan High Speed Rail",
+    "chars": 2794,
+    "score": 0,
+    "reasons": [],
+    "ms": 31.5,
+    "links": {
+      "total": 17,
+      "high": 0,
+      "review": 0,
+      "same": 11,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.railway.gov.tw/",
+    "measured": "2026-12-18T15:50:17.491Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.railway.gov.tw/tra-tip-web/tip",
+    "title": "國營臺灣鐵路股份有限公司",
+    "chars": 5903,
+    "score": 0,
+    "reasons": [],
+    "ms": 18.4,
+    "links": {
+      "total": 0,
+      "high": 0,
+      "review": 0,
+      "same": 0,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.metro.taipei/",
+    "measured": "2026-12-18T15:50:19.432Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.metro.taipei/",
+    "title": "臺北大眾捷運股份有限公司",
+    "chars": 2858,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 18.8,
+    "links": {
+      "total": 32,
+      "high": 0,
+      "review": 0,
+      "same": 21,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.cht.com.tw/",
+    "measured": "2026-12-18T15:50:19.765Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.cht.com.tw/home/consumer",
+    "title": "中華電信首頁｜5G行動上網、HiNet光世代、Hami Video與精采生活+｜CHT.com.tw",
+    "chars": 1873,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 16.8,
+    "links": {
+      "total": 11,
+      "high": 0,
+      "review": 0,
+      "same": 8,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.taiwanmobile.com/",
+    "measured": "2026-12-18T15:50:19.944Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.taiwanmobile.com/",
+    "title": "台灣大哥大 | 給你美好數位生活的各種可能，大可飆速、大可響樂、大可回饋、大可永續，台灣大 大可能",
+    "chars": 1440,
+    "score": 0,
+    "reasons": [],
+    "ms": 4.7,
+    "links": {
+      "total": 12,
+      "high": 0,
+      "review": 0,
+      "same": 9,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.fetnet.net/",
+    "measured": "2026-12-18T15:50:20.116Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.fetnet.net/content/cbu/tw/index.html",
+    "title": "新網路世代 首選新遠傳-遠傳電信FETnet",
+    "chars": 3161,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 33.3,
+    "links": {
+      "total": 19,
+      "high": 0,
+      "review": 0,
+      "same": 6,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.ntu.edu.tw/",
+    "measured": "2026-12-18T15:49:04.780Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ntu.edu.tw/",
+    "title": "國立臺灣大學",
+    "chars": 1957,
+    "score": 0,
+    "reasons": [],
+    "ms": 573.1,
+    "links": {
+      "total": 33,
+      "high": 0,
+      "review": 0,
+      "same": 19,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.nycu.edu.tw/",
+    "measured": "2026-12-18T15:50:22.277Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.nycu.edu.tw/nycu/ch/index",
+    "title": "國立陽明交通大學",
+    "chars": 1082,
+    "score": 0,
+    "reasons": [],
+    "ms": 11.6,
+    "links": {
+      "total": 13,
+      "high": 0,
+      "review": 0,
+      "same": 11,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.nthu.edu.tw/",
+    "measured": "2026-12-18T15:50:22.508Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.nthu.edu.tw/",
+    "title": "國立清華大學",
+    "chars": 820,
+    "score": 0,
+    "reasons": [],
+    "ms": 6.5,
+    "links": {
+      "total": 33,
+      "high": 0,
+      "review": 0,
+      "same": 11,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.nccu.edu.tw/",
+    "measured": "2026-12-18T15:50:23.214Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.nccu.edu.tw/",
+    "title": "NCCU - 國立政治大學",
+    "chars": 3565,
+    "score": 0,
+    "reasons": [],
+    "ms": 11.3,
+    "links": {
+      "total": 16,
+      "high": 0,
+      "review": 0,
+      "same": 12,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.ntnu.edu.tw/",
+    "measured": "2026-12-18T15:50:23.291Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ntnu.edu.tw/",
+    "title": "國立臺灣師範大學-百年傳承 世紀典範",
+    "chars": 1213,
+    "score": 0,
+    "reasons": [],
+    "ms": 3.4,
+    "links": {
+      "total": 56,
+      "high": 0,
+      "review": 0,
+      "same": 7,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.ncku.edu.tw/",
+    "measured": "2026-12-18T15:50:24.945Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://web.ncku.edu.tw/",
+    "title": "NCKU, 成功大學 National Cheng Kung University - NCKU, 國立成功大學 National Cheng Kung University",
+    "chars": 521,
+    "score": 0,
+    "reasons": [],
+    "ms": 4.9,
+    "links": {
+      "total": 27,
+      "high": 0,
+      "review": 0,
+      "same": 26,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.ncu.edu.tw/",
+    "measured": "2026-12-18T15:50:25.177Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ncu.edu.tw/",
+    "title": "國立中央大學 - 國立中央大學",
+    "chars": 1150,
+    "score": 0,
+    "reasons": [],
+    "ms": 14,
+    "links": {
+      "total": 20,
+      "high": 0,
+      "review": 0,
+      "same": 9,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.nsysu.edu.tw/",
+    "measured": "2026-12-18T15:50:25.827Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.nsysu.edu.tw/",
+    "title": "國立中山大學 National Sun Yat-sen University",
+    "chars": 703,
+    "score": 0,
+    "reasons": [],
+    "ms": 5.9,
+    "links": {
+      "total": 27,
+      "high": 0,
+      "review": 0,
+      "same": 13,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.ntust.edu.tw/",
+    "measured": "2026-12-18T15:50:27.028Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ntust.edu.tw/",
+    "title": "National Taiwan University of Science and Technology - 國立臺灣科技大學",
+    "chars": 2894,
+    "score": 0,
+    "reasons": [],
+    "ms": 7.9,
+    "links": {
+      "total": 62,
+      "high": 0,
+      "review": 0,
+      "same": 40,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.ntut.edu.tw/",
+    "measured": "2026-12-18T15:50:28.338Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ntut.edu.tw/",
+    "title": "國立臺北科技大學校首頁 - 國立臺北科技大學",
+    "chars": 353,
+    "score": 0,
+    "reasons": [],
+    "ms": 5,
+    "links": {
+      "total": 32,
+      "high": 0,
+      "review": 0,
+      "same": 12,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.nchu.edu.tw/",
+    "measured": "2026-12-18T15:50:29.608Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.nchu.edu.tw/index1.php",
+    "title": "NCHU,國立中興大學 - 國立中興大學(National Chung Hsing University)",
+    "chars": 2262,
+    "score": 0,
+    "reasons": [],
+    "ms": 16.1,
+    "links": {
+      "total": 26,
+      "high": 0,
+      "review": 0,
+      "same": 12,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.fju.edu.tw/",
+    "measured": "2026-12-18T15:50:29.779Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.fju.edu.tw/",
+    "title": "輔仁大學全球資訊網",
+    "chars": 1884,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 16.5,
+    "links": {
+      "total": 55,
+      "high": 0,
+      "review": 0,
+      "same": 48,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.tku.edu.tw/",
+    "measured": "2026-12-18T15:50:30.006Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.tku.edu.tw/",
+    "title": "淡江大學網站",
+    "chars": 4363,
+    "score": 0,
+    "reasons": [],
+    "ms": 14.2,
+    "links": {
+      "total": 27,
+      "high": 0,
+      "review": 0,
+      "same": 3,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "大學",
+    "url": "https://www.nuk.edu.tw/",
+    "measured": "2026-12-18T15:50:31.283Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.nuk.edu.tw/",
+    "title": "國立高雄大學 - National University of Kaohsiung | 國立高雄大學",
+    "chars": 1123,
+    "score": 0,
+    "reasons": [],
+    "ms": 6.3,
+    "links": {
+      "total": 33,
+      "high": 0,
+      "review": 0,
+      "same": 26,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.cna.com.tw/",
+    "measured": "2026-12-18T15:49:05.376Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.cna.com.tw/",
+    "title": "中央社 CNA",
+    "chars": 2171,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 12.6,
+    "links": {
+      "total": 37,
+      "high": 0,
+      "review": 0,
+      "same": 26,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://news.pts.org.tw/",
+    "measured": "2026-12-18T15:50:32.501Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "error": "page.goto: net::ERR_CONNECTION_RESET",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://udn.com/news/index",
+    "measured": "2026-12-18T15:50:33.062Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://udn.com/news/index",
+    "title": "聯合新聞網：觸動未來新識力",
+    "chars": 4134,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 34.1,
+    "links": {
+      "total": 81,
+      "high": 0,
+      "review": 0,
+      "same": 43,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.ltn.com.tw/",
+    "measured": "2026-12-18T15:50:33.837Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ltn.com.tw/",
+    "title": "自由時報電子報",
+    "chars": 4986,
+    "score": 0,
+    "reasons": [],
+    "ms": 15.8,
+    "links": {
+      "total": 50,
+      "high": 0,
+      "review": 0,
+      "same": 1,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.chinatimes.com/",
+    "measured": "2026-12-18T15:50:34.343Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.ettoday.net/",
+    "measured": "2026-12-18T15:50:34.759Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ettoday.net/",
+    "title": "ETtoday新聞雲 | Today is my day",
+    "chars": 8853,
+    "score": 0,
+    "reasons": [],
+    "ms": 18,
+    "links": {
+      "total": 22,
+      "high": 0,
+      "review": 0,
+      "same": 12,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.businessweekly.com.tw/",
+    "measured": "2026-12-18T15:50:34.954Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.businessweekly.com.tw/",
+    "title": "商業周刊 - 商周｜先進觀念．輕鬆掌握",
+    "chars": 2731,
+    "score": 0,
+    "reasons": [],
+    "ms": 10.5,
+    "links": {
+      "total": 5,
+      "high": 0,
+      "review": 0,
+      "same": 1,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.cw.com.tw/",
+    "measured": "2026-12-18T15:50:36.007Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.bnext.com.tw/",
+    "measured": "2026-12-18T15:50:36.603Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.bnext.com.tw/",
+    "title": "數位時代 BusinessNext|台灣最具影響力的科技財經媒體",
+    "chars": 6520,
+    "score": 0,
+    "reasons": [],
+    "ms": 12.9,
+    "links": {
+      "total": 16,
+      "high": 0,
+      "review": 0,
+      "same": 13,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.ithome.com.tw/",
+    "measured": "2026-12-18T15:50:36.803Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.ithome.com.tw/",
+    "title": "iThome | iThome Online 是臺灣第一個網路原生報，提供IT產業即時新聞、企業IT產品報導與測試、技術專題、IT應用報導、IT書訊，以及面向豐富的名家專欄",
+    "chars": 7463,
+    "score": 0,
+    "reasons": [],
+    "ms": 13.6,
+    "links": {
+      "total": 58,
+      "high": 0,
+      "review": 0,
+      "same": 52,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.inside.com.tw/",
+    "measured": "2026-12-18T15:50:38.338Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://technews.tw/",
+    "measured": "2026-12-18T15:50:38.853Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://technews.tw/",
+    "title": "TechNews 科技新報 | 市場和業內人士關心的趨勢、內幕與新聞",
+    "chars": 5180,
+    "score": 10,
+    "reasons": [
+      "urgency"
+    ],
+    "ms": 16,
+    "links": {
+      "total": 57,
+      "high": 0,
+      "review": 0,
+      "same": 43,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.thenewslens.com/",
+    "measured": "2026-12-18T15:50:38.976Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.mirrormedia.mg/",
+    "measured": "2026-12-18T15:50:39.452Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.mirrormedia.mg/",
+    "title": "鏡週刊 Mirror Media",
+    "chars": 3134,
+    "score": 0,
+    "reasons": [],
+    "ms": 25.7,
+    "links": {
+      "total": 38,
+      "high": 0,
+      "review": 0,
+      "same": 34,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "新聞與資訊",
+    "url": "https://www.twreporter.org/",
+    "measured": "2026-12-18T15:50:39.586Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.twreporter.org/",
+    "title": "報導者 The Reporter",
+    "chars": 3824,
+    "score": 0,
+    "reasons": [],
+    "ms": 6.2,
+    "links": {
+      "total": 20,
+      "high": 0,
+      "review": 0,
+      "same": 20,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.google.com.tw/",
+    "measured": "2026-12-18T15:49:05.454Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.google.com/",
+    "error": "redirect",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.microsoft.com/zh-tw/",
+    "measured": "2026-12-18T15:50:40.675Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.microsoft.com/zh-tw/",
+    "title": "Microsoft - 人工智慧、雲端、生產力、計算、遊戲和應用程式",
+    "chars": 1378,
+    "score": 0,
+    "reasons": [],
+    "ms": 21.9,
+    "links": {
+      "total": 10,
+      "high": 0,
+      "review": 0,
+      "same": 6,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.apple.com/tw/",
+    "measured": "2026-12-18T15:50:42.138Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.apple.com/tw/",
+    "title": "Apple (台灣)",
+    "chars": 2005,
+    "score": 0,
+    "reasons": [],
+    "ms": 23.7,
+    "links": {
+      "total": 17,
+      "high": 0,
+      "review": 0,
+      "same": 16,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.mozilla.org/zh-TW/",
+    "measured": "2026-12-18T15:50:42.185Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.mozilla.org/zh-TW/",
+    "title": "Mozilla — 為眾人，而非為利益運作的網際網路",
+    "chars": 2996,
+    "score": 0,
+    "reasons": [],
+    "ms": 7.5,
+    "links": {
+      "total": 4,
+      "high": 0,
+      "review": 0,
+      "same": 4,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.cloudflare.com/zh-tw/",
+    "measured": "2026-12-18T15:50:42.389Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.cloudflare.com/zh-tw/",
+    "title": "隨時隨地連線、保護和建置 | Cloudflare",
+    "chars": 2310,
+    "score": 0,
+    "reasons": [],
+    "ms": 45.2,
+    "links": {
+      "total": 12,
+      "high": 0,
+      "review": 0,
+      "same": 10,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.asus.com/tw/",
+    "measured": "2026-12-18T15:50:45.114Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "error": "page.goto: net::ERR_CONNECTION_RESET",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.acer.com/tw-zh/",
+    "measured": "2026-12-18T15:50:45.674Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.samsung.com/tw/",
+    "measured": "2026-12-18T15:50:45.752Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.samsung.com/tw/",
+    "title": "Samsung 台灣 | 智慧手機 | 電視 | 冰箱 洗衣機 吸塵器 空氣清淨機 微波爐",
+    "chars": 1833,
+    "score": 0,
+    "reasons": [],
+    "ms": 17.6,
+    "links": {
+      "total": 11,
+      "high": 0,
+      "review": 0,
+      "same": 10,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://github.com/login",
+    "measured": "2026-12-18T15:50:45.997Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://github.com/login",
+    "title": "Sign in to GitHub · GitHub",
+    "chars": 179,
+    "score": 20,
+    "reasons": [
+      "password"
+    ],
+    "ms": 3.4,
+    "links": {
+      "total": 6,
+      "high": 0,
+      "review": 0,
+      "same": 2,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://accounts.google.com/",
+    "measured": "2026-12-18T15:50:46.247Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://accounts.google.com/v3/signin/identifier",
+    "title": "登入 - Google 帳戶",
+    "chars": 790,
+    "score": 0,
+    "reasons": [],
+    "ms": 4.2,
+    "links": {
+      "total": 6,
+      "high": 0,
+      "review": 0,
+      "same": 4,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://login.live.com/",
+    "measured": "2026-12-18T15:50:46.254Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://login.live.com/",
+    "title": "登入您的 Microsoft 帳戶",
+    "chars": 0,
+    "error": "thin",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.facebook.com/login/",
+    "measured": "2026-12-18T15:50:49.001Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.facebook.com/login/",
+    "title": "登入 Facebook",
+    "chars": 295,
+    "score": 20,
+    "reasons": [
+      "password"
+    ],
+    "ms": 4.6,
+    "links": {
+      "total": 2,
+      "high": 0,
+      "review": 0,
+      "same": 2,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.dropbox.com/login",
+    "measured": "2026-12-18T15:50:49.077Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.dropbox.com/login",
+    "title": "登入或註冊 - Dropbox",
+    "chars": 0,
+    "error": "thin",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.linkedin.com/login",
+    "measured": "2026-12-18T15:50:49.201Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.linkedin.com/login",
+    "title": "登入 LinkedIn | LinkedIn",
+    "chars": 332,
+    "score": 20,
+    "reasons": [
+      "password"
+    ],
+    "ms": 5.6,
+    "links": {
+      "total": 6,
+      "high": 0,
+      "review": 0,
+      "same": 6,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.paypal.com/tw/signin",
+    "measured": "2026-12-18T15:50:50.959Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.canva.com/zh_tw/",
+    "measured": "2026-12-18T15:50:52.148Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 403,
+    "error": "HTTP 403",
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.python.org/",
+    "measured": "2026-12-18T15:50:52.423Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.python.org/",
+    "title": "Welcome to Python.org",
+    "chars": 3772,
+    "score": 0,
+    "reasons": [],
+    "ms": 11.6,
+    "links": {
+      "total": 19,
+      "high": 0,
+      "review": 0,
+      "same": 14,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://developer.mozilla.org/zh-TW/",
+    "measured": "2026-12-18T15:50:52.813Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://developer.mozilla.org/zh-TW/",
+    "title": "MDN Web Docs",
+    "chars": 4112,
+    "score": 0,
+    "reasons": [],
+    "ms": 4.6,
+    "links": {
+      "total": 14,
+      "high": 0,
+      "review": 0,
+      "same": 14,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://zh.wikipedia.org/zh-tw/",
+    "measured": "2026-12-18T15:50:52.949Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://zh.wikipedia.org/zh-tw/",
+    "title": "維基百科，自由的百科全書",
+    "chars": 2161,
+    "score": 0,
+    "reasons": [],
+    "ms": 14,
+    "links": {
+      "total": 89,
+      "high": 0,
+      "review": 0,
+      "same": 87,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "常用服務與登入",
+    "url": "https://www.w3.org/",
+    "measured": "2026-12-18T15:50:53.699Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.w3.org/",
+    "title": "W3C",
+    "chars": 3248,
+    "score": 0,
+    "reasons": [],
+    "ms": 11,
+    "links": {
+      "total": 15,
+      "high": 0,
+      "review": 0,
+      "same": 14,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://165.npa.gov.tw/",
+    "measured": "2026-12-18T15:49:07.745Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://165.npa.gov.tw/",
+    "title": "內政部警政署 165 全民防騙網-首頁",
+    "chars": 982,
+    "score": 0,
+    "reasons": [],
+    "ms": 67.2,
+    "links": {
+      "total": 2,
+      "high": 0,
+      "review": 0,
+      "same": 0,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://165dashboard.tw/",
+    "measured": "2026-12-18T15:50:55.221Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://165dashboard.tw/",
+    "title": "內政部警政署 165打詐儀錶板",
+    "chars": 12282,
+    "score": 60,
+    "reasons": [
+      "private",
+      "group"
+    ],
+    "ms": 4.4,
+    "links": {
+      "total": 6,
+      "high": 0,
+      "review": 0,
+      "same": 5,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://www.esunbank.com/zh-tw/about/announcement/anti-fraud",
+    "measured": "2026-12-18T15:50:55.781Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.esunbank.com/zh-tw/about/announcement/anti-fraud",
+    "title": "防範詐騙專區 - 玉山銀行",
+    "chars": 6313,
+    "score": 70,
+    "reasons": [
+      "returns",
+      "payment"
+    ],
+    "ms": 77.3,
+    "links": {
+      "total": 21,
+      "high": 0,
+      "review": 1,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "efingo.bank",
+          "level": "review"
+        }
+      ]
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://www.post.gov.tw/post/internet/Anti-Fraud/",
+    "measured": "2026-12-18T15:50:56.206Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.post.gov.tw/post/internet/Anti-Fraud/",
+    "title": "防制詐騙專區",
+    "chars": 5859,
+    "score": 0,
+    "reasons": [],
+    "ms": 13.8,
+    "links": {
+      "total": 18,
+      "high": 0,
+      "review": 0,
+      "same": 13,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://www.trendmicro.com/zh_tw/about/newsroom/press-releases/2025/2025-05-27.html",
+    "measured": "2026-12-18T15:50:56.581Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://www.trendmicro.com/zh_tw/about/newsroom/press-releases/2025/2025-05-27.html",
+    "title": "公私聯防，打詐進化！ 趨勢科技攜手內政部警政署刑事警察局 正式啟動「全民防詐守護戰」，共築防詐防線 | 趨勢科技 (TW)",
+    "chars": 2128,
+    "score": 30,
+    "reasons": [
+      "group",
+      "urgency"
+    ],
+    "ms": 8.5,
+    "links": {
+      "total": 7,
+      "high": 0,
+      "review": 0,
+      "same": 5,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://whoscall.com/zh-hant/blog/articles/285",
+    "measured": "2026-12-18T15:50:59.004Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://whoscall.com/zh-hant/blog/articles/285",
+    "title": "【Whoscall 查詐事件簿】想靠投資增加被動收入？小心投資飆股詐騙讓你夢碎！ | Whoscall 專欄",
+    "chars": 2623,
+    "score": 60,
+    "reasons": [
+      "returns",
+      "group"
+    ],
+    "ms": 3.1,
+    "links": {
+      "total": 26,
+      "high": 0,
+      "review": 0,
+      "same": 24,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://whoscall.com/zh-hant/blog/articles/2157-celebrity-investment-news-scam-alert",
+    "measured": "2026-12-18T15:51:05.178Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://whoscall.com/zh-hant/blog/articles/2157-celebrity-investment-news-scam-alert",
+    "title": "名人➕媒體雙重冒用 ⁉️ 這個劇碼太逼真 😨 | Whoscall 專欄",
+    "chars": 1343,
+    "score": 60,
+    "reasons": [
+      "returns",
+      "group"
+    ],
+    "ms": 3.5,
+    "links": {
+      "total": 25,
+      "high": 0,
+      "review": 0,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://whoscall.com/zh-hant/blog/articles/53-whoscallx165-unveiling-catfishing-fake-investment-scam",
+    "measured": "2026-12-18T15:51:07.836Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://whoscall.com/zh-hant/blog/articles/53-whoscallx165-unveiling-catfishing-fake-investment-scam",
+    "title": "【Whoscall × 165查詐事件簿】解密假交友、假投資，潛伏在身邊的詐騙危機！ | Whoscall 專欄",
+    "chars": 3345,
+    "score": 60,
+    "reasons": [
+      "returns",
+      "group"
+    ],
+    "ms": 5.8,
+    "links": {
+      "total": 25,
+      "high": 0,
+      "review": 0,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://whoscall.com/zh-hant/blog/articles/2230-cryptocurrency-scam-guide",
+    "measured": "2026-12-18T15:51:10.539Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://whoscall.com/zh-hant/blog/articles/2230-cryptocurrency-scam-guide",
+    "title": "虛擬貨幣詐騙 4 大手法解析｜入金前 30 秒查證教學＋遇詐自救步驟 | Whoscall 專欄",
+    "chars": 2745,
+    "score": 40,
+    "reasons": [
+      "returns"
+    ],
+    "ms": 7.7,
+    "links": {
+      "total": 27,
+      "high": 0,
+      "review": 0,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://whoscall.com/zh-hant/blog/articles/1333-whoscall-taishin-expose-common-financial-scams",
+    "measured": "2026-12-18T15:51:13.164Z",
+    "stamp": "670269b811af9bbf6936a844e4fb72e490a4c232b285a56f51220a0e925e7b4e",
+    "http": 200,
+    "final": "https://whoscall.com/zh-hant/blog/articles/1333-whoscall-taishin-expose-common-financial-scams",
+    "title": "【Whoscall X 台新 】拆穿常見金融詐騙劇本，要求設定「約定帳戶」要小心 | Whoscall 專欄",
+    "chars": 4369,
+    "score": 40,
+    "reasons": [
+      "returns"
+    ],
+    "ms": 5.6,
+    "links": {
+      "total": 26,
+      "high": 0,
+      "review": 1,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "tw.news.yahoo.com",
+          "level": "review"
+        }
+      ]
+    },
+    "chrome": "160.0.8195.19"
+  }
+]

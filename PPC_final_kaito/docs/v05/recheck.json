@@ -1,0 +1,238 @@
+[
+  {
+    "category": "金融",
+    "url": "https://www.fubon.com/banking/",
+    "measured": "2026-12-18T19:28:02.226Z",
+    "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+    "http": 200,
+    "final": "https://www.fubon.com/banking/personal/",
+    "title": "個人金融-台北富邦銀行",
+    "chars": 1360,
+    "score": 0,
+    "reasons": [],
+    "ms": 16.7,
+    "links": {
+      "total": 51,
+      "high": 0,
+      "review": 2,
+      "same": 38,
+      "sameHigh": 0,
+      "sameReview": 2,
+      "marked": [
+        {
+          "host": "www.fubon.com",
+          "level": "review"
+        },
+        {
+          "host": "www.fubon.com",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "www.fubon.com",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      },
+      {
+        "host": "www.fubon.com",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      }
+    ],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "政府與公共服務",
+    "url": "https://www.npa.gov.tw/",
+    "measured": "2026-12-18T19:28:02.245Z",
+    "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+    "http": 200,
+    "final": "https://www.npa.gov.tw/ch/index",
+    "title": "內政部警政署全球資訊網",
+    "chars": 1725,
+    "score": 0,
+    "reasons": [],
+    "ms": 53.9,
+    "links": {
+      "total": 29,
+      "high": 0,
+      "review": 0,
+      "same": 17,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "evidence": [],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.sinopac.com/",
+    "measured": "2026-12-18T19:28:02.238Z",
+    "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+    "http": 200,
+    "final": "https://www.sinopac.com/",
+    "title": "永豐金控 SinoPac Holdings (2890)",
+    "chars": 545,
+    "score": 0,
+    "reasons": [],
+    "ms": 10.2,
+    "links": {
+      "total": 30,
+      "high": 0,
+      "review": 0,
+      "same": 21,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "evidence": [],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "金融",
+    "url": "https://www.esunbank.com/",
+    "measured": "2026-12-18T19:28:02.222Z",
+    "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+    "http": 200,
+    "final": "https://www.esunbank.com/zh-tw/personal",
+    "title": "個人金融 - 玉山銀行",
+    "chars": 1961,
+    "score": 0,
+    "reasons": [],
+    "ms": 22.3,
+    "links": {
+      "total": 26,
+      "high": 0,
+      "review": 1,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "efingo.bank",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "efingo.bank",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      }
+    ],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://www.trendmicro.com/zh_tw/about/newsroom/press-releases/2025/2025-05-27.html",
+    "measured": "2026-12-18T19:28:04.616Z",
+    "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+    "http": 200,
+    "final": "https://www.trendmicro.com/zh_tw/about/newsroom/press-releases/2025/2025-05-27.html",
+    "title": "公私聯防，打詐進化！ 趨勢科技攜手內政部警政署刑事警察局 正式啟動「全民防詐守護戰」，共築防詐防線 | 趨勢科技 (TW)",
+    "chars": 2128,
+    "score": 30,
+    "reasons": [
+      "group",
+      "urgency"
+    ],
+    "ms": 7.8,
+    "links": {
+      "total": 7,
+      "high": 0,
+      "review": 1,
+      "same": 5,
+      "sameHigh": 0,
+      "sameReview": 1,
+      "marked": [
+        {
+          "host": "www.trendmicro.com",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "www.trendmicro.com",
+        "level": "review",
+        "codes": [
+          "brand"
+        ]
+      }
+    ],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://whoscall.com/zh-hant/blog/articles/2230-cryptocurrency-scam-guide",
+    "measured": "2026-12-18T19:28:04.945Z",
+    "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+    "http": 200,
+    "final": "https://whoscall.com/zh-hant/blog/articles/2230-cryptocurrency-scam-guide",
+    "title": "虛擬貨幣詐騙 4 大手法解析｜入金前 30 秒查證教學＋遇詐自救步驟 | Whoscall 專欄",
+    "chars": 2745,
+    "score": 40,
+    "reasons": [
+      "returns"
+    ],
+    "ms": 6.8,
+    "links": {
+      "total": 27,
+      "high": 0,
+      "review": 0,
+      "same": 23,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": []
+    },
+    "evidence": [],
+    "chrome": "160.0.8195.19"
+  },
+  {
+    "category": "防詐宣導",
+    "url": "https://www.esunbank.com/zh-tw/about/announcement/anti-fraud",
+    "measured": "2026-12-18T19:28:07.710Z",
+    "stamp": "8740604da974a1d63de3c241f5803b2872576a44de9d581369fc3144da343fcc",
+    "http": 200,
+    "final": "https://www.esunbank.com/zh-tw/about/announcement/anti-fraud",
+    "title": "防範詐騙專區 - 玉山銀行",
+    "chars": 6313,
+    "score": 0,
+    "reasons": [],
+    "ms": 63.8,
+    "links": {
+      "total": 21,
+      "high": 0,
+      "review": 1,
+      "same": 18,
+      "sameHigh": 0,
+      "sameReview": 0,
+      "marked": [
+        {
+          "host": "efingo.bank",
+          "level": "review"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "host": "efingo.bank",
+        "level": "review",
+        "codes": [
+          "different"
+        ]
+      }
+    ],
+    "chrome": "160.0.8195.19"
+  }
+]
