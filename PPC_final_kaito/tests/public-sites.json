@@ -1,0 +1,51 @@
+{
+  "金融": [
+    "www.esunbank.com/", "www.ctbcbank.com/", "www.taishinbank.com.tw/", "www.cathaybk.com.tw/",
+    "www.bot.com.tw/", "www.firstbank.com.tw/", "www.landbank.com.tw/", "www.chb.com.tw/",
+    "www.megabank.com.tw/", "www.tcb-bank.com.tw/", "www.fubon.com/banking/", "www.sinopac.com/",
+    "www.ubot.com.tw/", "www.skbank.com.tw/", "www.hsbc.com.tw/", "www.sc.com/tw/",
+    "www.kgibank.com.tw/", "www.dbs.com.tw/", "www.twse.com.tw/zh/", "www.tpex.org.tw/",
+    "www.cbc.gov.tw/", "www.fsc.gov.tw/", "www.tdcc.com.tw/", "www.taifex.com.tw/"
+  ],
+  "購物與物流": [
+    "www.momoshop.com.tw/", "24h.pchome.com.tw/", "www.books.com.tw/", "www.etmall.com.tw/",
+    "www.ruten.com.tw/", "tw.buy.yahoo.com/", "shopee.tw/", "www.eslite.com/", "www.pinkoi.com/",
+    "www.costco.com.tw/", "www.ikea.com.tw/", "www.uniqlo.com/tw/", "www.decathlon.tw/",
+    "www.7-11.com.tw/", "www.family.com.tw/", "www.pxmart.com.tw/", "www.carrefour.com.tw/",
+    "www.post.gov.tw/post/internet/Postal/", "www.t-cat.com.tw/", "www.hct.com.tw/",
+    "www.dhl.com/tw-zh/home.html", "www.fedex.com/zh-tw/home.html"
+  ],
+  "政府與公共服務": [
+    "www.gov.tw/", "data.gov.tw/", "www.npa.gov.tw/", "www.moj.gov.tw/", "www.mof.gov.tw/",
+    "www.moi.gov.tw/", "www.mohw.gov.tw/", "www.nhi.gov.tw/", "www.bli.gov.tw/", "www.cwa.gov.tw/",
+    "www.ey.gov.tw/", "www.taipei/", "www.ntpc.gov.tw/", "www.taichung.gov.tw/", "www.tainan.gov.tw/",
+    "www.kcg.gov.tw/", "www.thsrc.com.tw/", "www.railway.gov.tw/", "www.metro.taipei/",
+    "www.cht.com.tw/", "www.taiwanmobile.com/", "www.fetnet.net/"
+  ],
+  "大學": [
+    "www.ntu.edu.tw/", "www.nycu.edu.tw/", "www.nthu.edu.tw/", "www.nccu.edu.tw/", "www.ntnu.edu.tw/",
+    "www.ncku.edu.tw/", "www.ncu.edu.tw/", "www.nsysu.edu.tw/", "www.ntust.edu.tw/",
+    "www.ntut.edu.tw/", "www.nchu.edu.tw/", "www.fju.edu.tw/", "www.tku.edu.tw/", "www.nuk.edu.tw/"
+  ],
+  "新聞與資訊": [
+    "www.cna.com.tw/", "news.pts.org.tw/", "udn.com/news/index", "www.ltn.com.tw/",
+    "www.chinatimes.com/", "www.ettoday.net/", "www.businessweekly.com.tw/", "www.cw.com.tw/",
+    "www.bnext.com.tw/", "www.ithome.com.tw/", "www.inside.com.tw/", "technews.tw/",
+    "www.thenewslens.com/", "www.mirrormedia.mg/", "www.twreporter.org/"
+  ],
+  "常用服務與登入": [
+    "www.google.com.tw/", "www.microsoft.com/zh-tw/", "www.apple.com/tw/", "www.mozilla.org/zh-TW/",
+    "www.cloudflare.com/zh-tw/", "www.asus.com/tw/", "www.acer.com/tw-zh/", "www.samsung.com/tw/",
+    "github.com/login", "accounts.google.com/", "login.live.com/", "www.facebook.com/login/",
+    "www.dropbox.com/login", "www.linkedin.com/login", "www.paypal.com/tw/signin", "www.canva.com/zh_tw/",
+    "www.python.org/", "developer.mozilla.org/zh-TW/", "zh.wikipedia.org/zh-tw/", "www.w3.org/"
+  ],
+  "防詐宣導": [
+    "165.npa.gov.tw/", "165dashboard.tw/", "www.esunbank.com/zh-tw/about/announcement/anti-fraud",
+    "www.post.gov.tw/post/internet/Anti-Fraud/", "www.trendmicro.com/zh_tw/about/newsroom/press-releases/2025/2025-05-27.html",
+    "whoscall.com/zh-hant/blog/articles/285", "whoscall.com/zh-hant/blog/articles/2157-celebrity-investment-news-scam-alert",
+    "whoscall.com/zh-hant/blog/articles/53-whoscallx165-unveiling-catfishing-fake-investment-scam",
+    "whoscall.com/zh-hant/blog/articles/2230-cryptocurrency-scam-guide",
+    "whoscall.com/zh-hant/blog/articles/1333-whoscall-taishin-expose-common-financial-scams"
+  ]
+}

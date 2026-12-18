@@ -1,0 +1,16 @@
+{
+  "name": "scamsense-lab",
+  "version": "0.5.0",
+  "private": true,
+  "scripts": {
+    "demo": "node demo/launch.cjs",
+    "record": "node demo/launch.cjs --record",
+    "record:realworld": "node tests/realworld-browser.cjs --record",
+    "test": "node --test tests/engine.test.cjs tests/links.test.cjs tests/taiwan.test.cjs",
+    "test:browser": "node tests/browser.cjs && node tests/links-browser.cjs && node tests/integration.cjs && node tests/taiwan-browser.cjs",
+    "test:realworld": "node tests/realworld-browser.cjs",
+    "test:service": "python -m unittest discover -s tests -v",
+    "evaluate": "node tools/evaluate.cjs"
+  },
+  "devDependencies": {"playwright": "1.66.0"}
+}
