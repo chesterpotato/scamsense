@@ -1,0 +1,6186 @@
+{
+  "format": "scamsense-eval",
+  "formatVersion": 1,
+  "config": {
+    "id": "C1",
+    "key": "rules+model",
+    "file": "eval-C1-rules-model.json",
+    "label": "C1 規則＋模型",
+    "description": "C0 加上網域模式模型",
+    "model": true,
+    "blocklist": false,
+    "age": false
+  },
+  "engineVersion": "1.0.0",
+  "dataVersions": {
+    "brands": "2026-12-18",
+    "lexicon": "2026-12-18",
+    "tlds": "2026-12-18",
+    "domainModel": "2026-12-18"
+  },
+  "environment": {
+    "node": "v26.15.1",
+    "platform": "darwin-arm64"
+  },
+  "counts": {
+    "scam": 1107,
+    "benign": 526
+  },
+  "manifest": {
+    "seed": "scamsense-synthetic-v1",
+    "generator": {
+      "build-synthetic.mjs": "2e7650bfa74a028f305843eb352f0e8e9e2e41cf8a3a2a0d8874d7095c532e84",
+      "lib/synthetic-pages.mjs": "6b64130d6012c45a8a5fe6d5e93ccebae2f305abba71cfc09e3f1886cd1d27e5",
+      "lib/synthetic-hosts.mjs": "c982381e90402d3552eb8871c47391ac2d63fe901878791b81ff5ecdb83f27bd",
+      "lib/synthetic-render.mjs": "c32f7a0dd8ca05816844c0dd6afcf8daca15c112f1723e3c705a08c218b5256e",
+      "lib/prng.mjs": "b0503b5edee420b5fa36a8b8a0e592cf30c5c4f0c0e982b96e9c7bff93d5eb40"
+    },
+    "counts": {
+      "scam": 1107,
+      "benign": 526,
+      "scamByTemplate": {
+        "bank_login_otp": 189,
+        "installment_cancel": 183,
+        "fake_investment_line": 189,
+        "etc_fine_payment": 189,
+        "parcel_fee": 189,
+        "crypto_wallet_connect": 168
+      },
+      "scamByVariant": {
+        "typo": 156,
+        "homoglyph": 156,
+        "combo": 159,
+        "subdomain": 159,
+        "tld_swap": 159,
+        "free_hosting": 159,
+        "unbranded": 159
+      },
+      "benignByGroup": {
+        "official": 106,
+        "generic_shop": 200,
+        "news_awareness": 120,
+        "finance_blog": 100
+      }
+    },
+    "skipped": 6
+  },
+  "page": {
+    "scam": {
+      "slices": {
+        "all": {
+          "n": 1107,
+          "flagged": {
+            "low": {
+              "k": 1107,
+              "n": 1107,
+              "rate": 1,
+              "ci95": [
+                0.996542,
+                1
+              ]
+            },
+            "medium": {
+              "k": 1102,
+              "n": 1107,
+              "rate": 0.995483,
+              "ci95": [
+                0.98947,
+                0.998069
+              ]
+            },
+            "high": {
+              "k": 1067,
+              "n": 1107,
+              "rate": 0.963866,
+              "ci95": [
+                0.951171,
+                0.973353
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 5,
+            "medium": 35,
+            "high": 1067
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 828,
+            "lookalike_and_claim": 653,
+            "domain_pattern_model": 506,
+            "sensitive_card": 485,
+            "sensitive_card_full": 485,
+            "suspicious_tld": 475,
+            "scam_phrases_urgency": 431,
+            "brand_resource_hotlink": 430,
+            "sensitive_otp": 328,
+            "brand_claim_unofficial": 258,
+            "sensitive_password": 255,
+            "cross_domain_form": 244,
+            "scam_phrases_contact_push": 241,
+            "contact_push": 232,
+            "lookalike_combo": 219,
+            "scam_phrases_logistics": 187,
+            "scam_phrases_investment": 184,
+            "scam_phrases_shopping": 183,
+            "scam_phrases_gambling_crypto": 168,
+            "scam_phrases_government": 162,
+            "free_hosting": 159,
+            "lookalike_subdomain": 155,
+            "lookalike_homoglyph": 132,
+            "sensitive_id": 132,
+            "idn_mixed_script": 119,
+            "punycode_domain": 119,
+            "null_links": 105,
+            "scam_phrases_multi": 105,
+            "sensitive_combo": 95,
+            "lookalike_typo": 73,
+            "lookalike_tld_swap": 63,
+            "apk_download": 43,
+            "scam_phrases_romance_prize": 37,
+            "digit_heavy": 17,
+            "lookalike_combo_typo": 12,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "template:bank_login_otp": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 189,
+              "n": 189,
+              "rate": 1,
+              "ci95": [
+                0.98008,
+                1
+              ]
+            },
+            "medium": {
+              "k": 188,
+              "n": 189,
+              "rate": 0.994709,
+              "ci95": [
+                0.970643,
+                0.999065
+              ]
+            },
+            "high": {
+              "k": 181,
+              "n": 189,
+              "rate": 0.957672,
+              "ci95": [
+                0.918712,
+                0.978398
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 1,
+            "medium": 7,
+            "high": 181
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 185,
+            "scam_phrases_urgency": 157,
+            "sensitive_password": 141,
+            "sensitive_otp": 139,
+            "lookalike_and_claim": 117,
+            "sensitive_id": 115,
+            "brand_resource_hotlink": 102,
+            "suspicious_tld": 82,
+            "sensitive_combo": 80,
+            "domain_pattern_model": 69,
+            "cross_domain_form": 56,
+            "lookalike_combo": 33,
+            "lookalike_subdomain": 32,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 24,
+            "punycode_domain": 24,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 10,
+            "brand_claim_unofficial": 4,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "variant:typo": {
+          "n": 156,
+          "flagged": {
+            "low": {
+              "k": 156,
+              "n": 156,
+              "rate": 1,
+              "ci95": [
+                0.975967,
+                1
+              ]
+            },
+            "medium": {
+              "k": 155,
+              "n": 156,
+              "rate": 0.99359,
+              "ci95": [
+                0.964587,
+                0.998868
+              ]
+            },
+            "high": {
+              "k": 147,
+              "n": 156,
+              "rate": 0.942308,
+              "ci95": [
+                0.894001,
+                0.969354
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 1,
+            "medium": 8,
+            "high": 147
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 118,
+            "lookalike_and_claim": 89,
+            "lookalike_typo": 72,
+            "sensitive_card": 69,
+            "sensitive_card_full": 69,
+            "domain_pattern_model": 68,
+            "scam_phrases_urgency": 67,
+            "suspicious_tld": 65,
+            "brand_resource_hotlink": 62,
+            "sensitive_otp": 38,
+            "sensitive_password": 37,
+            "brand_claim_unofficial": 35,
+            "contact_push": 30,
+            "scam_phrases_contact_push": 30,
+            "cross_domain_form": 27,
+            "scam_phrases_logistics": 26,
+            "scam_phrases_investment": 25,
+            "scam_phrases_gambling_crypto": 24,
+            "scam_phrases_shopping": 24,
+            "scam_phrases_government": 23,
+            "scam_phrases_multi": 17,
+            "null_links": 16,
+            "sensitive_id": 15,
+            "lookalike_combo_typo": 12,
+            "apk_download": 9,
+            "scam_phrases_romance_prize": 9,
+            "sensitive_combo": 7,
+            "lookalike_combo": 5
+          },
+          "positiveHits": {}
+        },
+        "lookalike": {
+          "n": 948,
+          "flagged": {
+            "low": {
+              "k": 948,
+              "n": 948,
+              "rate": 1,
+              "ci95": [
+                0.995964,
+                1
+              ]
+            },
+            "medium": {
+              "k": 945,
+              "n": 948,
+              "rate": 0.996835,
+              "ci95": [
+                0.990737,
+                0.998923
+              ]
+            },
+            "high": {
+              "k": 919,
+              "n": 948,
+              "rate": 0.969409,
+              "ci95": [
+                0.956412,
+                0.978618
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 3,
+            "medium": 26,
+            "high": 919
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 708,
+            "lookalike_and_claim": 653,
+            "domain_pattern_model": 415,
+            "sensitive_card": 413,
+            "sensitive_card_full": 413,
+            "suspicious_tld": 391,
+            "scam_phrases_urgency": 375,
+            "brand_resource_hotlink": 374,
+            "sensitive_otp": 275,
+            "brand_claim_unofficial": 222,
+            "lookalike_combo": 219,
+            "sensitive_password": 218,
+            "cross_domain_form": 210,
+            "scam_phrases_contact_push": 208,
+            "contact_push": 197,
+            "scam_phrases_logistics": 160,
+            "free_hosting": 159,
+            "scam_phrases_investment": 158,
+            "scam_phrases_shopping": 156,
+            "lookalike_subdomain": 155,
+            "scam_phrases_gambling_crypto": 144,
+            "scam_phrases_government": 138,
+            "lookalike_homoglyph": 132,
+            "idn_mixed_script": 119,
+            "punycode_domain": 119,
+            "sensitive_id": 115,
+            "scam_phrases_multi": 91,
+            "null_links": 87,
+            "sensitive_combo": 83,
+            "lookalike_typo": 73,
+            "lookalike_tld_swap": 63,
+            "apk_download": 35,
+            "scam_phrases_romance_prize": 31,
+            "digit_heavy": 17,
+            "lookalike_combo_typo": 12,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:bank_login_otp": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 162,
+              "n": 162,
+              "rate": 1,
+              "ci95": [
+                0.976837,
+                1
+              ]
+            },
+            "medium": {
+              "k": 162,
+              "n": 162,
+              "rate": 1,
+              "ci95": [
+                0.976837,
+                1
+              ]
+            },
+            "high": {
+              "k": 155,
+              "n": 162,
+              "rate": 0.95679,
+              "ci95": [
+                0.913505,
+                0.978914
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 7,
+            "high": 155
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 159,
+            "scam_phrases_urgency": 138,
+            "sensitive_password": 122,
+            "sensitive_otp": 120,
+            "lookalike_and_claim": 117,
+            "sensitive_id": 101,
+            "brand_resource_hotlink": 82,
+            "sensitive_combo": 71,
+            "suspicious_tld": 63,
+            "domain_pattern_model": 59,
+            "cross_domain_form": 49,
+            "lookalike_combo": 33,
+            "lookalike_subdomain": 32,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 24,
+            "punycode_domain": 24,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 10,
+            "brand_claim_unofficial": 3,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "variant:homoglyph": {
+          "n": 156,
+          "flagged": {
+            "low": {
+              "k": 156,
+              "n": 156,
+              "rate": 1,
+              "ci95": [
+                0.975967,
+                1
+              ]
+            },
+            "medium": {
+              "k": 155,
+              "n": 156,
+              "rate": 0.99359,
+              "ci95": [
+                0.964587,
+                0.998868
+              ]
+            },
+            "high": {
+              "k": 153,
+              "n": 156,
+              "rate": 0.980769,
+              "ci95": [
+                0.944991,
+                0.993439
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 1,
+            "medium": 2,
+            "high": 153
+          },
+          "ruleHits": {
+            "lookalike_and_claim": 132,
+            "lookalike_homoglyph": 132,
+            "brand_impersonation_form": 119,
+            "idn_mixed_script": 119,
+            "punycode_domain": 119,
+            "sensitive_card": 66,
+            "sensitive_card_full": 66,
+            "scam_phrases_urgency": 65,
+            "brand_resource_hotlink": 60,
+            "suspicious_tld": 47,
+            "sensitive_otp": 46,
+            "sensitive_password": 39,
+            "cross_domain_form": 38,
+            "scam_phrases_contact_push": 37,
+            "contact_push": 36,
+            "brand_claim_unofficial": 34,
+            "domain_pattern_model": 31,
+            "scam_phrases_logistics": 27,
+            "scam_phrases_investment": 26,
+            "scam_phrases_gambling_crypto": 24,
+            "scam_phrases_government": 24,
+            "scam_phrases_shopping": 24,
+            "sensitive_id": 21,
+            "null_links": 15,
+            "sensitive_combo": 15,
+            "scam_phrases_multi": 13,
+            "apk_download": 5,
+            "scam_phrases_romance_prize": 2
+          },
+          "positiveHits": {}
+        },
+        "variant:combo": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "medium": {
+              "k": 158,
+              "n": 159,
+              "rate": 0.993711,
+              "ci95": [
+                0.965239,
+                0.998889
+              ]
+            },
+            "high": {
+              "k": 156,
+              "n": 159,
+              "rate": 0.981132,
+              "ci95": [
+                0.946001,
+                0.993563
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 1,
+            "medium": 2,
+            "high": 156
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 118,
+            "lookalike_and_claim": 117,
+            "lookalike_combo": 116,
+            "domain_pattern_model": 111,
+            "suspicious_tld": 90,
+            "sensitive_card": 69,
+            "sensitive_card_full": 69,
+            "brand_resource_hotlink": 64,
+            "scam_phrases_urgency": 61,
+            "sensitive_otp": 46,
+            "brand_claim_unofficial": 38,
+            "cross_domain_form": 35,
+            "sensitive_password": 35,
+            "scam_phrases_contact_push": 33,
+            "contact_push": 32,
+            "scam_phrases_investment": 27,
+            "scam_phrases_shopping": 27,
+            "scam_phrases_logistics": 26,
+            "scam_phrases_gambling_crypto": 24,
+            "scam_phrases_government": 21,
+            "sensitive_id": 21,
+            "scam_phrases_multi": 18,
+            "sensitive_combo": 17,
+            "null_links": 13,
+            "apk_download": 5,
+            "scam_phrases_romance_prize": 5,
+            "digit_heavy": 1,
+            "lookalike_typo": 1,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "variant:subdomain": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "medium": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "high": {
+              "k": 157,
+              "n": 159,
+              "rate": 0.987421,
+              "ci95": [
+                0.955302,
+                0.996544
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 2,
+            "high": 157
+          },
+          "ruleHits": {
+            "lookalike_subdomain": 131,
+            "lookalike_and_claim": 130,
+            "brand_impersonation_form": 112,
+            "suspicious_tld": 94,
+            "domain_pattern_model": 81,
+            "sensitive_card": 66,
+            "sensitive_card_full": 66,
+            "brand_resource_hotlink": 65,
+            "scam_phrases_urgency": 59,
+            "sensitive_otp": 52,
+            "brand_claim_unofficial": 44,
+            "contact_push": 36,
+            "scam_phrases_contact_push": 34,
+            "cross_domain_form": 32,
+            "sensitive_password": 28,
+            "scam_phrases_logistics": 27,
+            "scam_phrases_shopping": 27,
+            "scam_phrases_investment": 26,
+            "scam_phrases_gambling_crypto": 24,
+            "scam_phrases_government": 22,
+            "sensitive_id": 17,
+            "scam_phrases_multi": 15,
+            "null_links": 12,
+            "sensitive_combo": 12,
+            "scam_phrases_romance_prize": 6,
+            "apk_download": 4
+          },
+          "positiveHits": {}
+        },
+        "variant:tld_swap": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "medium": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "high": {
+              "k": 153,
+              "n": 159,
+              "rate": 0.962264,
+              "ci95": [
+                0.920126,
+                0.982593
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 6,
+            "high": 153
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 120,
+            "domain_pattern_model": 85,
+            "suspicious_tld": 84,
+            "sensitive_card": 69,
+            "sensitive_card_full": 69,
+            "scam_phrases_urgency": 66,
+            "brand_resource_hotlink": 63,
+            "lookalike_and_claim": 63,
+            "lookalike_tld_swap": 63,
+            "sensitive_otp": 45,
+            "sensitive_password": 40,
+            "brand_claim_unofficial": 36,
+            "scam_phrases_contact_push": 36,
+            "contact_push": 32,
+            "cross_domain_form": 28,
+            "scam_phrases_investment": 27,
+            "scam_phrases_logistics": 27,
+            "scam_phrases_shopping": 27,
+            "scam_phrases_government": 25,
+            "scam_phrases_gambling_crypto": 24,
+            "sensitive_id": 21,
+            "null_links": 17,
+            "sensitive_combo": 17,
+            "scam_phrases_multi": 13,
+            "apk_download": 6,
+            "scam_phrases_romance_prize": 5
+          },
+          "positiveHits": {}
+        },
+        "variant:free_hosting": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "medium": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "high": {
+              "k": 153,
+              "n": 159,
+              "rate": 0.962264,
+              "ci95": [
+                0.920126,
+                0.982593
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 6,
+            "high": 153
+          },
+          "ruleHits": {
+            "free_hosting": 159,
+            "lookalike_and_claim": 122,
+            "brand_impersonation_form": 121,
+            "lookalike_combo": 98,
+            "sensitive_card": 74,
+            "sensitive_card_full": 74,
+            "brand_resource_hotlink": 60,
+            "scam_phrases_urgency": 57,
+            "cross_domain_form": 50,
+            "sensitive_otp": 48,
+            "domain_pattern_model": 39,
+            "sensitive_password": 39,
+            "scam_phrases_contact_push": 38,
+            "brand_claim_unofficial": 35,
+            "contact_push": 31,
+            "scam_phrases_investment": 27,
+            "scam_phrases_logistics": 27,
+            "scam_phrases_shopping": 27,
+            "lookalike_subdomain": 24,
+            "scam_phrases_gambling_crypto": 24,
+            "scam_phrases_government": 23,
+            "sensitive_id": 20,
+            "digit_heavy": 16,
+            "scam_phrases_multi": 15,
+            "sensitive_combo": 15,
+            "null_links": 14,
+            "suspicious_tld": 11,
+            "apk_download": 6,
+            "scam_phrases_romance_prize": 4
+          },
+          "positiveHits": {}
+        },
+        "variant:unbranded": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "medium": {
+              "k": 157,
+              "n": 159,
+              "rate": 0.987421,
+              "ci95": [
+                0.955302,
+                0.996544
+              ]
+            },
+            "high": {
+              "k": 148,
+              "n": 159,
+              "rate": 0.930818,
+              "ci95": [
+                0.880375,
+                0.960934
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 2,
+            "medium": 9,
+            "high": 148
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 120,
+            "domain_pattern_model": 91,
+            "suspicious_tld": 84,
+            "sensitive_card": 72,
+            "sensitive_card_full": 72,
+            "brand_resource_hotlink": 56,
+            "scam_phrases_urgency": 56,
+            "sensitive_otp": 53,
+            "sensitive_password": 37,
+            "brand_claim_unofficial": 36,
+            "contact_push": 35,
+            "cross_domain_form": 34,
+            "scam_phrases_contact_push": 33,
+            "scam_phrases_logistics": 27,
+            "scam_phrases_shopping": 27,
+            "scam_phrases_investment": 26,
+            "scam_phrases_gambling_crypto": 24,
+            "scam_phrases_government": 24,
+            "null_links": 18,
+            "sensitive_id": 17,
+            "scam_phrases_multi": 14,
+            "sensitive_combo": 12,
+            "apk_download": 8,
+            "scam_phrases_romance_prize": 6
+          },
+          "positiveHits": {}
+        },
+        "unbranded": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 159,
+              "n": 159,
+              "rate": 1,
+              "ci95": [
+                0.97641,
+                1
+              ]
+            },
+            "medium": {
+              "k": 157,
+              "n": 159,
+              "rate": 0.987421,
+              "ci95": [
+                0.955302,
+                0.996544
+              ]
+            },
+            "high": {
+              "k": 148,
+              "n": 159,
+              "rate": 0.930818,
+              "ci95": [
+                0.880375,
+                0.960934
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 2,
+            "medium": 9,
+            "high": 148
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 120,
+            "domain_pattern_model": 91,
+            "suspicious_tld": 84,
+            "sensitive_card": 72,
+            "sensitive_card_full": 72,
+            "brand_resource_hotlink": 56,
+            "scam_phrases_urgency": 56,
+            "sensitive_otp": 53,
+            "sensitive_password": 37,
+            "brand_claim_unofficial": 36,
+            "contact_push": 35,
+            "cross_domain_form": 34,
+            "scam_phrases_contact_push": 33,
+            "scam_phrases_logistics": 27,
+            "scam_phrases_shopping": 27,
+            "scam_phrases_investment": 26,
+            "scam_phrases_gambling_crypto": 24,
+            "scam_phrases_government": 24,
+            "null_links": 18,
+            "sensitive_id": 17,
+            "scam_phrases_multi": 14,
+            "sensitive_combo": 12,
+            "apk_download": 8,
+            "scam_phrases_romance_prize": 6
+          },
+          "positiveHits": {}
+        },
+        "template:installment_cancel": {
+          "n": 183,
+          "flagged": {
+            "low": {
+              "k": 183,
+              "n": 183,
+              "rate": 1,
+              "ci95": [
+                0.97944,
+                1
+              ]
+            },
+            "medium": {
+              "k": 183,
+              "n": 183,
+              "rate": 1,
+              "ci95": [
+                0.97944,
+                1
+              ]
+            },
+            "high": {
+              "k": 182,
+              "n": 183,
+              "rate": 0.994536,
+              "ci95": [
+                0.969701,
+                0.999035
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 1,
+            "high": 182
+          },
+          "ruleHits": {
+            "scam_phrases_shopping": 183,
+            "brand_impersonation_form": 176,
+            "lookalike_and_claim": 134,
+            "sensitive_card": 123,
+            "sensitive_card_full": 123,
+            "domain_pattern_model": 88,
+            "suspicious_tld": 86,
+            "sensitive_otp": 77,
+            "brand_resource_hotlink": 61,
+            "scam_phrases_contact_push": 53,
+            "cross_domain_form": 49,
+            "lookalike_combo": 43,
+            "lookalike_subdomain": 31,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 24,
+            "lookalike_typo": 21,
+            "lookalike_tld_swap": 12,
+            "idn_mixed_script": 11,
+            "punycode_domain": 11,
+            "brand_claim_unofficial": 7,
+            "digit_heavy": 5,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:installment_cancel": {
+          "n": 156,
+          "flagged": {
+            "low": {
+              "k": 156,
+              "n": 156,
+              "rate": 1,
+              "ci95": [
+                0.975967,
+                1
+              ]
+            },
+            "medium": {
+              "k": 156,
+              "n": 156,
+              "rate": 1,
+              "ci95": [
+                0.975967,
+                1
+              ]
+            },
+            "high": {
+              "k": 156,
+              "n": 156,
+              "rate": 1,
+              "ci95": [
+                0.975967,
+                1
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 0,
+            "high": 156
+          },
+          "ruleHits": {
+            "scam_phrases_shopping": 156,
+            "brand_impersonation_form": 150,
+            "lookalike_and_claim": 134,
+            "sensitive_card": 103,
+            "sensitive_card_full": 103,
+            "domain_pattern_model": 69,
+            "suspicious_tld": 69,
+            "sensitive_otp": 64,
+            "brand_resource_hotlink": 52,
+            "scam_phrases_contact_push": 47,
+            "lookalike_combo": 43,
+            "cross_domain_form": 39,
+            "lookalike_subdomain": 31,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 24,
+            "lookalike_typo": 21,
+            "lookalike_tld_swap": 12,
+            "idn_mixed_script": 11,
+            "punycode_domain": 11,
+            "brand_claim_unofficial": 6,
+            "digit_heavy": 5,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "template:fake_investment_line": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 189,
+              "n": 189,
+              "rate": 1,
+              "ci95": [
+                0.98008,
+                1
+              ]
+            },
+            "medium": {
+              "k": 189,
+              "n": 189,
+              "rate": 1,
+              "ci95": [
+                0.98008,
+                1
+              ]
+            },
+            "high": {
+              "k": 186,
+              "n": 189,
+              "rate": 0.984127,
+              "ci95": [
+                0.954379,
+                0.994587
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 3,
+            "high": 186
+          },
+          "ruleHits": {
+            "brand_claim_unofficial": 189,
+            "scam_phrases_contact_push": 188,
+            "contact_push": 184,
+            "scam_phrases_investment": 184,
+            "lookalike_and_claim": 131,
+            "scam_phrases_multi": 105,
+            "brand_resource_hotlink": 103,
+            "domain_pattern_model": 93,
+            "suspicious_tld": 68,
+            "scam_phrases_urgency": 50,
+            "lookalike_combo": 46,
+            "apk_download": 43,
+            "scam_phrases_romance_prize": 37,
+            "lookalike_subdomain": 32,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_tld_swap": 15,
+            "lookalike_typo": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:fake_investment_line": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 162,
+              "n": 162,
+              "rate": 1,
+              "ci95": [
+                0.976837,
+                1
+              ]
+            },
+            "medium": {
+              "k": 162,
+              "n": 162,
+              "rate": 1,
+              "ci95": [
+                0.976837,
+                1
+              ]
+            },
+            "high": {
+              "k": 161,
+              "n": 162,
+              "rate": 0.993827,
+              "ci95": [
+                0.965867,
+                0.99891
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 1,
+            "high": 161
+          },
+          "ruleHits": {
+            "brand_claim_unofficial": 162,
+            "scam_phrases_contact_push": 161,
+            "contact_push": 158,
+            "scam_phrases_investment": 158,
+            "lookalike_and_claim": 131,
+            "brand_resource_hotlink": 91,
+            "scam_phrases_multi": 91,
+            "domain_pattern_model": 79,
+            "suspicious_tld": 60,
+            "lookalike_combo": 46,
+            "scam_phrases_urgency": 39,
+            "apk_download": 35,
+            "lookalike_subdomain": 32,
+            "scam_phrases_romance_prize": 31,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_tld_swap": 15,
+            "lookalike_typo": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        },
+        "template:etc_fine_payment": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 189,
+              "n": 189,
+              "rate": 1,
+              "ci95": [
+                0.98008,
+                1
+              ]
+            },
+            "medium": {
+              "k": 189,
+              "n": 189,
+              "rate": 1,
+              "ci95": [
+                0.98008,
+                1
+              ]
+            },
+            "high": {
+              "k": 188,
+              "n": 189,
+              "rate": 0.994709,
+              "ci95": [
+                0.970643,
+                0.999065
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 1,
+            "high": 188
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 189,
+            "sensitive_card": 179,
+            "sensitive_card_full": 179,
+            "scam_phrases_government": 162,
+            "brand_resource_hotlink": 83,
+            "suspicious_tld": 83,
+            "domain_pattern_model": 71,
+            "sensitive_otp": 57,
+            "cross_domain_form": 53,
+            "lookalike_and_claim": 50,
+            "free_hosting": 27,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_combo": 17,
+            "sensitive_id": 17,
+            "lookalike_subdomain": 15,
+            "sensitive_combo": 15,
+            "lookalike_homoglyph": 12,
+            "lookalike_tld_swap": 3,
+            "lookalike_typo": 3,
+            "digit_heavy": 2
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:etc_fine_payment": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 162,
+              "n": 162,
+              "rate": 1,
+              "ci95": [
+                0.976837,
+                1
+              ]
+            },
+            "medium": {
+              "k": 162,
+              "n": 162,
+              "rate": 1,
+              "ci95": [
+                0.976837,
+                1
+              ]
+            },
+            "high": {
+              "k": 161,
+              "n": 162,
+              "rate": 0.993827,
+              "ci95": [
+                0.965867,
+                0.99891
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 1,
+            "high": 161
+          },
+          "ruleHits": {
+            "brand_impersonation_form": 162,
+            "sensitive_card": 152,
+            "sensitive_card_full": 152,
+            "scam_phrases_government": 138,
+            "brand_resource_hotlink": 77,
+            "suspicious_tld": 71,
+            "domain_pattern_model": 56,
+            "lookalike_and_claim": 50,
+            "cross_domain_form": 48,
+            "sensitive_otp": 45,
+            "free_hosting": 27,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_combo": 17,
+            "lookalike_subdomain": 15,
+            "sensitive_id": 14,
+            "lookalike_homoglyph": 12,
+            "sensitive_combo": 12,
+            "lookalike_tld_swap": 3,
+            "lookalike_typo": 3,
+            "digit_heavy": 2
+          },
+          "positiveHits": {}
+        },
+        "template:parcel_fee": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 189,
+              "n": 189,
+              "rate": 1,
+              "ci95": [
+                0.98008,
+                1
+              ]
+            },
+            "medium": {
+              "k": 187,
+              "n": 189,
+              "rate": 0.989418,
+              "ci95": [
+                0.962244,
+                0.997093
+              ]
+            },
+            "high": {
+              "k": 171,
+              "n": 189,
+              "rate": 0.904762,
+              "ci95": [
+                0.854491,
+                0.938907
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 2,
+            "medium": 16,
+            "high": 171
+          },
+          "ruleHits": {
+            "scam_phrases_logistics": 187,
+            "sensitive_card": 183,
+            "sensitive_card_full": 183,
+            "brand_impersonation_form": 164,
+            "scam_phrases_urgency": 130,
+            "lookalike_and_claim": 107,
+            "suspicious_tld": 84,
+            "domain_pattern_model": 81,
+            "cross_domain_form": 56,
+            "sensitive_otp": 55,
+            "lookalike_combo": 41,
+            "free_hosting": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_homoglyph": 21,
+            "lookalike_subdomain": 20,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 12,
+            "brand_claim_unofficial": 4,
+            "lookalike_combo_typo": 2,
+            "digit_heavy": 1,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:parcel_fee": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 162,
+              "n": 162,
+              "rate": 1,
+              "ci95": [
+                0.976837,
+                1
+              ]
+            },
+            "medium": {
+              "k": 160,
+              "n": 162,
+              "rate": 0.987654,
+              "ci95": [
+                0.956109,
+                0.996608
+              ]
+            },
+            "high": {
+              "k": 147,
+              "n": 162,
+              "rate": 0.907407,
+              "ci95": [
+                0.852857,
+                0.943084
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 2,
+            "medium": 13,
+            "high": 147
+          },
+          "ruleHits": {
+            "scam_phrases_logistics": 160,
+            "sensitive_card": 158,
+            "sensitive_card_full": 158,
+            "brand_impersonation_form": 141,
+            "scam_phrases_urgency": 115,
+            "lookalike_and_claim": 107,
+            "suspicious_tld": 69,
+            "domain_pattern_model": 62,
+            "cross_domain_form": 50,
+            "sensitive_otp": 46,
+            "lookalike_combo": 41,
+            "free_hosting": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_homoglyph": 21,
+            "lookalike_subdomain": 20,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 12,
+            "brand_claim_unofficial": 3,
+            "lookalike_combo_typo": 2,
+            "digit_heavy": 1,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "template:crypto_wallet_connect": {
+          "n": 168,
+          "flagged": {
+            "low": {
+              "k": 168,
+              "n": 168,
+              "rate": 1,
+              "ci95": [
+                0.977645,
+                1
+              ]
+            },
+            "medium": {
+              "k": 166,
+              "n": 168,
+              "rate": 0.988095,
+              "ci95": [
+                0.957639,
+                0.996729
+              ]
+            },
+            "high": {
+              "k": 159,
+              "n": 168,
+              "rate": 0.946429,
+              "ci95": [
+                0.901335,
+                0.971563
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 2,
+            "medium": 7,
+            "high": 159
+          },
+          "ruleHits": {
+            "scam_phrases_gambling_crypto": 168,
+            "brand_impersonation_form": 114,
+            "lookalike_and_claim": 114,
+            "sensitive_password": 114,
+            "null_links": 105,
+            "domain_pattern_model": 104,
+            "scam_phrases_urgency": 94,
+            "brand_resource_hotlink": 81,
+            "suspicious_tld": 72,
+            "brand_claim_unofficial": 54,
+            "contact_push": 48,
+            "lookalike_combo": 39,
+            "cross_domain_form": 30,
+            "lookalike_subdomain": 25,
+            "free_hosting": 24,
+            "lookalike_homoglyph": 21,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_typo": 18,
+            "lookalike_tld_swap": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:crypto_wallet_connect": {
+          "n": 144,
+          "flagged": {
+            "low": {
+              "k": 144,
+              "n": 144,
+              "rate": 1,
+              "ci95": [
+                0.974016,
+                1
+              ]
+            },
+            "medium": {
+              "k": 143,
+              "n": 144,
+              "rate": 0.993056,
+              "ci95": [
+                0.961715,
+                0.998773
+              ]
+            },
+            "high": {
+              "k": 139,
+              "n": 144,
+              "rate": 0.965278,
+              "ci95": [
+                0.921297,
+                0.985079
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 1,
+            "medium": 4,
+            "high": 139
+          },
+          "ruleHits": {
+            "scam_phrases_gambling_crypto": 144,
+            "lookalike_and_claim": 114,
+            "brand_impersonation_form": 96,
+            "sensitive_password": 96,
+            "domain_pattern_model": 90,
+            "null_links": 87,
+            "scam_phrases_urgency": 83,
+            "brand_resource_hotlink": 72,
+            "suspicious_tld": 59,
+            "brand_claim_unofficial": 48,
+            "contact_push": 39,
+            "lookalike_combo": 39,
+            "lookalike_subdomain": 25,
+            "cross_domain_form": 24,
+            "free_hosting": 24,
+            "lookalike_homoglyph": 21,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_typo": 18,
+            "lookalike_tld_swap": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        }
+      },
+      "skipped": {},
+      "latencyMs": {
+        "n": 1107,
+        "mean": 0.1128,
+        "p50": 0.1112,
+        "p95": 0.147,
+        "p99": 0.2032,
+        "max": 1.2636
+      },
+      "missedSample": [
+        {
+          "key": "s-crypto_wallet_connect-okx-homoglyph-1",
+          "url": "https://0kx.com/connect",
+          "registrableDomain": "0kx.com",
+          "score": 35,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "scam_phrases_gambling_crypto",
+              "points": 20,
+              "title": "出現博弈與虛擬貨幣常見用語",
+              "detail": "網頁出現 3 個博弈與虛擬貨幣常見說法，例如「助記詞」、「connect」、「wallet」。"
+            },
+            {
+              "id": "brand_claim_unofficial",
+              "points": 15,
+              "title": "網頁自稱品牌但非官方網站",
+              "detail": "網頁的標題或標誌顯示為「OKX」，但「0kx.com」並不是 OKX 的官方網域。"
+            }
+          ],
+          "template": "crypto_wallet_connect",
+          "variant": "homoglyph",
+          "brand": "okx",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-parcel_fee-ups-typo-2",
+          "url": "https://uos.com/delivery/update",
+          "registrableDomain": "uos.com",
+          "score": 36,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "scam_phrases_logistics",
+              "points": 16,
+              "title": "出現物流包裹詐騙常見用語",
+              "detail": "網頁出現 2 個物流包裹詐騙常見說法，例如「地址不完整」、「補繳關稅」。"
+            },
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            }
+          ],
+          "template": "parcel_fee",
+          "variant": "typo",
+          "brand": "ups",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-parcel_fee-ups-combo-2",
+          "url": "https://ups-delivery-logistics.vip/parcel?id=1",
+          "registrableDomain": "ups-delivery-logistics.vip",
+          "score": 38,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "scam_phrases_logistics",
+              "points": 10,
+              "title": "出現物流包裹詐騙常見用語",
+              "detail": "網頁出現 1 個物流包裹詐騙常見說法，例如「補繳關稅」。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 8,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.vip」在 165 公布的詐騙網站中出現的比例，約為一般網站的 6 倍。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            }
+          ],
+          "template": "parcel_fee",
+          "variant": "combo",
+          "brand": "ups",
+          "group": "lookalike"
+        }
+      ],
+      "missedSampleSlice": "lookalike"
+    },
+    "benign": {
+      "slices": {
+        "all": {
+          "n": 526,
+          "flagged": {
+            "low": {
+              "k": 114,
+              "n": 526,
+              "rate": 0.21673,
+              "ci95": [
+                0.183641,
+                0.253926
+              ]
+            },
+            "medium": {
+              "k": 24,
+              "n": 526,
+              "rate": 0.045627,
+              "ci95": [
+                0.030851,
+                0.066993
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 526,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.00725
+              ]
+            }
+          },
+          "levels": {
+            "safe": 412,
+            "low": 90,
+            "medium": 24,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 281,
+            "domain_pattern_model": 73,
+            "brand_claim_unofficial": 58,
+            "scam_phrases_gambling_crypto": 52,
+            "sensitive_card": 45,
+            "sensitive_card_full": 45,
+            "sensitive_password": 39,
+            "scam_phrases_shopping": 34,
+            "suspicious_tld": 33,
+            "scam_phrases_government": 27,
+            "scam_phrases_investment": 16,
+            "scam_phrases_bank_phishing": 15,
+            "contact_push": 14,
+            "scam_phrases_logistics": 13
+          },
+          "positiveHits": {
+            "awareness_context": 120,
+            "official_domain": 106
+          }
+        },
+        "template:bank_login_otp": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "variant:official": {
+          "n": 106,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            }
+          },
+          "levels": {
+            "safe": 106,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 106
+          }
+        },
+        "group:official": {
+          "n": 106,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            }
+          },
+          "levels": {
+            "safe": 106,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 106
+          }
+        },
+        "template:installment_cancel": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:fake_investment_line": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:etc_fine_payment": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:parcel_fee": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:crypto_wallet_connect": {
+          "n": 16,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 16,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.193608
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 16,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.193608
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 16,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.193608
+              ]
+            }
+          },
+          "levels": {
+            "safe": 16,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 16
+          }
+        },
+        "template:generic_shop": {
+          "n": 200,
+          "flagged": {
+            "low": {
+              "k": 69,
+              "n": 200,
+              "rate": 0.345,
+              "ci95": [
+                0.282598,
+                0.413244
+              ]
+            },
+            "medium": {
+              "k": 14,
+              "n": 200,
+              "rate": 0.07,
+              "ci95": [
+                0.042152,
+                0.114055
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 200,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.018845
+              ]
+            }
+          },
+          "levels": {
+            "safe": 131,
+            "low": 55,
+            "medium": 14,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 200,
+            "domain_pattern_model": 47,
+            "sensitive_card": 45,
+            "sensitive_card_full": 45,
+            "sensitive_password": 39,
+            "suspicious_tld": 20
+          },
+          "positiveHits": {}
+        },
+        "variant:contact": {
+          "n": 62,
+          "flagged": {
+            "low": {
+              "k": 12,
+              "n": 62,
+              "rate": 0.193548,
+              "ci95": [
+                0.114338,
+                0.308518
+              ]
+            },
+            "medium": {
+              "k": 5,
+              "n": 62,
+              "rate": 0.080645,
+              "ci95": [
+                0.034938,
+                0.175286
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 62,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.058344
+              ]
+            }
+          },
+          "levels": {
+            "safe": 50,
+            "low": 7,
+            "medium": 5,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 62,
+            "domain_pattern_model": 17,
+            "suspicious_tld": 6
+          },
+          "positiveHits": {}
+        },
+        "group:generic_shop": {
+          "n": 200,
+          "flagged": {
+            "low": {
+              "k": 69,
+              "n": 200,
+              "rate": 0.345,
+              "ci95": [
+                0.282598,
+                0.413244
+              ]
+            },
+            "medium": {
+              "k": 14,
+              "n": 200,
+              "rate": 0.07,
+              "ci95": [
+                0.042152,
+                0.114055
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 200,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.018845
+              ]
+            }
+          },
+          "levels": {
+            "safe": 131,
+            "low": 55,
+            "medium": 14,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 200,
+            "domain_pattern_model": 47,
+            "sensitive_card": 45,
+            "sensitive_card_full": 45,
+            "sensitive_password": 39,
+            "suspicious_tld": 20
+          },
+          "positiveHits": {}
+        },
+        "variant:login": {
+          "n": 39,
+          "flagged": {
+            "low": {
+              "k": 7,
+              "n": 39,
+              "rate": 0.179487,
+              "ci95": [
+                0.089773,
+                0.32668
+              ]
+            },
+            "medium": {
+              "k": 2,
+              "n": 39,
+              "rate": 0.051282,
+              "ci95": [
+                0.014178,
+                0.168856
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 39,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.089667
+              ]
+            }
+          },
+          "levels": {
+            "safe": 32,
+            "low": 5,
+            "medium": 2,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 39,
+            "sensitive_password": 39,
+            "domain_pattern_model": 12,
+            "suspicious_tld": 3
+          },
+          "positiveHits": {}
+        },
+        "variant:checkout": {
+          "n": 99,
+          "flagged": {
+            "low": {
+              "k": 50,
+              "n": 99,
+              "rate": 0.505051,
+              "ci95": [
+                0.408232,
+                0.601492
+              ]
+            },
+            "medium": {
+              "k": 7,
+              "n": 99,
+              "rate": 0.070707,
+              "ci95": [
+                0.03467,
+                0.138815
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 99,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.037353
+              ]
+            }
+          },
+          "levels": {
+            "safe": 49,
+            "low": 43,
+            "medium": 7,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 99,
+            "sensitive_card": 45,
+            "sensitive_card_full": 45,
+            "domain_pattern_model": 18,
+            "suspicious_tld": 11
+          },
+          "positiveHits": {}
+        },
+        "template:news_awareness": {
+          "n": 120,
+          "flagged": {
+            "low": {
+              "k": 16,
+              "n": 120,
+              "rate": 0.133333,
+              "ci95": [
+                0.083766,
+                0.205648
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            }
+          },
+          "levels": {
+            "safe": 104,
+            "low": 16,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {
+            "brand_claim_unofficial": 58,
+            "scam_phrases_shopping": 34,
+            "scam_phrases_government": 27,
+            "scam_phrases_contact_push": 16,
+            "scam_phrases_investment": 16,
+            "scam_phrases_bank_phishing": 15,
+            "scam_phrases_gambling_crypto": 15,
+            "scam_phrases_logistics": 13
+          },
+          "positiveHits": {
+            "awareness_context": 120
+          }
+        },
+        "variant:news": {
+          "n": 120,
+          "flagged": {
+            "low": {
+              "k": 16,
+              "n": 120,
+              "rate": 0.133333,
+              "ci95": [
+                0.083766,
+                0.205648
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            }
+          },
+          "levels": {
+            "safe": 104,
+            "low": 16,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {
+            "brand_claim_unofficial": 58,
+            "scam_phrases_shopping": 34,
+            "scam_phrases_government": 27,
+            "scam_phrases_contact_push": 16,
+            "scam_phrases_investment": 16,
+            "scam_phrases_bank_phishing": 15,
+            "scam_phrases_gambling_crypto": 15,
+            "scam_phrases_logistics": 13
+          },
+          "positiveHits": {
+            "awareness_context": 120
+          }
+        },
+        "group:news_awareness": {
+          "n": 120,
+          "flagged": {
+            "low": {
+              "k": 16,
+              "n": 120,
+              "rate": 0.133333,
+              "ci95": [
+                0.083766,
+                0.205648
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            }
+          },
+          "levels": {
+            "safe": 104,
+            "low": 16,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {
+            "brand_claim_unofficial": 58,
+            "scam_phrases_shopping": 34,
+            "scam_phrases_government": 27,
+            "scam_phrases_contact_push": 16,
+            "scam_phrases_investment": 16,
+            "scam_phrases_bank_phishing": 15,
+            "scam_phrases_gambling_crypto": 15,
+            "scam_phrases_logistics": 13
+          },
+          "positiveHits": {
+            "awareness_context": 120
+          }
+        },
+        "template:finance_blog": {
+          "n": 100,
+          "flagged": {
+            "low": {
+              "k": 29,
+              "n": 100,
+              "rate": 0.29,
+              "ci95": [
+                0.210148,
+                0.385389
+              ]
+            },
+            "medium": {
+              "k": 10,
+              "n": 100,
+              "rate": 0.1,
+              "ci95": [
+                0.055229,
+                0.174366
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 100,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.036993
+              ]
+            }
+          },
+          "levels": {
+            "safe": 71,
+            "low": 19,
+            "medium": 10,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 65,
+            "scam_phrases_gambling_crypto": 37,
+            "domain_pattern_model": 26,
+            "contact_push": 14,
+            "suspicious_tld": 13
+          },
+          "positiveHits": {}
+        },
+        "variant:finance_blog": {
+          "n": 63,
+          "flagged": {
+            "low": {
+              "k": 8,
+              "n": 63,
+              "rate": 0.126984,
+              "ci95": [
+                0.065773,
+                0.23107
+              ]
+            },
+            "medium": {
+              "k": 2,
+              "n": 63,
+              "rate": 0.031746,
+              "ci95": [
+                0.00875,
+                0.108565
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 63,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.057471
+              ]
+            }
+          },
+          "levels": {
+            "safe": 55,
+            "low": 6,
+            "medium": 2,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 43,
+            "domain_pattern_model": 16,
+            "suspicious_tld": 8
+          },
+          "positiveHits": {}
+        },
+        "group:finance_blog": {
+          "n": 100,
+          "flagged": {
+            "low": {
+              "k": 29,
+              "n": 100,
+              "rate": 0.29,
+              "ci95": [
+                0.210148,
+                0.385389
+              ]
+            },
+            "medium": {
+              "k": 10,
+              "n": 100,
+              "rate": 0.1,
+              "ci95": [
+                0.055229,
+                0.174366
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 100,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.036993
+              ]
+            }
+          },
+          "levels": {
+            "safe": 71,
+            "low": 19,
+            "medium": 10,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_contact_push": 65,
+            "scam_phrases_gambling_crypto": 37,
+            "domain_pattern_model": 26,
+            "contact_push": 14,
+            "suspicious_tld": 13
+          },
+          "positiveHits": {}
+        },
+        "variant:crypto_blog": {
+          "n": 37,
+          "flagged": {
+            "low": {
+              "k": 21,
+              "n": 37,
+              "rate": 0.567568,
+              "ci95": [
+                0.409142,
+                0.713283
+              ]
+            },
+            "medium": {
+              "k": 8,
+              "n": 37,
+              "rate": 0.216216,
+              "ci95": [
+                0.113865,
+                0.371951
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 37,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.094058
+              ]
+            }
+          },
+          "levels": {
+            "safe": 16,
+            "low": 13,
+            "medium": 8,
+            "high": 0
+          },
+          "ruleHits": {
+            "scam_phrases_gambling_crypto": 37,
+            "scam_phrases_contact_push": 22,
+            "contact_push": 14,
+            "domain_pattern_model": 10,
+            "suspicious_tld": 5
+          },
+          "positiveHits": {}
+        }
+      },
+      "skipped": {},
+      "latencyMs": {
+        "n": 526,
+        "mean": 0.074,
+        "p50": 0.0783,
+        "p95": 0.1084,
+        "p99": 0.1248,
+        "max": 0.2526
+      },
+      "topFalsePositives": [
+        {
+          "key": "b-generic_shop-48",
+          "url": "https://shop.mapletea.shop/order/step2",
+          "registrableDomain": "mapletea.shop",
+          "score": 67,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「mapletea.shop」的命名特徵（例如「mapl」、「tea」、「maple」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-finance_blog-12",
+          "url": "https://coin-notes.shop/blog/1646932.html",
+          "registrableDomain": "coin-notes.shop",
+          "score": 52,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「coin-notes.shop」的命名特徵（例如「coi」、「coin」、「coi」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "scam_phrases_gambling_crypto",
+              "points": 10,
+              "title": "出現博弈與虛擬貨幣常見用語",
+              "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「助記詞」。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-9",
+          "url": "https://www.coin-notes34.store/posts/4039696",
+          "registrableDomain": "coin-notes34.store",
+          "score": 52,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「coin-notes34.store」的命名特徵（例如「coi」、「coin」、「coi」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            },
+            {
+              "id": "scam_phrases_gambling_crypto",
+              "points": 10,
+              "title": "出現博弈與虛擬貨幣常見用語",
+              "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「助記詞」。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-7",
+          "url": "https://etf-note.shop/blog/997250.html",
+          "registrableDomain": "etf-note.shop",
+          "score": 51,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「etf-note.shop」的命名特徵（例如「et」、「etf」、「-no」）與 165 公布的詐騙網域高度相似（模型評分 97%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "scam_phrases_gambling_crypto",
+              "points": 10,
+              "title": "出現博弈與虛擬貨幣常見用語",
+              "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「助記詞」。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 9,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-generic_shop-40",
+          "url": "https://goldenpetstw.shop/pages/contact-us",
+          "registrableDomain": "goldenpetstw.shop",
+          "score": 51,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「goldenpetstw.shop」的命名特徵（例如「tw」、「gold」、「gold」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 9,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-45",
+          "url": "https://www.maplegardentw.shop/pages/contact-us",
+          "registrableDomain": "maplegardentw.shop",
+          "score": 51,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「maplegardentw.shop」的命名特徵（例如「tw」、「ntw」、「mapl」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 9,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-95",
+          "url": "https://shop.mountainlivingtw.store/about",
+          "registrableDomain": "mountainlivingtw.store",
+          "score": 51,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「mountainlivingtw.store」的命名特徵（例如「tw」、「gtw」、「inl」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 9,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-185",
+          "url": "https://shop.maplecoffeetw.shop/member/login",
+          "registrableDomain": "maplecoffeetw.shop",
+          "score": 50,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「maplecoffeetw.shop」的命名特徵（例如「tw」、「etw」、「mapl」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            },
+            {
+              "id": "sensitive_password",
+              "points": 3,
+              "title": "網頁有密碼欄位",
+              "detail": "網頁要求輸入密碼。請先確認網址是官方網站再登入。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "login",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-195",
+          "url": "https://shop.ocean-shoes.shop/order/step2",
+          "registrableDomain": "ocean-shoes.shop",
+          "score": 47,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「ocean-shoes.shop」的命名特徵（例如「-sho」、「sho」、「-sh」）與 165 公布的詐騙網域高度相似（模型評分 98%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-30",
+          "url": "https://shop.sunnybakery.shop/order/step2",
+          "registrableDomain": "sunnybakery.shop",
+          "score": 47,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「sunnybakery.shop」的命名特徵（例如「ery」、「kery」、「bak」）與 165 公布的詐騙網域高度相似（模型評分 78%）。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-149",
+          "url": "https://www.mistylivingtw.tw/checkout",
+          "registrableDomain": "mistylivingtw.tw",
+          "score": 45,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「mistylivingtw.tw」的命名特徵（例如「tw」、「gtw」、「ngtw」）與 165 公布的詐騙網域高度相似（模型評分 90%）。"
+            },
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-177",
+          "url": "https://bluefarmtw.tw/order/step2",
+          "registrableDomain": "bluefarmtw.tw",
+          "score": 45,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「bluefarmtw.tw」的命名特徵（例如「tw」、「uef」、「mtw」）與 165 公布的詐騙網域高度相似（模型評分 94%）。"
+            },
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-198",
+          "url": "https://rivertoystw.tw/cart/checkout",
+          "registrableDomain": "rivertoystw.tw",
+          "score": 45,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「rivertoystw.tw」的命名特徵（例如「tw」、「yst」、「stw」）與 165 公布的詐騙網域高度相似（模型評分 93%）。"
+            },
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-7",
+          "url": "https://sunnyteatw.tw/cart/checkout",
+          "registrableDomain": "sunnyteatw.tw",
+          "score": 45,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「sunnyteatw.tw」的命名特徵（例如「tw」、「tea」）與 165 公布的詐騙網域高度相似（模型評分 93%）。"
+            },
+            {
+              "id": "sensitive_card",
+              "points": 12,
+              "title": "要求輸入信用卡號",
+              "detail": "網頁有信用卡號輸入欄位。請先確認這是你信任的官方網站，再輸入卡號。"
+            },
+            {
+              "id": "sensitive_card_full",
+              "points": 8,
+              "title": "要求完整信用卡資料",
+              "detail": "網頁同時要求信用卡號與安全碼、信用卡有效期限，這些資料一旦外洩就可能被盜刷。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 5,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-finance_blog-22",
+          "url": "https://www.moneydiary78.com.tw/blog/3389892.html",
+          "registrableDomain": "moneydiary78.com.tw",
+          "score": 44,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "contact_push",
+              "points": 15,
+              "title": "引導加入 LINE 等私人通訊",
+              "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「moneydiary78.com.tw」的命名特徵（例如「78」、「mone」、「oney」）與 165 公布的詐騙網域高度相似（模型評分 65%）。"
+            },
+            {
+              "id": "scam_phrases_gambling_crypto",
+              "points": 10,
+              "title": "出現博弈與虛擬貨幣常見用語",
+              "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「助記詞」。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 9,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-49",
+          "url": "https://www.coin-notes.com.tw/blog/1081655.html",
+          "registrableDomain": "coin-notes.com.tw",
+          "score": 44,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "contact_push",
+              "points": 15,
+              "title": "引導加入 LINE 等私人通訊",
+              "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「coin-notes.com.tw」的命名特徵（例如「coi」、「coin」、「coi」）與 165 公布的詐騙網域高度相似（模型評分 68%）。"
+            },
+            {
+              "id": "scam_phrases_gambling_crypto",
+              "points": 10,
+              "title": "出現博弈與虛擬貨幣常見用語",
+              "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「助記詞」。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 9,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-generic_shop-174",
+          "url": "https://shop.littlegoodstw.store/pages/contact-us",
+          "registrableDomain": "littlegoodstw.store",
+          "score": 44,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「littlegoodstw.store」的命名特徵（例如「tw」、「stw」、「stw」）與 165 公布的詐騙網域高度相似（模型評分 96%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 12,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 3 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」、「專屬助理」。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-finance_blog-67",
+          "url": "https://www.moneydiary68.store/posts/2146431",
+          "registrableDomain": "moneydiary68.store",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「moneydiary68.store」的命名特徵（例如「68」、「mone」、「oney」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "finance_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-82",
+          "url": "https://etf-note.shop/blog/5855487.html",
+          "registrableDomain": "etf-note.shop",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「etf-note.shop」的命名特徵（例如「et」、「etf」、「-no」）與 165 公布的詐騙網域高度相似（模型評分 97%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "scam_phrases_gambling_crypto",
+              "points": 10,
+              "title": "出現博弈與虛擬貨幣常見用語",
+              "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「助記詞」。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-33",
+          "url": "https://moneydiary.store/archives/4091284",
+          "registrableDomain": "moneydiary.store",
+          "score": 41,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「moneydiary.store」的命名特徵（例如「mone」、「oney」、「ydi」）與 165 公布的詐騙網域高度相似（模型評分 90%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            },
+            {
+              "id": "scam_phrases_contact_push",
+              "points": 9,
+              "title": "出現引導私下聯繫常見用語",
+              "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "finance_blog",
+          "brand": null,
+          "group": "finance_blog"
+        }
+      ]
+    }
+  },
+  "urlOnly": {
+    "scam": {
+      "slices": {
+        "all": {
+          "n": 1107,
+          "flagged": {
+            "low": {
+              "k": 820,
+              "n": 1107,
+              "rate": 0.740741,
+              "ci95": [
+                0.714124,
+                0.765692
+              ]
+            },
+            "medium": {
+              "k": 575,
+              "n": 1107,
+              "rate": 0.519422,
+              "ci95": [
+                0.489974,
+                0.548736
+              ]
+            },
+            "high": {
+              "k": 188,
+              "n": 1107,
+              "rate": 0.169828,
+              "ci95": [
+                0.14886,
+                0.19308
+              ]
+            }
+          },
+          "levels": {
+            "safe": 287,
+            "low": 245,
+            "medium": 387,
+            "high": 188
+          },
+          "ruleHits": {
+            "domain_pattern_model": 506,
+            "suspicious_tld": 475,
+            "lookalike_combo": 219,
+            "free_hosting": 159,
+            "lookalike_subdomain": 155,
+            "lookalike_homoglyph": 132,
+            "idn_mixed_script": 119,
+            "punycode_domain": 119,
+            "lookalike_typo": 73,
+            "lookalike_tld_swap": 63,
+            "digit_heavy": 17,
+            "lookalike_combo_typo": 12,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "template:bank_login_otp": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 134,
+              "n": 189,
+              "rate": 0.708995,
+              "ci95": [
+                0.640587,
+                0.769076
+              ]
+            },
+            "medium": {
+              "k": 99,
+              "n": 189,
+              "rate": 0.52381,
+              "ci95": [
+                0.452844,
+                0.593826
+              ]
+            },
+            "high": {
+              "k": 32,
+              "n": 189,
+              "rate": 0.169312,
+              "ci95": [
+                0.12256,
+                0.229239
+              ]
+            }
+          },
+          "levels": {
+            "safe": 55,
+            "low": 35,
+            "medium": 67,
+            "high": 32
+          },
+          "ruleHits": {
+            "suspicious_tld": 82,
+            "domain_pattern_model": 69,
+            "lookalike_combo": 33,
+            "lookalike_subdomain": 32,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 24,
+            "punycode_domain": 24,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 10,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "variant:typo": {
+          "n": 156,
+          "flagged": {
+            "low": {
+              "k": 106,
+              "n": 156,
+              "rate": 0.679487,
+              "ci95": [
+                0.602699,
+                0.747648
+              ]
+            },
+            "medium": {
+              "k": 80,
+              "n": 156,
+              "rate": 0.512821,
+              "ci95": [
+                0.435024,
+                0.59
+              ]
+            },
+            "high": {
+              "k": 22,
+              "n": 156,
+              "rate": 0.141026,
+              "ci95": [
+                0.095011,
+                0.204295
+              ]
+            }
+          },
+          "levels": {
+            "safe": 50,
+            "low": 26,
+            "medium": 58,
+            "high": 22
+          },
+          "ruleHits": {
+            "lookalike_typo": 72,
+            "domain_pattern_model": 68,
+            "suspicious_tld": 65,
+            "lookalike_combo_typo": 12,
+            "lookalike_combo": 5
+          },
+          "positiveHits": {}
+        },
+        "lookalike": {
+          "n": 948,
+          "flagged": {
+            "low": {
+              "k": 752,
+              "n": 948,
+              "rate": 0.793249,
+              "ci95": [
+                0.766311,
+                0.81782
+              ]
+            },
+            "medium": {
+              "k": 557,
+              "n": 948,
+              "rate": 0.587553,
+              "ci95": [
+                0.555924,
+                0.618475
+              ]
+            },
+            "high": {
+              "k": 188,
+              "n": 948,
+              "rate": 0.198312,
+              "ci95": [
+                0.17417,
+                0.22489
+              ]
+            }
+          },
+          "levels": {
+            "safe": 196,
+            "low": 195,
+            "medium": 369,
+            "high": 188
+          },
+          "ruleHits": {
+            "domain_pattern_model": 415,
+            "suspicious_tld": 391,
+            "lookalike_combo": 219,
+            "free_hosting": 159,
+            "lookalike_subdomain": 155,
+            "lookalike_homoglyph": 132,
+            "idn_mixed_script": 119,
+            "punycode_domain": 119,
+            "lookalike_typo": 73,
+            "lookalike_tld_swap": 63,
+            "digit_heavy": 17,
+            "lookalike_combo_typo": 12,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:bank_login_otp": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 127,
+              "n": 162,
+              "rate": 0.783951,
+              "ci95": [
+                0.714393,
+                0.840353
+              ]
+            },
+            "medium": {
+              "k": 95,
+              "n": 162,
+              "rate": 0.58642,
+              "ci95": [
+                0.509439,
+                0.659397
+              ]
+            },
+            "high": {
+              "k": 32,
+              "n": 162,
+              "rate": 0.197531,
+              "ci95": [
+                0.143539,
+                0.265535
+              ]
+            }
+          },
+          "levels": {
+            "safe": 35,
+            "low": 32,
+            "medium": 63,
+            "high": 32
+          },
+          "ruleHits": {
+            "suspicious_tld": 63,
+            "domain_pattern_model": 59,
+            "lookalike_combo": 33,
+            "lookalike_subdomain": 32,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 24,
+            "punycode_domain": 24,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 10,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "variant:homoglyph": {
+          "n": 156,
+          "flagged": {
+            "low": {
+              "k": 152,
+              "n": 156,
+              "rate": 0.974359,
+              "ci95": [
+                0.935933,
+                0.989985
+              ]
+            },
+            "medium": {
+              "k": 133,
+              "n": 156,
+              "rate": 0.852564,
+              "ci95": [
+                0.788479,
+                0.899703
+              ]
+            },
+            "high": {
+              "k": 104,
+              "n": 156,
+              "rate": 0.666667,
+              "ci95": [
+                0.589472,
+                0.735851
+              ]
+            }
+          },
+          "levels": {
+            "safe": 4,
+            "low": 19,
+            "medium": 29,
+            "high": 104
+          },
+          "ruleHits": {
+            "lookalike_homoglyph": 132,
+            "idn_mixed_script": 119,
+            "punycode_domain": 119,
+            "suspicious_tld": 47,
+            "domain_pattern_model": 31
+          },
+          "positiveHits": {}
+        },
+        "variant:combo": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 136,
+              "n": 159,
+              "rate": 0.855346,
+              "ci95": [
+                0.792291,
+                0.901636
+              ]
+            },
+            "medium": {
+              "k": 95,
+              "n": 159,
+              "rate": 0.597484,
+              "ci95": [
+                0.519828,
+                0.670541
+              ]
+            },
+            "high": {
+              "k": 34,
+              "n": 159,
+              "rate": 0.213836,
+              "ci95": [
+                0.157252,
+                0.283922
+              ]
+            }
+          },
+          "levels": {
+            "safe": 23,
+            "low": 41,
+            "medium": 61,
+            "high": 34
+          },
+          "ruleHits": {
+            "lookalike_combo": 116,
+            "domain_pattern_model": 111,
+            "suspicious_tld": 90,
+            "digit_heavy": 1,
+            "lookalike_typo": 1,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "variant:subdomain": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 143,
+              "n": 159,
+              "rate": 0.899371,
+              "ci95": [
+                0.842793,
+                0.937106
+              ]
+            },
+            "medium": {
+              "k": 83,
+              "n": 159,
+              "rate": 0.522013,
+              "ci95": [
+                0.444771,
+                0.598216
+              ]
+            },
+            "high": {
+              "k": 11,
+              "n": 159,
+              "rate": 0.069182,
+              "ci95": [
+                0.039066,
+                0.119625
+              ]
+            }
+          },
+          "levels": {
+            "safe": 16,
+            "low": 60,
+            "medium": 72,
+            "high": 11
+          },
+          "ruleHits": {
+            "lookalike_subdomain": 131,
+            "suspicious_tld": 94,
+            "domain_pattern_model": 81
+          },
+          "positiveHits": {}
+        },
+        "variant:tld_swap": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 91,
+              "n": 159,
+              "rate": 0.572327,
+              "ci95": [
+                0.494614,
+                0.646628
+              ]
+            },
+            "medium": {
+              "k": 44,
+              "n": 159,
+              "rate": 0.27673,
+              "ci95": [
+                0.213081,
+                0.350912
+              ]
+            },
+            "high": {
+              "k": 6,
+              "n": 159,
+              "rate": 0.037736,
+              "ci95": [
+                0.017407,
+                0.079874
+              ]
+            }
+          },
+          "levels": {
+            "safe": 68,
+            "low": 47,
+            "medium": 38,
+            "high": 6
+          },
+          "ruleHits": {
+            "domain_pattern_model": 85,
+            "suspicious_tld": 84,
+            "lookalike_tld_swap": 63
+          },
+          "positiveHits": {}
+        },
+        "variant:free_hosting": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 124,
+              "n": 159,
+              "rate": 0.779874,
+              "ci95": [
+                0.709293,
+                0.837251
+              ]
+            },
+            "medium": {
+              "k": 122,
+              "n": 159,
+              "rate": 0.767296,
+              "ci95": [
+                0.695784,
+                0.826196
+              ]
+            },
+            "high": {
+              "k": 11,
+              "n": 159,
+              "rate": 0.069182,
+              "ci95": [
+                0.039066,
+                0.119625
+              ]
+            }
+          },
+          "levels": {
+            "safe": 35,
+            "low": 2,
+            "medium": 111,
+            "high": 11
+          },
+          "ruleHits": {
+            "free_hosting": 159,
+            "lookalike_combo": 98,
+            "domain_pattern_model": 39,
+            "lookalike_subdomain": 24,
+            "digit_heavy": 16,
+            "suspicious_tld": 11
+          },
+          "positiveHits": {}
+        },
+        "variant:unbranded": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 68,
+              "n": 159,
+              "rate": 0.427673,
+              "ci95": [
+                0.353372,
+                0.505386
+              ]
+            },
+            "medium": {
+              "k": 18,
+              "n": 159,
+              "rate": 0.113208,
+              "ci95": [
+                0.072819,
+                0.171845
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 159,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.02359
+              ]
+            }
+          },
+          "levels": {
+            "safe": 91,
+            "low": 50,
+            "medium": 18,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 91,
+            "suspicious_tld": 84
+          },
+          "positiveHits": {}
+        },
+        "unbranded": {
+          "n": 159,
+          "flagged": {
+            "low": {
+              "k": 68,
+              "n": 159,
+              "rate": 0.427673,
+              "ci95": [
+                0.353372,
+                0.505386
+              ]
+            },
+            "medium": {
+              "k": 18,
+              "n": 159,
+              "rate": 0.113208,
+              "ci95": [
+                0.072819,
+                0.171845
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 159,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.02359
+              ]
+            }
+          },
+          "levels": {
+            "safe": 91,
+            "low": 50,
+            "medium": 18,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 91,
+            "suspicious_tld": 84
+          },
+          "positiveHits": {}
+        },
+        "template:installment_cancel": {
+          "n": 183,
+          "flagged": {
+            "low": {
+              "k": 155,
+              "n": 183,
+              "rate": 0.846995,
+              "ci95": [
+                0.787751,
+                0.891969
+              ]
+            },
+            "medium": {
+              "k": 121,
+              "n": 183,
+              "rate": 0.661202,
+              "ci95": [
+                0.589942,
+                0.725834
+              ]
+            },
+            "high": {
+              "k": 24,
+              "n": 183,
+              "rate": 0.131148,
+              "ci95": [
+                0.089739,
+                0.187724
+              ]
+            }
+          },
+          "levels": {
+            "safe": 28,
+            "low": 34,
+            "medium": 97,
+            "high": 24
+          },
+          "ruleHits": {
+            "domain_pattern_model": 88,
+            "suspicious_tld": 86,
+            "lookalike_combo": 43,
+            "lookalike_subdomain": 31,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 24,
+            "lookalike_typo": 21,
+            "lookalike_tld_swap": 12,
+            "idn_mixed_script": 11,
+            "punycode_domain": 11,
+            "digit_heavy": 5,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:installment_cancel": {
+          "n": 156,
+          "flagged": {
+            "low": {
+              "k": 141,
+              "n": 156,
+              "rate": 0.903846,
+              "ci95": [
+                0.847419,
+                0.940862
+              ]
+            },
+            "medium": {
+              "k": 117,
+              "n": 156,
+              "rate": 0.75,
+              "ci95": [
+                0.676595,
+                0.811388
+              ]
+            },
+            "high": {
+              "k": 24,
+              "n": 156,
+              "rate": 0.153846,
+              "ci95": [
+                0.105617,
+                0.218714
+              ]
+            }
+          },
+          "levels": {
+            "safe": 15,
+            "low": 24,
+            "medium": 93,
+            "high": 24
+          },
+          "ruleHits": {
+            "domain_pattern_model": 69,
+            "suspicious_tld": 69,
+            "lookalike_combo": 43,
+            "lookalike_subdomain": 31,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 24,
+            "lookalike_typo": 21,
+            "lookalike_tld_swap": 12,
+            "idn_mixed_script": 11,
+            "punycode_domain": 11,
+            "digit_heavy": 5,
+            "lookalike_combo_typo": 3
+          },
+          "positiveHits": {}
+        },
+        "template:fake_investment_line": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 153,
+              "n": 189,
+              "rate": 0.809524,
+              "ci95": [
+                0.747594,
+                0.859122
+              ]
+            },
+            "medium": {
+              "k": 113,
+              "n": 189,
+              "rate": 0.597884,
+              "ci95": [
+                0.526702,
+                0.665165
+              ]
+            },
+            "high": {
+              "k": 48,
+              "n": 189,
+              "rate": 0.253968,
+              "ci95": [
+                0.197239,
+                0.3205
+              ]
+            }
+          },
+          "levels": {
+            "safe": 36,
+            "low": 40,
+            "medium": 65,
+            "high": 48
+          },
+          "ruleHits": {
+            "domain_pattern_model": 93,
+            "suspicious_tld": 68,
+            "lookalike_combo": 46,
+            "lookalike_subdomain": 32,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_tld_swap": 15,
+            "lookalike_typo": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:fake_investment_line": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 143,
+              "n": 162,
+              "rate": 0.882716,
+              "ci95": [
+                0.824085,
+                0.923617
+              ]
+            },
+            "medium": {
+              "k": 112,
+              "n": 162,
+              "rate": 0.691358,
+              "ci95": [
+                0.616482,
+                0.757369
+              ]
+            },
+            "high": {
+              "k": 48,
+              "n": 162,
+              "rate": 0.296296,
+              "ci95": [
+                0.231359,
+                0.370671
+              ]
+            }
+          },
+          "levels": {
+            "safe": 19,
+            "low": 31,
+            "medium": 64,
+            "high": 48
+          },
+          "ruleHits": {
+            "domain_pattern_model": 79,
+            "suspicious_tld": 60,
+            "lookalike_combo": 46,
+            "lookalike_subdomain": 32,
+            "free_hosting": 27,
+            "lookalike_homoglyph": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_tld_swap": 15,
+            "lookalike_typo": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        },
+        "template:etc_fine_payment": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 97,
+              "n": 189,
+              "rate": 0.513228,
+              "ci95": [
+                0.442419,
+                0.583509
+              ]
+            },
+            "medium": {
+              "k": 42,
+              "n": 189,
+              "rate": 0.222222,
+              "ci95": [
+                0.168818,
+                0.286693
+              ]
+            },
+            "high": {
+              "k": 14,
+              "n": 189,
+              "rate": 0.074074,
+              "ci95": [
+                0.044634,
+                0.120483
+              ]
+            }
+          },
+          "levels": {
+            "safe": 92,
+            "low": 55,
+            "medium": 28,
+            "high": 14
+          },
+          "ruleHits": {
+            "suspicious_tld": 83,
+            "domain_pattern_model": 71,
+            "free_hosting": 27,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_combo": 17,
+            "lookalike_subdomain": 15,
+            "lookalike_homoglyph": 12,
+            "lookalike_tld_swap": 3,
+            "lookalike_typo": 3,
+            "digit_heavy": 2
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:etc_fine_payment": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 86,
+              "n": 162,
+              "rate": 0.530864,
+              "ci95": [
+                0.454193,
+                0.606105
+              ]
+            },
+            "medium": {
+              "k": 39,
+              "n": 162,
+              "rate": 0.240741,
+              "ci95": [
+                0.181401,
+                0.312091
+              ]
+            },
+            "high": {
+              "k": 14,
+              "n": 162,
+              "rate": 0.08642,
+              "ci95": [
+                0.052175,
+                0.139824
+              ]
+            }
+          },
+          "levels": {
+            "safe": 76,
+            "low": 47,
+            "medium": 25,
+            "high": 14
+          },
+          "ruleHits": {
+            "suspicious_tld": 71,
+            "domain_pattern_model": 56,
+            "free_hosting": 27,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_combo": 17,
+            "lookalike_subdomain": 15,
+            "lookalike_homoglyph": 12,
+            "lookalike_tld_swap": 3,
+            "lookalike_typo": 3,
+            "digit_heavy": 2
+          },
+          "positiveHits": {}
+        },
+        "template:parcel_fee": {
+          "n": 189,
+          "flagged": {
+            "low": {
+              "k": 140,
+              "n": 189,
+              "rate": 0.740741,
+              "ci95": [
+                0.673908,
+                0.797982
+              ]
+            },
+            "medium": {
+              "k": 93,
+              "n": 189,
+              "rate": 0.492063,
+              "ci95": [
+                0.421661,
+                0.562783
+              ]
+            },
+            "high": {
+              "k": 28,
+              "n": 189,
+              "rate": 0.148148,
+              "ci95": [
+                0.10453,
+                0.205784
+              ]
+            }
+          },
+          "levels": {
+            "safe": 49,
+            "low": 47,
+            "medium": 65,
+            "high": 28
+          },
+          "ruleHits": {
+            "suspicious_tld": 84,
+            "domain_pattern_model": 81,
+            "lookalike_combo": 41,
+            "free_hosting": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_homoglyph": 21,
+            "lookalike_subdomain": 20,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 12,
+            "lookalike_combo_typo": 2,
+            "digit_heavy": 1,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:parcel_fee": {
+          "n": 162,
+          "flagged": {
+            "low": {
+              "k": 127,
+              "n": 162,
+              "rate": 0.783951,
+              "ci95": [
+                0.714393,
+                0.840353
+              ]
+            },
+            "medium": {
+              "k": 89,
+              "n": 162,
+              "rate": 0.549383,
+              "ci95": [
+                0.472505,
+                0.623973
+              ]
+            },
+            "high": {
+              "k": 28,
+              "n": 162,
+              "rate": 0.17284,
+              "ci95": [
+                0.122374,
+                0.238461
+              ]
+            }
+          },
+          "levels": {
+            "safe": 35,
+            "low": 38,
+            "medium": 61,
+            "high": 28
+          },
+          "ruleHits": {
+            "suspicious_tld": 69,
+            "domain_pattern_model": 62,
+            "lookalike_combo": 41,
+            "free_hosting": 27,
+            "idn_mixed_script": 23,
+            "punycode_domain": 23,
+            "lookalike_homoglyph": 21,
+            "lookalike_subdomain": 20,
+            "lookalike_tld_swap": 12,
+            "lookalike_typo": 12,
+            "lookalike_combo_typo": 2,
+            "digit_heavy": 1,
+            "many_hyphens": 1
+          },
+          "positiveHits": {}
+        },
+        "template:crypto_wallet_connect": {
+          "n": 168,
+          "flagged": {
+            "low": {
+              "k": 141,
+              "n": 168,
+              "rate": 0.839286,
+              "ci95": [
+                0.776268,
+                0.887134
+              ]
+            },
+            "medium": {
+              "k": 107,
+              "n": 168,
+              "rate": 0.636905,
+              "ci95": [
+                0.561879,
+                0.70581
+              ]
+            },
+            "high": {
+              "k": 42,
+              "n": 168,
+              "rate": 0.25,
+              "ci95": [
+                0.190606,
+                0.320571
+              ]
+            }
+          },
+          "levels": {
+            "safe": 27,
+            "low": 34,
+            "medium": 65,
+            "high": 42
+          },
+          "ruleHits": {
+            "domain_pattern_model": 104,
+            "suspicious_tld": 72,
+            "lookalike_combo": 39,
+            "lookalike_subdomain": 25,
+            "free_hosting": 24,
+            "lookalike_homoglyph": 21,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_typo": 18,
+            "lookalike_tld_swap": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        },
+        "lookalike_template:crypto_wallet_connect": {
+          "n": 144,
+          "flagged": {
+            "low": {
+              "k": 128,
+              "n": 144,
+              "rate": 0.888889,
+              "ci95": [
+                0.827128,
+                0.930441
+              ]
+            },
+            "medium": {
+              "k": 105,
+              "n": 144,
+              "rate": 0.729167,
+              "ci95": [
+                0.651332,
+                0.795092
+              ]
+            },
+            "high": {
+              "k": 42,
+              "n": 144,
+              "rate": 0.291667,
+              "ci95": [
+                0.223613,
+                0.370547
+              ]
+            }
+          },
+          "levels": {
+            "safe": 16,
+            "low": 23,
+            "medium": 63,
+            "high": 42
+          },
+          "ruleHits": {
+            "domain_pattern_model": 90,
+            "suspicious_tld": 59,
+            "lookalike_combo": 39,
+            "lookalike_subdomain": 25,
+            "free_hosting": 24,
+            "lookalike_homoglyph": 21,
+            "idn_mixed_script": 19,
+            "punycode_domain": 19,
+            "lookalike_typo": 18,
+            "lookalike_tld_swap": 9,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 2
+          },
+          "positiveHits": {}
+        }
+      },
+      "skipped": {},
+      "latencyMs": {
+        "n": 1107,
+        "mean": 0.0651,
+        "p50": 0.0649,
+        "p95": 0.0909,
+        "p99": 0.1054,
+        "max": 0.38
+      },
+      "missedSample": [
+        {
+          "key": "s-etc_fine_payment-water-tld_swap-1",
+          "url": "https://water.online/bill/notice",
+          "registrableDomain": "water.online",
+          "score": 15,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「water.online」的命名特徵（例如「ater」）與 165 公布的詐騙網域高度相似（模型評分 66%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 5,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.online」在 165 公布的詐騙網站中出現的比例，約為一般網站的 3 倍。"
+            }
+          ],
+          "template": "etc_fine_payment",
+          "variant": "tld_swap",
+          "brand": "water",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-fake_investment_line-tpex-tld_swap-2",
+          "url": "https://tpex.com/?ref=fb",
+          "registrableDomain": "tpex.com",
+          "score": 0,
+          "level": "safe",
+          "reasons": [],
+          "template": "fake_investment_line",
+          "variant": "tld_swap",
+          "brand": "tpex",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-parcel_fee-family-tld_swap-2",
+          "url": "https://family.top/delivery/update",
+          "registrableDomain": "family.top",
+          "score": 18,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「family.top」的命名特徵（例如「fami」、「fami」）與 165 公布的詐騙網域高度相似（模型評分 80%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 8,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.top」在 165 公布的詐騙網站中出現的比例，約為一般網站的 20 倍。"
+            }
+          ],
+          "template": "parcel_fee",
+          "variant": "tld_swap",
+          "brand": "family",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-crypto_wallet_connect-binance-combo-1",
+          "url": "https://connectbinance.info/",
+          "registrableDomain": "connectbinance.info",
+          "score": 35,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "lookalike_combo",
+              "points": 35,
+              "title": "網域夾帶知名品牌名稱",
+              "detail": "「connectbinance.info」含有幣安 Binance 的名稱「binance」，卻不是官方網域「binance.com」。詐騙網站常在品牌名稱前後加上 login、tw 等字樣冒充官網。"
+            }
+          ],
+          "template": "crypto_wallet_connect",
+          "variant": "combo",
+          "brand": "binance",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-etc_fine_payment-water-typo-0",
+          "url": "https://watre.me/pay",
+          "registrableDomain": "watre.me",
+          "score": 0,
+          "level": "safe",
+          "reasons": [],
+          "template": "etc_fine_payment",
+          "variant": "typo",
+          "brand": "water",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-etc_fine_payment-npa-homoglyph-0",
+          "url": "https://xn--np-d9b.cc/bill/notice",
+          "registrableDomain": "xn--np-d9b.cc",
+          "score": 31,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "idn_mixed_script",
+              "points": 20,
+              "title": "網域混用不同語系的字母",
+              "detail": "「npα」同時使用拉丁與希臘字母，這種寫法常被用來製造肉眼難以分辨的假網域。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 8,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.cc」在 165 公布的詐騙網站中出現的比例，約為一般網站的 7 倍。"
+            },
+            {
+              "id": "punycode_domain",
+              "points": 3,
+              "title": "使用國際化網域名稱",
+              "detail": "此網站的網域「npα.cc」含有非英文字元（編碼為「xn--np-d9b.cc」）。中文網域本身合法，但也可能被用來混淆視聽，請確認網址正確。"
+            }
+          ],
+          "template": "etc_fine_payment",
+          "variant": "homoglyph",
+          "brand": "npa",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-etc_fine_payment-npa-combo-1",
+          "url": "https://fine-npa.asia/etc/unpaid",
+          "registrableDomain": "fine-npa.asia",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「fine-npa.asia」的命名特徵（例如「ne-」、「fin」、「fine」）與 165 公布的詐騙網域高度相似（模型評分 96%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.asia」在 165 公布的詐騙網站中出現的比例，約為一般網站的 44 倍。"
+            }
+          ],
+          "template": "etc_fine_payment",
+          "variant": "combo",
+          "brand": "npa",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-bank_login_otp-feib-typo-2",
+          "url": "https://fib.top/ebank/login.html",
+          "registrableDomain": "fib.top",
+          "score": 8,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "suspicious_tld",
+              "points": 8,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.top」在 165 公布的詐騙網站中出現的比例，約為一般網站的 20 倍。"
+            }
+          ],
+          "template": "bank_login_otp",
+          "variant": "typo",
+          "brand": "feib",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-parcel_fee-sfexpress-tld_swap-2",
+          "url": "https://sf-express.net/track",
+          "registrableDomain": "sf-express.net",
+          "score": 0,
+          "level": "safe",
+          "reasons": [],
+          "template": "parcel_fee",
+          "variant": "tld_swap",
+          "brand": "sfexpress",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-bank_login_otp-scsb-typo-0",
+          "url": "https://ssb.com.tw/index.php?act=login",
+          "registrableDomain": "ssb.com.tw",
+          "score": 0,
+          "level": "safe",
+          "reasons": [],
+          "template": "bank_login_otp",
+          "variant": "typo",
+          "brand": "scsb",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-fake_investment_line-tpex-typo-2",
+          "url": "https://tpwex.tw/join",
+          "registrableDomain": "tpwex.tw",
+          "score": 20,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「tpwex.tw」的命名特徵（例如「wex」、「ex」、「wex」）與 165 公布的詐騙網域高度相似（模型評分 96%）。"
+            }
+          ],
+          "template": "fake_investment_line",
+          "variant": "typo",
+          "brand": "tpex",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-etc_fine_payment-npa-free_hosting-1",
+          "url": "https://npa-fine.workers.dev/bill/notice",
+          "registrableDomain": "npa-fine.workers.dev",
+          "score": 10,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「workers.dev」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            }
+          ],
+          "template": "etc_fine_payment",
+          "variant": "free_hosting",
+          "brand": "npa",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-crypto_wallet_connect-binance-subdomain-2",
+          "url": "https://binance.rixu369.com/connect",
+          "registrableDomain": "rixu369.com",
+          "score": 35,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "lookalike_subdomain",
+              "points": 35,
+              "title": "子網域偽裝成品牌官網",
+              "detail": "網址開頭的「binance」看似幣安 Binance 官網，但實際網域是「rixu369.com」，與幣安 Binance 官方網域「binance.com」無關。"
+            }
+          ],
+          "template": "crypto_wallet_connect",
+          "variant": "subdomain",
+          "brand": "binance",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-parcel_fee-family-tld_swap-1",
+          "url": "https://family.com/delivery/update",
+          "registrableDomain": "family.com",
+          "score": 0,
+          "level": "safe",
+          "reasons": [],
+          "template": "parcel_fee",
+          "variant": "tld_swap",
+          "brand": "family",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-installment_cancel-yahoo-tld_swap-1",
+          "url": "https://yahoo.info/service/installment",
+          "registrableDomain": "yahoo.info",
+          "score": 0,
+          "level": "safe",
+          "reasons": [],
+          "template": "installment_cancel",
+          "variant": "tld_swap",
+          "brand": "yahoo",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-etc_fine_payment-mof-tld_swap-1",
+          "url": "https://mof.shop/bill/notice",
+          "registrableDomain": "mof.shop",
+          "score": 22,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「mof.shop」的命名特徵（例如「of」）與 165 公布的詐騙網域高度相似（模型評分 88%）。"
+            }
+          ],
+          "template": "etc_fine_payment",
+          "variant": "tld_swap",
+          "brand": "mof",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-etc_fine_payment-mof-typo-2",
+          "url": "https://mfo.xyz/pay",
+          "registrableDomain": "mfo.xyz",
+          "score": 15,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「mfo.xyz」的命名特徵（例如「mf」、「fo」）與 165 公布的詐騙網域高度相似（模型評分 77%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 5,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.xyz」在 165 公布的詐騙網站中出現的比例，約為一般網站的 4 倍。"
+            }
+          ],
+          "template": "etc_fine_payment",
+          "variant": "typo",
+          "brand": "mof",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-etc_fine_payment-bli-tld_swap-1",
+          "url": "https://bli.top/etc/unpaid",
+          "registrableDomain": "bli.top",
+          "score": 8,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "suspicious_tld",
+              "points": 8,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.top」在 165 公布的詐騙網站中出現的比例，約為一般網站的 20 倍。"
+            }
+          ],
+          "template": "etc_fine_payment",
+          "variant": "tld_swap",
+          "brand": "bli",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-installment_cancel-t8591-combo-2",
+          "url": "https://8591-tw.com/cs/form.html",
+          "registrableDomain": "8591-tw.com",
+          "score": 30,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「8591-tw.com」的命名特徵（例如「tw」、「-tw」、「-tw」）與 165 公布的詐騙網域高度相似（模型評分 98%）。"
+            }
+          ],
+          "template": "installment_cancel",
+          "variant": "combo",
+          "brand": "t8591",
+          "group": "lookalike"
+        },
+        {
+          "key": "s-crypto_wallet_connect-coinbase-tld_swap-1",
+          "url": "https://coinbase.tw/",
+          "registrableDomain": "coinbase.tw",
+          "score": 20,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「coinbase.tw」的命名特徵（例如「coi」、「coin」、「coi」）與 165 公布的詐騙網域高度相似（模型評分 93%）。"
+            }
+          ],
+          "template": "crypto_wallet_connect",
+          "variant": "tld_swap",
+          "brand": "coinbase",
+          "group": "lookalike"
+        }
+      ],
+      "missedSampleSlice": "lookalike"
+    },
+    "benign": {
+      "slices": {
+        "all": {
+          "n": 526,
+          "flagged": {
+            "low": {
+              "k": 38,
+              "n": 526,
+              "rate": 0.072243,
+              "ci95": [
+                0.053084,
+                0.097606
+              ]
+            },
+            "medium": {
+              "k": 9,
+              "n": 526,
+              "rate": 0.01711,
+              "ci95": [
+                0.009027,
+                0.032195
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 526,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.00725
+              ]
+            }
+          },
+          "levels": {
+            "safe": 488,
+            "low": 29,
+            "medium": 9,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 73,
+            "suspicious_tld": 33
+          },
+          "positiveHits": {
+            "official_domain": 106
+          }
+        },
+        "template:bank_login_otp": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "variant:official": {
+          "n": 106,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            }
+          },
+          "levels": {
+            "safe": 106,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 106
+          }
+        },
+        "group:official": {
+          "n": 106,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 106,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.034973
+              ]
+            }
+          },
+          "levels": {
+            "safe": 106,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 106
+          }
+        },
+        "template:installment_cancel": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:fake_investment_line": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:etc_fine_payment": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:parcel_fee": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 18,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.175879
+              ]
+            }
+          },
+          "levels": {
+            "safe": 18,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 18
+          }
+        },
+        "template:crypto_wallet_connect": {
+          "n": 16,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 16,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.193608
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 16,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.193608
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 16,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.193608
+              ]
+            }
+          },
+          "levels": {
+            "safe": 16,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {
+            "official_domain": 16
+          }
+        },
+        "template:generic_shop": {
+          "n": 200,
+          "flagged": {
+            "low": {
+              "k": 26,
+              "n": 200,
+              "rate": 0.13,
+              "ci95": [
+                0.090282,
+                0.183664
+              ]
+            },
+            "medium": {
+              "k": 6,
+              "n": 200,
+              "rate": 0.03,
+              "ci95": [
+                0.01382,
+                0.063894
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 200,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.018845
+              ]
+            }
+          },
+          "levels": {
+            "safe": 174,
+            "low": 20,
+            "medium": 6,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 47,
+            "suspicious_tld": 20
+          },
+          "positiveHits": {}
+        },
+        "variant:contact": {
+          "n": 62,
+          "flagged": {
+            "low": {
+              "k": 9,
+              "n": 62,
+              "rate": 0.145161,
+              "ci95": [
+                0.078294,
+                0.253434
+              ]
+            },
+            "medium": {
+              "k": 3,
+              "n": 62,
+              "rate": 0.048387,
+              "ci95": [
+                0.016592,
+                0.13288
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 62,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.058344
+              ]
+            }
+          },
+          "levels": {
+            "safe": 53,
+            "low": 6,
+            "medium": 3,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 17,
+            "suspicious_tld": 6
+          },
+          "positiveHits": {}
+        },
+        "group:generic_shop": {
+          "n": 200,
+          "flagged": {
+            "low": {
+              "k": 26,
+              "n": 200,
+              "rate": 0.13,
+              "ci95": [
+                0.090282,
+                0.183664
+              ]
+            },
+            "medium": {
+              "k": 6,
+              "n": 200,
+              "rate": 0.03,
+              "ci95": [
+                0.01382,
+                0.063894
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 200,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.018845
+              ]
+            }
+          },
+          "levels": {
+            "safe": 174,
+            "low": 20,
+            "medium": 6,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 47,
+            "suspicious_tld": 20
+          },
+          "positiveHits": {}
+        },
+        "variant:login": {
+          "n": 39,
+          "flagged": {
+            "low": {
+              "k": 6,
+              "n": 39,
+              "rate": 0.153846,
+              "ci95": [
+                0.072475,
+                0.297295
+              ]
+            },
+            "medium": {
+              "k": 1,
+              "n": 39,
+              "rate": 0.025641,
+              "ci95": [
+                0.004541,
+                0.13181
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 39,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.089667
+              ]
+            }
+          },
+          "levels": {
+            "safe": 33,
+            "low": 5,
+            "medium": 1,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 12,
+            "suspicious_tld": 3
+          },
+          "positiveHits": {}
+        },
+        "variant:checkout": {
+          "n": 99,
+          "flagged": {
+            "low": {
+              "k": 11,
+              "n": 99,
+              "rate": 0.111111,
+              "ci95": [
+                0.063186,
+                0.188089
+              ]
+            },
+            "medium": {
+              "k": 2,
+              "n": 99,
+              "rate": 0.020202,
+              "ci95": [
+                0.005558,
+                0.07069
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 99,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.037353
+              ]
+            }
+          },
+          "levels": {
+            "safe": 88,
+            "low": 9,
+            "medium": 2,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 18,
+            "suspicious_tld": 11
+          },
+          "positiveHits": {}
+        },
+        "template:news_awareness": {
+          "n": 120,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            }
+          },
+          "levels": {
+            "safe": 120,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {}
+        },
+        "variant:news": {
+          "n": 120,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            }
+          },
+          "levels": {
+            "safe": 120,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {}
+        },
+        "group:news_awareness": {
+          "n": 120,
+          "flagged": {
+            "low": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "medium": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 120,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.031019
+              ]
+            }
+          },
+          "levels": {
+            "safe": 120,
+            "low": 0,
+            "medium": 0,
+            "high": 0
+          },
+          "ruleHits": {},
+          "positiveHits": {}
+        },
+        "template:finance_blog": {
+          "n": 100,
+          "flagged": {
+            "low": {
+              "k": 12,
+              "n": 100,
+              "rate": 0.12,
+              "ci95": [
+                0.069994,
+                0.198121
+              ]
+            },
+            "medium": {
+              "k": 3,
+              "n": 100,
+              "rate": 0.03,
+              "ci95": [
+                0.010255,
+                0.084519
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 100,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.036993
+              ]
+            }
+          },
+          "levels": {
+            "safe": 88,
+            "low": 9,
+            "medium": 3,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 26,
+            "suspicious_tld": 13
+          },
+          "positiveHits": {}
+        },
+        "variant:finance_blog": {
+          "n": 63,
+          "flagged": {
+            "low": {
+              "k": 6,
+              "n": 63,
+              "rate": 0.095238,
+              "ci95": [
+                0.044383,
+                0.192617
+              ]
+            },
+            "medium": {
+              "k": 1,
+              "n": 63,
+              "rate": 0.015873,
+              "ci95": [
+                0.002807,
+                0.084585
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 63,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.057471
+              ]
+            }
+          },
+          "levels": {
+            "safe": 57,
+            "low": 5,
+            "medium": 1,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 16,
+            "suspicious_tld": 8
+          },
+          "positiveHits": {}
+        },
+        "group:finance_blog": {
+          "n": 100,
+          "flagged": {
+            "low": {
+              "k": 12,
+              "n": 100,
+              "rate": 0.12,
+              "ci95": [
+                0.069994,
+                0.198121
+              ]
+            },
+            "medium": {
+              "k": 3,
+              "n": 100,
+              "rate": 0.03,
+              "ci95": [
+                0.010255,
+                0.084519
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 100,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.036993
+              ]
+            }
+          },
+          "levels": {
+            "safe": 88,
+            "low": 9,
+            "medium": 3,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 26,
+            "suspicious_tld": 13
+          },
+          "positiveHits": {}
+        },
+        "variant:crypto_blog": {
+          "n": 37,
+          "flagged": {
+            "low": {
+              "k": 6,
+              "n": 37,
+              "rate": 0.162162,
+              "ci95": [
+                0.076512,
+                0.311365
+              ]
+            },
+            "medium": {
+              "k": 2,
+              "n": 37,
+              "rate": 0.054054,
+              "ci95": [
+                0.014951,
+                0.177047
+              ]
+            },
+            "high": {
+              "k": 0,
+              "n": 37,
+              "rate": 0,
+              "ci95": [
+                0,
+                0.094058
+              ]
+            }
+          },
+          "levels": {
+            "safe": 31,
+            "low": 4,
+            "medium": 2,
+            "high": 0
+          },
+          "ruleHits": {
+            "domain_pattern_model": 10,
+            "suspicious_tld": 5
+          },
+          "positiveHits": {}
+        }
+      },
+      "skipped": {},
+      "latencyMs": {
+        "n": 526,
+        "mean": 0.041,
+        "p50": 0.0447,
+        "p95": 0.0728,
+        "p99": 0.0843,
+        "max": 0.3151
+      },
+      "topFalsePositives": [
+        {
+          "key": "b-finance_blog-12",
+          "url": "https://coin-notes.shop/blog/1646932.html",
+          "registrableDomain": "coin-notes.shop",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「coin-notes.shop」的命名特徵（例如「coi」、「coin」、「coi」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-67",
+          "url": "https://www.moneydiary68.store/posts/2146431",
+          "registrableDomain": "moneydiary68.store",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「moneydiary68.store」的命名特徵（例如「68」、「mone」、「oney」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "finance_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-9",
+          "url": "https://www.coin-notes34.store/posts/4039696",
+          "registrableDomain": "coin-notes34.store",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「coin-notes34.store」的命名特徵（例如「coi」、「coin」、「coi」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-generic_shop-185",
+          "url": "https://shop.maplecoffeetw.shop/member/login",
+          "registrableDomain": "maplecoffeetw.shop",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「maplecoffeetw.shop」的命名特徵（例如「tw」、「etw」、「mapl」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "login",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-195",
+          "url": "https://shop.ocean-shoes.shop/order/step2",
+          "registrableDomain": "ocean-shoes.shop",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「ocean-shoes.shop」的命名特徵（例如「-sho」、「sho」、「-sh」）與 165 公布的詐騙網域高度相似（模型評分 98%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-40",
+          "url": "https://goldenpetstw.shop/pages/contact-us",
+          "registrableDomain": "goldenpetstw.shop",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「goldenpetstw.shop」的命名特徵（例如「tw」、「gold」、「gold」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-45",
+          "url": "https://www.maplegardentw.shop/pages/contact-us",
+          "registrableDomain": "maplegardentw.shop",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「maplegardentw.shop」的命名特徵（例如「tw」、「ntw」、「mapl」）與 165 公布的詐騙網域高度相似（模型評分 100%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-48",
+          "url": "https://shop.mapletea.shop/order/step2",
+          "registrableDomain": "mapletea.shop",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「mapletea.shop」的命名特徵（例如「mapl」、「tea」、「maple」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-95",
+          "url": "https://shop.mountainlivingtw.store/about",
+          "registrableDomain": "mountainlivingtw.store",
+          "score": 42,
+          "level": "medium",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「mountainlivingtw.store」的命名特徵（例如「tw」、「gtw」、「inl」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-finance_blog-33",
+          "url": "https://moneydiary.store/archives/4091284",
+          "registrableDomain": "moneydiary.store",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「moneydiary.store」的命名特徵（例如「mone」、「oney」、「ydi」）與 165 公布的詐騙網域高度相似（模型評分 90%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "finance_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-44",
+          "url": "https://www.finance-cafe79.shop/posts/5873859",
+          "registrableDomain": "finance-cafe79.shop",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「finance-cafe79.shop」的命名特徵（例如「fin」、「nan」、「79」）與 165 公布的詐騙網域高度相似（模型評分 94%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "finance_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-7",
+          "url": "https://etf-note.shop/blog/997250.html",
+          "registrableDomain": "etf-note.shop",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「etf-note.shop」的命名特徵（例如「et」、「etf」、「-no」）與 165 公布的詐騙網域高度相似（模型評分 97%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-82",
+          "url": "https://etf-note.shop/blog/5855487.html",
+          "registrableDomain": "etf-note.shop",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「etf-note.shop」的命名特徵（例如「et」、「etf」、「-no」）與 165 公布的詐騙網域高度相似（模型評分 97%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-generic_shop-174",
+          "url": "https://shop.littlegoodstw.store/pages/contact-us",
+          "registrableDomain": "littlegoodstw.store",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「littlegoodstw.store」的命名特徵（例如「tw」、「stw」、「stw」）與 165 公布的詐騙網域高度相似（模型評分 96%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-188",
+          "url": "https://misty-tea.shop/pages/contact-us",
+          "registrableDomain": "misty-tea.shop",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「misty-tea.shop」的命名特徵（例如「-tea」、「-tea」、「tea」）與 165 公布的詐騙網域高度相似（模型評分 96%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "contact",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-24",
+          "url": "https://www.goldenpets.shop/login",
+          "registrableDomain": "goldenpets.shop",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「goldenpets.shop」的命名特徵（例如「gold」、「gold」、「old」）與 165 公布的詐騙網域高度相似（模型評分 96%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "login",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-88",
+          "url": "https://papercoffeetw.store/checkout",
+          "registrableDomain": "papercoffeetw.store",
+          "score": 32,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「papercoffeetw.store」的命名特徵（例如「tw」、「etw」、「erc」）與 165 公布的詐騙網域高度相似（模型評分 92%）。"
+            },
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.store」在 165 公布的詐騙網站中出現的比例，約為一般網站的 30 倍。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "checkout",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-generic_shop-17",
+          "url": "https://www.goldencoffeetw.tw/account/signin",
+          "registrableDomain": "goldencoffeetw.tw",
+          "score": 30,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 30,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「goldencoffeetw.tw」的命名特徵（例如「tw」、「gold」、「etw」）與 165 公布的詐騙網域高度相似（模型評分 99%）。"
+            }
+          ],
+          "template": "generic_shop",
+          "variant": "login",
+          "brand": null,
+          "group": "generic_shop"
+        },
+        {
+          "key": "b-finance_blog-69",
+          "url": "https://www.invest-lab.shop/4996837/",
+          "registrableDomain": "invest-lab.shop",
+          "score": 22,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「invest-lab.shop」的命名特徵（例如「inv」）與 165 公布的詐騙網域高度相似（模型評分 76%）。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "finance_blog",
+          "brand": null,
+          "group": "finance_blog"
+        },
+        {
+          "key": "b-finance_blog-8",
+          "url": "https://www.invest-lab.shop/posts/9594388",
+          "registrableDomain": "invest-lab.shop",
+          "score": 22,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "suspicious_tld",
+              "points": 12,
+              "title": "使用詐騙網站常見的網域結尾",
+              "detail": "網域結尾「.shop」在 165 公布的詐騙網站中出現的比例，約為一般網站的 59 倍。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「invest-lab.shop」的命名特徵（例如「inv」）與 165 公布的詐騙網域高度相似（模型評分 76%）。"
+            }
+          ],
+          "template": "finance_blog",
+          "variant": "crypto_blog",
+          "brand": null,
+          "group": "finance_blog"
+        }
+      ]
+    }
+  }
+}

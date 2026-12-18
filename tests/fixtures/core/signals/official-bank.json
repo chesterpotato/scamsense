@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "url": "https://www.cathaybk.com.tw/cathaybk/personal/",
+  "title": "國泰世華銀行 - 個人金融",
+  "meta": { "ogSiteName": "國泰世華銀行", "ogTitle": "國泰世華銀行 Cathay United Bank", "applicationName": "", "description": "國泰世華銀行提供存款、信用卡、貸款、理財等全方位金融服務。", "refresh": null },
+  "headings": ["個人網路銀行", "信用卡優惠", "最新消息"],
+  "logos": ["國泰世華銀行 logo"],
+  "text": "個人網路銀行 登入 身分證字號 使用者代號 網銀密碼 信用卡 存款 貸款 理財 最新消息 防詐騙專區：國泰世華不會以電話要求您操作網路銀行解除分期，如有疑問請撥打客服專線。",
+  "forms": [{ "action": "https://www.cathaybk.com.tw/MyBank/Login", "method": "post", "inputCount": 3 }],
+  "inputs": [
+    { "form": 0, "tag": "input", "type": "text", "name": "CustID", "id": "CustID", "placeholder": "身分證字號", "autocomplete": "off", "ariaLabel": "", "label": "身分證字號", "maxLength": 10, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "UserIdKeyin", "id": "UserIdKeyin", "placeholder": "使用者代號", "autocomplete": "username", "ariaLabel": "", "label": "使用者代號", "maxLength": 12, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "password", "name": "PasswordKeyin", "id": "PasswordKeyin", "placeholder": "網銀密碼", "autocomplete": "current-password", "ariaLabel": "", "label": "網銀密碼", "maxLength": 16, "inputMode": "", "visible": true }
+  ],
+  "links": { "total": 120, "nullCount": 8, "hosts": { "www.cathaybk.com.tw": 110 }, "contact": { "line": 1, "telegram": 0, "whatsapp": 0 }, "apk": 0 },
+  "resources": { "favicons": ["https://www.cathaybk.com.tw/cathaybk/favicon.ico"], "imageHosts": { "www.cathaybk.com.tw": 30 }, "scriptHosts": {}, "styleHosts": {} },
+  "iframes": { "count": 0, "hosts": {} },
+  "stats": { "textLength": 120, "collectMs": 6.1, "truncated": false }
+}

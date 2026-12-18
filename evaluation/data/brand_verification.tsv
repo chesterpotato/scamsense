@@ -1,0 +1,346 @@
+brand_id	domain	role	evidence (checked 2026-12-18)
+cathay	cathaybk.com.tw	primary	"TLS O=Cathay United Bank Co., Ltd.; RDAP registrant=國泰世華商業銀行股份有限公司 / Cathay United Bank; title ""國泰世華銀行""; redirects to cathay-cube.com.tw"
+cathay	cathay-cube.com.tw	primary	redirect target of cathaybk.com.tw (TLS O=Cathay United Bank Co., Ltd.)
+cathay	cathayholdings.com	primary	"TLS O=Cathay Financial Holding Co., Ltd.; title ""國泰金控"""
+cathay	cathayholdings.com.tw	primary	"TLS O=Cathay Financial Holding Co., Ltd.; RDAP registrant=國泰金融控股股份有限公司 / Cathay Finacial Holdings; title ""國泰金控""; redirects to cathayholdings.com"
+cathay	cathaylife.com.tw	primary	"TLS O=Cathay Life Insurance Co., Ltd.; RDAP registrant=國泰人壽保險股份有限公司 / cathay life insurance co.ltd.; title ""國泰人壽保險陪你一起對未知採取行動｜國泰人壽 Cathay Life Insurance"""
+cathay	cathaysec.com.tw	primary	"TLS O=Cathay Securities Corporation; RDAP registrant=Cathay Securities Corporation; title ""國泰綜合證券 Cathay Securities Corporation"""
+cathay	cathay-ins.com.tw	primary	"TLS O=國泰世紀產物保險股份有限公司; RDAP registrant=國泰世紀產物保險股份有限公司 / Cathay Century Insurance Co.,Ltd.; title ""國泰產險 | 產險網路投保 | 24h理賠申請 | 線上保險推薦"""
+cathay	cathaysite.com.tw	infra	TLS O=Cathay Securities Investment Trust Co., Ltd.; RDAP registrant=國泰證券投資信託股份有限公司 / Cathay Securities Investment Trust Co.,Ltd
+ctbc	ctbcbank.com	primary	TLS O=CTBC Bank Co., Ltd.
+ctbc	ctbcbank.com.tw	primary	TLS O=CTBC Bank Co., Ltd.; RDAP registrant=中國信託商業銀行股份有限公司 / CTBC Bank; redirects to ctbcbank.com
+ctbc	ctbcholding.com	primary	"TLS O=CTBC Financial Holding Co., Ltd.; title ""金控首頁 - 中國信託"""
+ctbc	ctbcsec.com	primary	"TLS O=CTBC Securities Co. Ltd.; title ""中國信託證券"""
+ctbc	ctbcinvestments.com	infra	"TLS O=CTBC Investments Co., Ltd.; title ""中國信託投信"""
+taishin	taishinbank.com.tw	primary	"TLS O=Taishin International Bank CO., LTD.; title ""個人金融 - 台新銀行"""
+taishin	richart.tw	primary	"TLS O=Taishin International Bank CO., LTD.; title ""Richart - 最能幫年輕人存到錢的銀行"""
+taishin	taishinholdings.com.tw	primary	RDAP registrant=台新金融控股股份有限公司 / taishin financial holding company
+taishin	taishinlife.com.tw	primary	RDAP registrant=Taishin Life Insurance Co., Ltd.
+taishin	tssco.com.tw	infra	"TLS O=Taishin Securities Co., Limited; RDAP registrant=台新綜合證券股份有限公司 / Taishin Securities CO., LTD.; title ""台新證券 | 首頁"""
+esun	esunbank.com	primary	"TLS O=E.SUN COMMERCIAL BANK, LTD.; title ""個人金融 - 玉山銀行"""
+esun	esunbank.com.tw	primary	"TLS O=E.SUN COMMERCIAL BANK, LTD.; title ""個人金融 - 玉山銀行""; redirects to esunbank.com"
+esun	esunfhc.com	primary	"TLS O=E.SUN COMMERCIAL BANK, LTD.; title ""玉山金控 E.SUN FHC - 玉山金控"""
+esun	esunsec.com.tw	primary	"TLS O=E.SUN Securities Co., Ltd.; title ""玉山證券E.SUN Securities"""
+esun	esunlife.com.tw	infra	"redirect target of mli.com.tw; title ""玉山人壽 E.SUN LIFE"""
+esun	mli.com.tw	infra	"TLS O=Mercuries Life Insurance Co., Ltd.; title ""玉山人壽 ||| E.SUN LIFE""; redirects to esunlife.com.tw"
+fubon	fubon.com	primary	"TLS O=Fubon Financial Holding Co., Ltd.; title ""正向力量 成就可能 | 富邦金控 Fubon Financial"""
+fubon	taipeifubon.com.tw	primary	TWNIC RDAP registrant TAIPEIBANK.,Co.Ltd (registered 2004-08-27); Tranco top-100k
+sinopac	sinopac.com	primary	"TLS O=BANK SINOPAC COMPANY LIMITED; title ""永豐金控 SinoPac Holdings (2890)"""
+sinopac	dawho.tw	primary	TLS O=BANK SINOPAC COMPANY LIMITED; RDAP registrant=永豐商業銀行股份有限公司 / BankSinopac
+sinopac	sinotrade.com.tw	primary	"TLS O=SinoPac Securities Corporation; title ""永豐金證券 SinoPac Securities"""
+firstbank	firstbank.com.tw	primary	TLS O=First Commercial Bank Co., Ltd.
+firstbank	firstholding.com.tw	infra	"TLS O=First Commercial Bank Co., Ltd.; title ""第一金控"""
+tcb	tcb-bank.com.tw	primary	"TLS O=Taiwan Cooperative Financial Holding Company Limited; RDAP registrant=合作金庫商業銀行股份有限公司 / Taiwan Cooperative Bank; title ""個人金融 | 合作金庫商業銀行官方網站"""
+tcb	tcfhc.com.tw	infra	"TLS O=Taiwan Cooperative Financial Holding Company Limited; RDAP registrant=Taiwan Cooperative Financial Holding Co., Ltd.; title ""關於我們-合庫金控"""
+tcbank	tcbbank.com.tw	primary	"TLS O=Taichung Commercial Bank Co., Ltd; RDAP registrant=台中商業銀行股份有限公司 / TAICHUNG COMMERCIAL BANK; title ""台中銀行"""
+hncb	hncb.com.tw	primary	"TLS O=HUA NAN COMMERCIAL BANK LTD.; title ""個人金融：華南銀行"""
+hncb	hnfhc.com.tw	infra	"TLS O=Hua Nan Financial Holdings Co., Ltd.; title ""華南金控"""
+chb	bankchb.com	primary	"TLS O=Chang Hwa Commercial Bank, Ltd.; title ""彰化銀行"""
+chb	chb.com.tw	primary	TLS O=CHANG HWA COMMERCIAL BANK, LTD.; RDAP registrant=彰化商業銀行股份有限公司 / CHANG HWA BANK Ltd.
+mega	megabank.com.tw	primary	"TLS O=Mega International Commercial Bank; title ""兆豐銀行"""
+mega	megaholdings.com.tw	infra	TLS O=Mega Financial Holding Company Ltd.
+mega	emega.com.tw	infra	"TLS O=Mega Securities Co., Ltd.; title ""兆豐證券"""
+bot	bot.com.tw	primary	"TLS O=Bank of Taiwan; RDAP registrant=臺灣銀行股份有限公司 / Bank of Taiwan; title ""Challenge Validation"""
+landbank	landbank.com.tw	primary	"TLS O=LAND BANK OF TAIWAN; title ""臺灣土地銀行"""
+ubot	ubot.com.tw	primary	"RDAP registrant=聯邦商業銀行股份有限公司 / Union Bank of Taiwan; title ""聯邦銀行"""
+feib	feib.com.tw	primary	"TLS O=Far Eastern International Bank; title ""遠東國際商業銀行"""
+feib	bankee.com.tw	primary	"TLS O=Far Eastern International Bank; RDAP registrant=遠東國際商業銀行 / Far Eastern International Bank; title ""Bankee我們的社群銀行-數位帳戶"""
+yuanta	yuantabank.com.tw	primary	"TLS O=Yuanta Commercial Bank Co., Ltd.; RDAP registrant=元大商業銀行股份有限公司 / åå¤§åæ¥­éè¡è¡ä»½æéå¬å¸; title ""元大商業銀行"""
+yuanta	yuanta.com.tw	primary	"TLS O=Yuanta Securities; RDAP registrant=元大證券股份有限公司 / Yuanta Securities Co.,Ltd.; title ""元大證券"""
+yuanta	yuanta.com	primary	"title ""元大金控"""
+kgi	kgibank.com	primary	"title ""首頁 - 凱基銀行 KGI Bank""; redirects to kgibank.com.tw"
+kgi	kgibank.com.tw	primary	"title ""首頁 - 凱基銀行 KGI Bank"""
+kgi	kgi.com.tw	primary	"TLS O=KGI Securities Co. Ltd.; title ""凱基證券｜全方位證券商，線上開戶投資台股、美股、 ETF凱基證券"""
+kgi	kgi.com	primary	"RDAP registrant=PERFECT PRIVACY, LLC; title ""凱基金控"""
+kgi	kgilife.com.tw	primary	"TLS O=KGI Life Insurance Co., Ltd.; title ""首頁 - 凱基人壽"""
+kgi	chinalife.com.tw	primary	RDAP registrant=凱基人壽保險股份有限公司 / KGI Life Insurance Co., Ltd.
+dbs	dbs.com.tw	primary	"TLS O=DBS Bank Ltd.; RDAP registrant=DBS BANK LTD.; title ""DBS Bank | Taiwan"""
+dbs	dbs.com	primary	"TLS O=DBS Bank Ltd.; RDAP registrant=DBS BANK LTD.; title ""DBS Bank | Taiwan""; redirects to dbs.com.tw"
+citi	citibank.com.tw	primary	"TLS O=Citigroup Inc.; RDAP registrant=CitiBank, N.A.; title ""Citi 台灣""; redirects to citigroup.com"
+citi	citigroup.com	primary	redirect target of citibank.com.tw (TLS O=Citigroup Inc.)
+citi	citibank.com	primary	redirects to citi.com; TLS O=Citigroup Inc.
+citi	citi.com	primary	TLS O=Citigroup Inc.
+sc	sc.com	primary	"TLS O=STANDARD CHARTERED BANK; RDAP registrant=Standard Chartered Bank; title ""Standard Chartered Bank"""
+sc	standardchartered.com	primary	not individually checked (well-known brand domain)
+hsbc	hsbc.com.tw	primary	"TLS O=HSBC Group Management Services Limited; title ""滙豐(台灣) - 信用卡, 帳戶, 信用貸款, 保險,財富管理"""
+hsbc	hsbc.com	primary	"TLS O=HSBC Group Management Services Limited; RDAP registrant=REDACTED FOR PRIVACY; title ""HSBC - Opening up a world of opportunity | HSBC Ho"""
+hsbc	hsbc.com.hk	primary	not individually checked (well-known brand domain)
+hsbc	hsbc.co.uk	primary	not individually checked (well-known brand domain)
+nextbank	nextbank.com.tw	primary	"TLS O=NEXT COMMERCIAL BANK Co., LTD.; title ""將來銀行 NEXT BANK - 純網銀就是將來"""
+linebank	linebank.com.tw	primary	"TLS O=LINE Bank Taiwan Limited; title ""LINE Bank"""
+rakutenbank	rakuten-bank.com.tw	primary	"TLS O=Rakuten International Commercial Bank Co., Ltd; title ""樂天國際銀行 – 傳承日本20年純網銀經驗"""
+rakutenbank	rakuten-bank.co.jp	primary	not individually checked (well-known brand domain)
+obank	o-bank.com	primary	"TLS O=O-Bank Co., Ltd.; title ""王道銀行｜原生數位銀行｜提供個人信貸、房貸、基金投資與保險服務"""
+skbank	skbank.com.tw	primary	"TLS O=Taiwan Shin Kong Commercial Bank Co., Ltd.; title ""新光銀行-嶄新金融服務為您呈現-新光銀行"""
+scsb	scsb.com.tw	primary	TLS O=The Shanghai Commercial & Savings Bank, LTD.
+tbb	tbb.com.tw	primary	"TLS O=TAIWAN BUSINESS BANK, LTD.; RDAP registrant=臺灣中小企業銀行股份有限公司 / Taiwan Business Bank; title ""個人金融 : 臺灣企銀"""
+sunnybank	sunnybank.com.tw	primary	"TLS O=Sunny Bank Ltd.; title ""Just a moment..."""
+entie	entiebank.com.tw	primary	"TLS O=EnTie Commercial Bank; title ""安泰銀行"""
+ktb	ktb.com.tw	primary	"TLS O=King's Town Bank; title ""京城銀行 - 不一樣的銀行"""
+bok	bok.com.tw	primary	"TLS O=BANK OF KAOHSIUNG CO., LTD.; RDAP registrant=高雄銀行股份有限公司 / BANK OF KAOHSIUNG CO., LTD.; title ""首頁 - 高雄銀行"""
+post	post.gov.tw	primary	"TLS O=Chunghwa Post Co., Ltd.; title ""中華郵政全球資訊網"""
+capital	capital.com.tw	primary	"TLS O=Capital Securities Corporation; RDAP registrant=群益金鼎證券股份有限公司 / Capital Securities Corp.; title ""群益金鼎證券-最佳數位交易券商，提供多元金融投資產品"""
+capital	capitalfund.com.tw	infra	"TLS O=Capital Investment Trust Corporation.; RDAP registrant=群益證券投資信託股份有限公司 / CAPITAL INVESTMENT TRUST CORP.; title ""群益投信理財網｜讓一群人受益，最懂你的基金好朋友"""
+psc	pscnet.com.tw	primary	"TLS O=President Securities Corporation; title ""統一綜合證券"""
+nanshan	nanshanlife.com.tw	primary	"TLS O=Nan Shan Life Insurance Co., Ltd.; title ""南山人壽企業網站 : 和您一起做好人生保險規劃｜南山人壽"""
+skl	skl.com.tw	primary	"TLS O=Shin Kong Life Insurance Co., Ltd.; title ""新光人壽 官方網站"""
+taiwanlife	taiwanlife.com	primary	"TLS O=Taiwan Life Insurance Co., Ltd.; title ""首頁 ｜ 台灣人壽"""
+tmnewa	tmnewa.com.tw	primary	"TLS O=Tokio Marine Newa Insurance Co., Ltd.; RDAP registrant=新安東京海上產物保險股份有限公司 / Tokio Marine Newa Insurance Co., Ltd.; title ""新安東京海上產險-你心安的夥伴"""
+transglobe	transglobe.com.tw	primary	"TLS O=TransGlobe Life Insurance Inc.; RDAP registrant=TranGlobe Life Insurance.lnc.; title ""全球人壽│因為愛 責任在 - 全球人壽"""
+twse	twse.com.tw	primary	"TLS O=Taiwan Stock Exchange Corporation; RDAP registrant=臺灣證券交易所股份有限公司 / Taiwan Stock Exchange Corporation; title ""首頁 - TWSE 臺灣證券交易所"""
+tpex	tpex.org.tw	primary	"TLS O=Taipei Exchange; RDAP registrant=財團法人中華民國證券櫃檯買賣中心 / Taipei Exchange; title ""證券櫃檯買賣中心"""
+taifex	taifex.com.tw	primary	not individually checked (well-known brand domain)
+tdcc	tdcc.com.tw	primary	"TLS O=Taiwan Depository & Clearing Corporation; RDAP registrant=Taiwan Depository &#38; Clearing Corporation.; title ""TDCC 臺灣集中保管結算所"""
+fsc	fsc.gov.tw	primary	"TLS O=政府機關-行政院-金融監督管理委員會; title ""金融監督管理委員會全球資訊網"""
+sfipc	sfipc.org.tw	primary	"TLS O=財團法人證券投資人及期貨交易人保護中心; title ""財團法人證券投資人及期貨交易人保護中心"""
+sitca	sitca.org.tw	primary	"TLS O=SECURITIES INVESTMENT TRUST & CONSULTING ASSOCIATION OF THE ROC; title ""SITCA"""
+line	line.me	primary	"RDAP registrant=LY Corporation; title ""LINE｜始終陪伴在你身旁。"""
+line	linecorp.com	primary	"RDAP registrant=REDACTED FOR PRIVACY; title ""LINE Plus Corporation""; redirects to linepluscorp.com"
+line	line-apps.com	infra	RDAP registrant=REDACTED FOR PRIVACY
+line	line-scdn.net	infra	static.line-scdn.net serves the *.line.me certificate
+line	lycorp.co.jp	infra	"TLS O=LY Corporation; RDAP registrant=LY Corporation; title ""LY Corporation"""
+jkopay	jkopay.com	primary	"TLS O=JKOPAY CO., LTD.; RDAP registrant=Domains By Proxy, LLC; title ""街口支付 - 不止支付，用手機行動支付聰明解鎖生活每一刻"""
+jkopay	jkos.com	primary	"TLS O=JKOPAY CO., LTD.; title ""街口支付 - 不止支付，用手機行動支付聰明解鎖生活每一刻""; redirects to jkopay.com"
+easycard	easycard.com.tw	primary	"TLS O=EASYCARD Corporation; title ""悠遊卡股份有限公司"""
+ipass	i-pass.com.tw	primary	"TLS O=iPASS Corporation; title ""首頁 - iPASS一卡通"""
+ecpay	ecpay.com.tw	primary	"TLS O=GREEN WORLD FINTECH SERVICE CO., LTD.; title ""綠界科技 ECPay - 第三方支付金流領導品牌"""
+newebpay	newebpay.com	primary	"TLS O=Neweb Technologies Co. Ltd; title ""藍新金流服務平台"""
+newebpay	neweb.com.tw	primary	"TLS O=Neweb Technologies Co. Ltd; title ""藍新科技"""
+paypal	paypal.com	primary	"TLS O=PayPal, Inc.; RDAP registrant=REDACTED FOR PRIVACY; title ""付款和要求付款、購物、管理付款等 | PayPal TW"""
+paypal	paypal.me	primary	"TLS O=PayPal, Inc.; RDAP registrant=PayPal PTE LTD.; title ""paypal.com""; redirects to paypal.com"
+paypal	paypal.com.tw	primary	"TLS O=PayPal, Inc.; title ""付款和要求付款、購物、管理付款等 | PayPal TW""; redirects to paypal.com"
+paypal	paypalobjects.com	infra	www.paypalobjects.com EV TLS O=PayPal, Inc.
+taiwanpay	taiwanpay.com.tw	primary	"RDAP registrant=財金資訊股份有限公司 / FINCIAL INFORMATION SERVICE CO.,LTD.; title ""台灣Pay"""
+taiwanpay	fisc.com.tw	infra	"title ""財金資訊股份有限公司-首頁"""
+gamapay	gamapay.com.tw	primary	"TLS O=Gamania Digital Entertainment Co., Ltd.; title ""橘子支付"""
+icashpay	icashpay.com.tw	primary	"title ""首頁 - icash愛金卡"""
+piwallet	pchomepay.com.tw	primary	"TLS O=PI MOBILE TECHNOLOGY INC.; title ""PChomePay支付連,第三方支付,線上金流"""
+piwallet	piapp.com.tw	infra	"TLS O=PI MOBILE TECHNOLOGY INC.; title ""Pi 拍錢包｜38萬店點支付輕鬆折 P幣"""
+payuni	payuni.com.tw	primary	"TLS O=PAYUNi co. Ltd.; title ""PAYUNi統一金流-整合多種金流收款工具"""
+opay	opay.tw	primary	TLS O=O'Pay Electronic Payment Co., Ltd.
+pxpay	pxpayplus.com	primary	"TLS O=PXPay Plus Co.,Ltd; RDAP registrant=Domains By Proxy, LLC; title ""全支付"""
+alipay	alipay.com	primary	"TLS O=Alipay Payment Technology Co., Ltd; title ""支付宝"""
+shopee	shopee.tw	primary	redirect target of shopee.com; Tranco rank 3,850
+shopee	shopee.com	primary	RDAP registrant=Domains By Proxy, LLC; redirects to shopee.tw
+shopee	shopee.sg	primary	not individually checked (well-known brand domain)
+shopee	shopee.com.my	primary	not individually checked (well-known brand domain)
+shopee	shopee.co.id	primary	not individually checked (well-known brand domain)
+shopee	shopee.vn	primary	not individually checked (well-known brand domain)
+shopee	shopee.ph	primary	not individually checked (well-known brand domain)
+shopee	shopee.co.th	primary	not individually checked (well-known brand domain)
+shopee	shopee.com.br	primary	not individually checked (well-known brand domain)
+shopee	shopee.com.mx	primary	not individually checked (well-known brand domain)
+shopee	susercontent.com	infra	down-tw.img.susercontent.com serves Shopee TW images (*.img.susercontent.com certificate)
+momo	momoshop.com.tw	primary	"TLS O=momo.com Inc.; title ""Access Denied"""
+momo	momo.com.tw	primary	TLS O=momo.com Inc.
+pchome	pchome.com.tw	primary	"TLS O=PChome Online Inc; title ""PChome Online 首頁"""
+pchome	pcstore.com.tw	primary	TLS O=PCHOMESTORE INC.
+yahoo	yahoo.com	primary	"TLS O=Yahoo Holdings Inc.; RDAP registrant=REDACTED FOR PRIVACY; title ""Yahoo"""
+yahoo	yahoo.com.tw	primary	"TLS O=Yahoo Holdings Inc.; RDAP registrant=Yahoo Assets LLC; title ""Yahoo""; redirects to yahoo.com"
+yahoo	yahoo.co.jp	primary	"TLS O=LY Corporation; title ""Yahoo! JAPAN"""
+yahoo	yahoo.net	infra	not individually checked (well-known brand domain)
+yahoo	yimg.com	infra	s.yimg.com TLS O=Yahoo Holdings Inc.
+yahoo	yahooapis.com	infra	not individually checked (well-known brand domain)
+ruten	ruten.com.tw	primary	"title ""露天市集 | 全台最大的網路購物市集"""
+books	books.com.tw	primary	"RDAP registrant=博客來數位科技股份有限公司 / Books.com Co., Ltd; title ""歡迎光臨博客來"""
+etmall	etmall.com.tw	primary	"TLS O=Eastern Home Shopping & Leisure Co., Ltd.; title ""ETMall東森購物網"""
+rakuten	rakuten.com.tw	primary	"TLS O=Rakuten Group, Inc.; title ""樂天市場購物網- Rakuten日本最大線上購物網站"""
+rakuten	rakuten.co.jp	primary	TLS O=Rakuten Group
+rakuten	rakuten.com	primary	TLS O=Ebates Performance Marketing (Rakuten Rewards)
+coupang	coupang.com	primary	"TLS O=Coupang Corporation; RDAP registrant=c/o whoisproxy.com; title ""Access Denied"""
+carrefour	carrefour.com.tw	primary	"RDAP registrant=CARREFOUR; title ""歡迎光臨 萬家福｜Welcome to PROSPERiTY-PLAZA"""
+pxmart	pxmart.com.tw	primary	"title ""來全聯 方便又省錢"""
+costco	costco.com.tw	primary	"RDAP registrant=Costco Wholesale Membership, Inc.; title ""Costco 好市多線上購物"""
+costco	costco.com	primary	"title ""Welcome to Costco Wholesale"""
+costco	costco.ca	primary	not individually checked (well-known brand domain)
+costco	costco.co.uk	primary	not individually checked (well-known brand domain)
+costco	costco.co.jp	primary	not individually checked (well-known brand domain)
+costco	costco.com.au	primary	not individually checked (well-known brand domain)
+costco	costco.co.kr	primary	not individually checked (well-known brand domain)
+costco	costco.com.mx	primary	not individually checked (well-known brand domain)
+watsons	watsons.com.tw	primary	"TLS O=AS Watson Retail (HK) Limited; RDAP registrant=A.S. Watson TM Limited; title ""Access Denied"""
+tk3c	tk3c.com	primary	redirect target of tkec.com.tw (TLS O=TSANN KUEN ENTERPRISE CO., LTD.)
+tk3c	tkec.com.tw	primary	"TLS O=TSANN KUEN ENTERPRISE CO., LTD.; RDAP registrant=燦坤實業股份有限公司 / TSANN KUEN ENTERPRISE CO., LTD.; title ""燦坤線上購物-燦坤實體守護，挑選3C家電產品、打造智慧生活好選擇""; redirects to tk3c.com"
+elifemall	elifemall.com.tw	primary	"TLS O=E-LIFE CORPORATION; title ""全國電子｜最安心的配送、安裝、服務"""
+eslite	eslite.com	primary	"RDAP registrant=Eslite Spectrum; title ""Attention Required! | Cloudflare"""
+eslite	eslite.com.tw	primary	"title ""Attention Required! | Cloudflare""; redirects to eslite.com"
+taobao	taobao.com	primary	"TLS O=Alibaba (China) Technology Co., Ltd.; title ""淘宝"""
+taobao	tmall.com	primary	"TLS O=Alibaba (China) Technology Co., Ltd.; title ""天猫Tmall.com - 买正品上天猫就购了"""
+taobao	tmall.hk	infra	not individually checked (well-known brand domain)
+amazon	amazon.com	primary	RDAP registrant=Amazon Technologies, Inc.
+amazon	amazon.co.jp	primary	RDAP registrant=Amazon, Inc.
+amazon	amazon.co.uk	primary	not individually checked (well-known brand domain)
+amazon	amazon.de	primary	not individually checked (well-known brand domain)
+amazon	amazon.fr	primary	not individually checked (well-known brand domain)
+amazon	amazon.it	primary	not individually checked (well-known brand domain)
+amazon	amazon.es	primary	not individually checked (well-known brand domain)
+amazon	amazon.ca	primary	not individually checked (well-known brand domain)
+amazon	amazon.com.au	primary	not individually checked (well-known brand domain)
+amazon	amazon.in	primary	not individually checked (well-known brand domain)
+amazon	amazon.sg	primary	not individually checked (well-known brand domain)
+amazon	amazon.com.br	primary	not individually checked (well-known brand domain)
+amazon	amazon.com.mx	primary	not individually checked (well-known brand domain)
+amazon	amazon.nl	primary	not individually checked (well-known brand domain)
+amazon	amazon.se	primary	not individually checked (well-known brand domain)
+amazon	amazon.pl	primary	not individually checked (well-known brand domain)
+amazon	amazon.com.tr	primary	not individually checked (well-known brand domain)
+amazon	amazon.ae	primary	not individually checked (well-known brand domain)
+amazon	amazon.sa	primary	not individually checked (well-known brand domain)
+amazon	amazon.eg	primary	not individually checked (well-known brand domain)
+amazon	amazon.ie	primary	not individually checked (well-known brand domain)
+amazon	amazon.co.za	primary	not individually checked (well-known brand domain)
+amazon	amazon.cn	primary	not individually checked (well-known brand domain)
+amazon	amazon.jp	primary	not individually checked (well-known brand domain)
+amazon	primevideo.com	primary	not individually checked (well-known brand domain)
+amazon	media-amazon.com	infra	m.media-amazon.com serves the images-na.ssl-images-amazon.com certificate
+amazon	ssl-images-amazon.com	infra	images-na.ssl-images-amazon.com certificate
+amazon	images-amazon.com	infra	not individually checked (well-known brand domain)
+amazon	amazon-adsystem.com	infra	not individually checked (well-known brand domain)
+carousell	carousell.com	primary	"RDAP registrant=Domains By Proxy, LLC; title ""Just a moment..."""
+carousell	carousell.com.tw	primary	"RDAP registrant=Carousell Pte. Ltd.; title ""Just a moment...""; redirects to carousell.com"
+carousell	carousell.com.hk	primary	not individually checked (well-known brand domain)
+carousell	carousell.sg	primary	not individually checked (well-known brand domain)
+carousell	carousell.com.my	primary	not individually checked (well-known brand domain)
+carousell	carousell.ph	primary	not individually checked (well-known brand domain)
+t8591	8591.com.tw	primary	"TLS O=ADDCN TECHNOLOGY CO., LTD.; RDAP registrant=數字科技股份有限公司 / ADDCN Technology Co.,Ltd.; title ""8591寶物交易-安全、快速"""
+t591	591.com.tw	primary	"TLS O=ADDCN TECHNOLOGY CO., LTD.; RDAP registrant=數字科技股份有限公司 / ADDCN TECHNOLOGY CO.,LTD.; title ""591房屋交易網 | 租屋買屋實價登錄資訊平台"""
+ikea	ikea.com.tw	primary	"title ""IKEA宜家家居線上購物"""
+ikea	ikea.com	primary	not individually checked (well-known brand domain)
+starbucks	starbucks.com.tw	primary	TLS O=Starbucks Coffee Company
+starbucks	starbucks.com	primary	not individually checked (well-known brand domain)
+seven	7-11.com.tw	primary	"TLS O=President Chain Store Corporation; RDAP registrant=統一超商股份有限公司 / President Chain Store Corp.; title ""7-ELEVEN"""
+seven	openpoint.com.tw	primary	"TLS O=PRESIDENT CHAIN STORE CORPORATION; title ""Redirecting to /auth"""
+seven	ibon.com.tw	primary	"title ""ibon 便利生活站 - 首頁"""
+family	family.com.tw	primary	"TLS O=Taiwan FamilyMart Co., Ltd.; title ""FamilyMart 全家便利商店"""
+family	famiport.com.tw	primary	"TLS O=TAIWAN FAMILYMART CO., LTD.; title ""Famiport"""
+family	famiticket.com.tw	primary	"TLS O=全網行銷股份有限公司; title ""FamiTicket全網購票網"""
+hilife	hilife.com.tw	primary	"TLS O=Hi-Life International Co., Ltd.; title ""Access Denied"""
+okmart	okmart.com.tw	primary	"TLS O=OKmart CO., Ltd.; title ""OK‧MART"""
+tcat	t-cat.com.tw	primary	"TLS O=PRESIDENT TRANSNET CORP.; title ""黑貓宅急便"""
+hct	hct.com.tw	primary	"TLS O=HCT LOGISTICS CO., LTD.; title ""Just a moment..."""
+kerrytj	kerrytj.com	primary	"TLS O=KERRY TJ LOGISTICS CO., LIMITED; RDAP registrant=Domains By Proxy, LLC; title ""KTJ嘉里大榮物流 KERRY TJ"""
+ecan	e-can.com.tw	primary	"title ""台灣宅配通-時刻用心 準時配達"""
+dhl	dhl.com	primary	TLS O=Deutsche Post AG; RDAP registrant=Deutsche Post AG
+dhl	dhl.com.tw	primary	TLS O=Deutsche Post AG; RDAP registrant=Deutsche Post AG
+dhl	dhl.de	primary	not individually checked (well-known brand domain)
+fedex	fedex.com	primary	"TLS O=FedEx Corporation; RDAP registrant=FedEx Corporate Services, Inc.; title ""FedEx"""
+ups	ups.com	primary	"TLS O=United Parcel Service, Inc.; RDAP registrant=United Parcel Service of America, Inc.; title ""Access Denied"""
+sfexpress	sf-express.com	primary	TLS O=顺丰科技有限公司
+npa	npa.gov.tw	primary	"TLS O=政府機關-行政院-內政部-警政署; title ""內政部警政署全球資訊網"""
+mof	mof.gov.tw	primary	"TLS O=政府機關-行政院-財政部; title ""財政部全球資訊網"""
+mof	nat.gov.tw	primary	"[einvoice.nat.gov.tw] title ""Just a moment..."""
+nhi	nhi.gov.tw	primary	"title ""Just a moment..."""
+thb	thb.gov.tw	primary	TLS O=Highway Bureau,MOTC; RDAP registrant=交通部公路局
+thb	mvdis.gov.tw	primary	"TLS O=政府機關-行政院-交通部-公路局; title ""監理服務網-首頁"""
+freeway	freeway.gov.tw	primary	"TLS O=政府機關-行政院-交通部-高速公路局; title ""交通部高速公路局"""
+fetc	fetc.net.tw	primary	"title ""Just a moment..."""
+taipower	taipower.com.tw	primary	"TLS O=TAIWAN POWER COMPANY; title ""台灣電力公司"""
+water	water.gov.tw	primary	"TLS O=政府機關-行政院-經濟部-台灣自來水股份有限公司; RDAP registrant=台灣自來水股份有限公司; title ""自來水全球資訊網 首頁"""
+bli	bli.gov.tw	primary	"TLS O=政府機關-勞動部勞工保險局; RDAP registrant=勞動部勞工保險局; title ""勞動部勞工保險局全球資訊網"""
+tra	railway.gov.tw	primary	"TLS O=政府機關-行政院-交通部-國營臺灣鐵路股份有限公司; title ""國營臺灣鐵路股份有限公司"""
+thsr	thsrc.com.tw	primary	"TLS O=TAIWAN HIGH SPEED RAIL CORPORATION; RDAP registrant=台灣高速鐵路股份有限公司 / Taiwan High Speed Rail Corporation; title ""台灣高鐵 | Taiwan High Speed Rail"""
+cht	cht.com.tw	primary	"TLS O=中華電信股份有限公司資訊技術分公司; RDAP registrant=中華電信股份有限公司 / Chunghwa Telecom. Co., Ltd.; title ""中華電信首頁｜5G行動上網、HiNet光世代、Hami Video與精采生活+｜CHT.com.tw"""
+taiwanmobile	taiwanmobile.com	primary	"TLS O=Taiwan Mobile Co., Ltd.; RDAP registrant=Whoisprotection.cc; title ""台灣大哥大 | 給你美好數位生活的各種可能，大可飆速、大可響樂、大可回饋、大可永續，台灣大 大可能"""
+fetnet	fetnet.net	primary	"TLS O=FAR EASTONE TELECOMMUNICATIONS CO., LTD.; RDAP registrant= ; title ""新網路世代 首選新遠傳-遠傳電信FETnet"""
+fetnet	fareastone.com.tw	primary	"TLS O=FAR EASTONE TELECOMMUNICATIONS CO., LTD.; title ""新網路世代 首選新遠傳-遠傳電信FETnet""; redirects to fetnet.net"
+chinaairlines	china-airlines.com	primary	"TLS O=CHINA AIRLINES LTD.; title ""Access Denied"""
+evaair	evaair.com	primary	"TLS O=EVA Airways Corporation; title ""Access Denied"""
+starlux	starlux-airlines.com	primary	"TLS O=STARLUX AIRLINES CO., LTD.; title ""星宇航空 - STARLUX Airlines"""
+tigerair	tigerairtw.com	primary	"title ""台灣虎航 Tigerair Taiwan | 台灣首家低成本航空，東京、大阪、北海道、沖繩、釜山、日"""
+cathaypacific	cathaypacific.com	primary	"TLS O=Cathay Pacific Airways Limited; RDAP registrant=Cathay Pacific Airways Limited; title ""中國台灣 - 繁體中文 | 國泰航空 TW"""
+agoda	agoda.com	primary	TLS O=Agoda Company Pte. Ltd.; RDAP registrant=REDACTED FOR PRIVACY
+agoda	agoda.net	infra	not individually checked (well-known brand domain)
+booking	booking.com	primary	TLS O=Booking.com BV; RDAP registrant=REDACTED FOR PRIVACY
+booking	bstatic.com	infra	www.bstatic.com TLS O=Booking.com BV
+tripcom	trip.com	primary	"TLS O=Trip.com Travel Singapore Pte. Ltd.; RDAP registrant=REDACTED FOR PRIVACY; title ""Trip.com：住宿飯店預訂，機票優惠，旅遊度假"""
+tripcom	ctrip.com	infra	not individually checked (well-known brand domain)
+kkday	kkday.com	primary	"RDAP registrant=Domains By Proxy, LLC; title ""Just a moment..."""
+klook	klook.com	primary	"TLS O=Klook Travel Technology Limited; RDAP registrant=DNStination Inc.; title ""klook.com"""
+liontravel	liontravel.com	primary	"TLS O=LION TRAVEL SERVICE CO., LTD; RDAP registrant=雄獅旅行社股份有限公司; title ""Not Found"""
+eztravel	eztravel.com.tw	primary	HTTP 200 at www (JS app, no title)
+airbnb	airbnb.com	primary	"TLS O=Airbnb, Inc.; RDAP registrant=REDACTED FOR PRIVACY; title ""重新定位到www.airbnb.com.tw"""
+airbnb	airbnb.com.tw	primary	"TLS O=Airbnb, Inc.; RDAP registrant=Airbnb, Inc; title ""Airbnb：度假屋、小木屋、海灘別墅、獨特房源和精彩體驗"""
+airbnb	muscache.com	infra	a0.muscache.com TLS O=Airbnb, Inc.
+tixcraft	tixcraft.com	primary	"RDAP registrant=Ticketmaster L.L.C.; title ""Let's Get Your Identity Verified"""
+kktix	kktix.com	primary	"RDAP registrant=華娛網路娛樂股份有限公司; title ""Just a moment..."""
+eraticket	ticket.com.tw	primary	"RDAP registrant=年代網際事業股份有限公司 / ERA COMMUNICATIONS CO., LTD.; title ""年代售票 | 首頁"""
+kham	kham.com.tw	primary	"title ""寬宏售票系統"""
+ticketplus	ticketplus.com.tw	primary	"RDAP registrant=遠大娛樂股份有限公司 / Far Entertainment Co.,Ltd.; title ""Ticket Plus遠大售票系統"""
+beanfun	beanfun.com	primary	"RDAP registrant=Gamania Digital Entertainment Co., Ltd.; title ""Gama Play，珍藏你的冒險足跡""; redirects to gamania.com:443"
+beanfun	gamania.com	primary	"title ""Gamania 橘子集團"""
+mycard	mycard520.com.tw	primary	TLS O=SOFT-WORLD INTERNATIONAL CORPORATION; redirects to mycard520.com
+mycard	mycard520.com	primary	not individually checked (well-known brand domain)
+garena	garena.tw	primary	"title ""Garena"""
+garena	garena.com	primary	redirects to garena.tw
+steam	steampowered.com	primary	"RDAP registrant=REDACTED FOR PRIVACY; title ""歡迎來到 Steam"""
+steam	steamcommunity.com	primary	"RDAP registrant=REDACTED FOR PRIVACY; title ""Steam 社群"""
+steam	steamstatic.com	infra	community.akamai.steamstatic.com (cdn.akamai.steamstatic.com certificate)
+google	google.com	primary	"RDAP registrant=REDACTED FOR PRIVACY; title ""Google"""
+google	google.com.tw	primary	"title ""Google""; redirects to google.com"
+google	gmail.com	primary	"RDAP registrant=REDACTED FOR PRIVACY; title ""Gmail""; redirects to google.com"
+google	youtube.com	primary	"RDAP registrant=REDACTED FOR PRIVACY; title ""YouTube"""
+google	youtu.be	infra	not individually checked (well-known brand domain)
+google	gstatic.com	infra	fonts.gstatic.com (*.gstatic.com certificate)
+google	ggpht.com	infra	yt3.ggpht.com serves the *.googleusercontent.com certificate
+google	ytimg.com	infra	i.ytimg.com serves the *.google.com certificate
+google	googlevideo.com	infra	not individually checked (well-known brand domain)
+google	googletagmanager.com	infra	www.googletagmanager.com serves the *.google-analytics.com certificate
+google	google-analytics.com	infra	not individually checked (well-known brand domain)
+google	googlesyndication.com	infra	not individually checked (well-known brand domain)
+google	googleadservices.com	infra	not individually checked (well-known brand domain)
+google	doubleclick.net	infra	not individually checked (well-known brand domain)
+apple	apple.com	primary	"TLS O=Apple Inc.; title ""Apple"""
+apple	icloud.com	primary	"TLS O=Apple Inc.; title ""iCloud"""
+apple	icloud.com.cn	primary	"TLS O=Apple Inc.; title ""iCloud"""
+apple	me.com	primary	redirects to icloud.com; TLS O=Apple Inc.
+apple	apple.com.cn	primary	not individually checked (well-known brand domain)
+apple	mzstatic.com	infra	is1-ssl.mzstatic.com EV TLS O=Apple Inc.
+apple	cdn-apple.com	infra	not individually checked (well-known brand domain)
+microsoft	microsoft.com	primary	"TLS O=Microsoft Corporation; RDAP registrant=Microsoft Corporation; title ""Your request has been blocked. This could be due t"""
+microsoft	live.com	primary	"TLS O=Microsoft Corporation; RDAP registrant=Microsoft Corporation; title ""Outlook"""
+microsoft	outlook.com	primary	"TLS O=Microsoft Corporation; RDAP registrant=Microsoft Corporation; title ""Outlook""; redirects to live.com"
+microsoft	hotmail.com	primary	"TLS O=Microsoft Corporation; RDAP registrant=Microsoft Corporation; title ""Outlook""; redirects to live.com"
+microsoft	office.com	primary	"TLS O=Microsoft Corporation; RDAP registrant=Microsoft Corporation; title ""Microsoft 365 - Sign into Copilot""; redirects to cloud.microsoft"
+microsoft	office365.com	primary	not individually checked (well-known brand domain)
+microsoft	microsoft365.com	primary	"TLS O=Microsoft Corporation; RDAP registrant=Microsoft Corporation; title ""Microsoft 365 - Sign into Copilot""; redirects to cloud.microsoft"
+microsoft	cloud.microsoft	primary	not individually checked (well-known brand domain)
+microsoft	onedrive.com	primary	not individually checked (well-known brand domain)
+microsoft	microsoftonline.com	infra	RDAP registrant=Microsoft Corporation
+microsoft	msftauth.net	infra	aadcdn.msftauth.net TLS O=Microsoft Corporation
+microsoft	msauth.net	infra	logincdn.msauth.net TLS O=Microsoft Corporation
+microsoft	microsoftonline.cn	infra	not individually checked (well-known brand domain)
+microsoft	microsoftonline.us	infra	not individually checked (well-known brand domain)
+facebook	facebook.com	primary	"TLS O=Meta Platforms, Inc.; RDAP registrant=Meta Platforms, Inc.; title ""Error"""
+facebook	meta.com	primary	"TLS O=Meta Platforms, Inc.; RDAP registrant=Meta Platforms, Inc.; title ""錯誤 | Meta"""
+facebook	messenger.com	primary	TLS O=Meta Platforms, Inc.; RDAP registrant=Meta Platforms, Inc.
+facebook	fb.com	infra	"TLS O=Meta Platforms, Inc.; RDAP registrant=Meta Platforms, Inc.; title ""Error"""
+facebook	facebook.net	infra	connect.facebook.net TLS O=Meta Platforms, Inc.
+facebook	fbcdn.net	infra	static.xx.fbcdn.net TLS O=Meta Platforms, Inc.
+facebook	fbsbx.com	infra	not individually checked (well-known brand domain)
+facebook	m.me	infra	not individually checked (well-known brand domain)
+instagram	instagram.com	primary	"TLS O=Meta Platforms, Inc.; RDAP registrant=Instagram LLC; title ""Instagram"""
+instagram	cdninstagram.com	infra	scontent.cdninstagram.com TLS O=Meta Platforms, Inc.
+instagram	instagr.am	infra	not individually checked (well-known brand domain)
+threads	threads.net	primary	"TLS O=Meta Platforms, Inc.; RDAP registrant=Meta Platforms, Inc.; title ""Threads""; redirects to threads.com"
+threads	threads.com	primary	"TLS O=Meta Platforms, Inc.; RDAP registrant=Instagram, LLC; title ""Threads"""
+whatsapp	whatsapp.com	primary	HTTP 400 to scripted client; wa.me redirects to api.whatsapp.com
+whatsapp	whatsapp.net	infra	static.whatsapp.net TLS O=Meta Platforms, Inc.
+whatsapp	wa.me	infra	redirects to api.whatsapp.com
+dcard	dcard.tw	primary	"RDAP registrant=Dcard Taiwan Ltd.; title ""Attention Required! | Cloudflare"""
+netflix	netflix.com	primary	"TLS O=Netflix; RDAP registrant=REDACTED FOR PRIVACY; title ""Netflix台灣讓您在線上觀賞節目與電影"""
+netflix	netflix.net	infra	not individually checked (well-known brand domain)
+netflix	nflxext.com	infra	assets.nflxext.com TLS O=Netflix
+netflix	nflxso.net	infra	assets.nflxext.com TLS O=Netflix
+netflix	nflximg.net	infra	not individually checked (well-known brand domain)
+netflix	nflxvideo.net	infra	not individually checked (well-known brand domain)
+disneyplus	disneyplus.com	primary	"TLS O=The Walt Disney Company; RDAP registrant=Disney Enterprises, Inc.; title ""Disney+ | Stream Movies, TV Shows, Documentaries &"""
+binance	binance.com	primary	TLS O=Binance Holdings Limited; RDAP registrant=DNStination Inc.
+binance	bnbstatic.com	infra	bin.bnbstatic.com (*.bnbstatic.com certificate)
+maicoin	maicoin.com	primary	"TLS O=Modernity Financial Technologies Co., Ltd.; title ""Just a moment..."""
+bitopro	bitopro.com	primary	"RDAP registrant=Domains By Proxy, LLC; title ""幣託 BitoPro - 台幣買賣比特幣、以太幣的加密貨幣交易所"""
+hoyabit	hoyabit.com	primary	"RDAP registrant=伯樂全球投資有限公司; title ""HOYA BIT 台灣加密貨幣交易所-台幣輕鬆買入比特幣、以太幣"""
+okx	okx.com	primary	RDAP registrant=c/o whoisproxy.com
+bybit	bybit.com	primary	"TLS O=WECHAIN FINTECH PTE LTD; RDAP registrant=Bybit Fintech Limited; title ""Bybit: Trade Crypto, Stocks, Gold & Forex | The Ne"""
+coinbase	coinbase.com	primary	www.coinbase.com certificate CN=coinbase.com (HTTP 403 to scripted client)
+metamask	metamask.io	primary	redirects to metamask.com
+metamask	metamask.com	primary	"title ""MetaMask Crypto Wallet"""

@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "key": "165_dns_suspended",
+      "path": "dns_suspended.csv"
+    },
+    {
+      "key": "165_fake_investment",
+      "path": "fake_investment.csv"
+    },
+    {
+      "key": "moda_fraud_urls",
+      "path": "moda.json"
+    }
+  ]
+}

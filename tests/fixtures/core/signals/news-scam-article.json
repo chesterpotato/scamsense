@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "url": "https://news.daily-taipei.com.tw/society/20261218-fraud",
+  "title": "假投資詐騙又出新招 女子誤信「保證獲利」遭騙百萬 | 社會 | 台北日報",
+  "meta": { "ogSiteName": "台北日報", "ogTitle": "假投資詐騙又出新招 女子誤信「保證獲利」遭騙百萬", "applicationName": "", "description": "警方提醒民眾，投資理財應透過合法管道，切勿輕信網路廣告。", "refresh": null },
+  "headings": ["假投資詐騙又出新招 女子誤信「保證獲利」遭騙百萬", "延伸閱讀"],
+  "logos": ["台北日報 logo"],
+  "text": "〔記者王小明／台北報導〕一名 50 多歲婦人在社群平台看到投資廣告，對方宣稱「保證獲利、穩賺不賠」，並以「加入LINE」領取飆股為由，引導她加入投資群組。詐騙集團先讓她小額獲利取信，再要求大額儲值，前後被騙逾百萬元。刑事警察局表示，這類詐騙手法近期大增，提醒民眾投資前應確認業者是否合法，若有疑問可撥打 165反詐騙 專線查證。警方也呼籲，不要點擊來路不明的連結。 延伸閱讀：詐騙集團假冒國泰世華客服 民眾小心 ／ 颱風動態 ／ 今日股市",
+  "forms": [{ "action": "https://news.daily-taipei.com.tw/search", "method": "get", "inputCount": 1 }],
+  "inputs": [
+    { "form": 0, "tag": "input", "type": "search", "name": "q", "id": "search", "placeholder": "搜尋新聞", "autocomplete": "off", "ariaLabel": "搜尋", "label": "", "maxLength": null, "inputMode": "", "visible": true }
+  ],
+  "links": {
+    "total": 186,
+    "nullCount": 12,
+    "hosts": { "news.daily-taipei.com.tw": 160, "www.facebook.com": 2, "line.me": 1 },
+    "contact": { "line": 1, "telegram": 0, "whatsapp": 0 },
+    "apk": 0
+  },
+  "resources": {
+    "favicons": ["https://news.daily-taipei.com.tw/favicon.ico"],
+    "imageHosts": { "img.daily-taipei.com.tw": 42 },
+    "scriptHosts": { "www.googletagmanager.com": 1 },
+    "styleHosts": {}
+  },
+  "iframes": { "count": 2, "hosts": { "www.youtube.com": 1 } },
+  "stats": { "textLength": 260, "collectMs": 9.8, "truncated": false }
+}

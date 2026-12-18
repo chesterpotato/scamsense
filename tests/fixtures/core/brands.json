@@ -1,0 +1,235 @@
+{
+  "version": "2026-12-18-fixture",
+  "notes": "Unit-test fixture modelled on extension/data/brands.json (design spec section 4.1); not the production list.",
+  "genericTokens": ["line", "post", "books", "family", "live", "office", "apple", "capital", "ticket", "water", "bank", "shop", "pay", "mail", "cloud", "online", "store", "secure", "login", "service", "news", "taiwan", "card", "global", "home", "life", "mobile", "account", "verify", "support"],
+  "platformDomains": ["amazonaws.com", "googleapis.com", "googleusercontent.com", "sharepoint.com", "blogspot.com", "web.app"],
+  "userContentHosts": ["sites.google.com", "docs.google.com", "forms.office.com", "page.line.me", "linktr.ee"],
+  "lookalikeStopWords": ["googleplex", "catharina", "cathayan", "shopper", "paypals", "facebooked"],
+  "brands": [
+    {
+      "id": "cathaybk",
+      "name": "國泰世華銀行",
+      "nameEn": "Cathay United Bank",
+      "category": "bank",
+      "domains": ["cathaybk.com.tw", "cathayholdings.com"],
+      "keywords": ["國泰世華", "Cathay United Bank"],
+      "tokens": ["cathaybk"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "cathaylife",
+      "name": "國泰人壽",
+      "nameEn": "Cathay Life Insurance",
+      "category": "insurance",
+      "domains": ["cathaylife.com.tw"],
+      "keywords": ["國泰人壽"],
+      "tokens": ["cathaylife"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "ctbc",
+      "name": "中國信託商業銀行",
+      "nameEn": "CTBC Bank",
+      "category": "bank",
+      "domains": ["ctbcbank.com", "ctbcholding.com"],
+      "keywords": ["中國信託", "CTBC Bank"],
+      "tokens": ["ctbcbank", "ctbc"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "esunbank",
+      "name": "玉山銀行",
+      "nameEn": "E.SUN Bank",
+      "category": "bank",
+      "domains": ["esunbank.com", "esunbank.com.tw"],
+      "keywords": ["玉山銀行", "玉山商業銀行", "E.SUN Bank"],
+      "tokens": ["esunbank", "esun"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "taishinbank",
+      "name": "台新銀行",
+      "nameEn": "Taishin International Bank",
+      "category": "bank",
+      "domains": ["taishinbank.com.tw"],
+      "keywords": ["台新銀行", "台新國際商業銀行"],
+      "tokens": ["taishinbank", "taishin"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "fubon",
+      "name": "台北富邦銀行",
+      "nameEn": "Taipei Fubon Bank",
+      "category": "bank",
+      "domains": ["fubon.com"],
+      "keywords": ["台北富邦", "富邦銀行"],
+      "tokens": ["fubon"],
+      "noTypo": ["fubon"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "momo",
+      "name": "momo購物網",
+      "nameEn": "momo shopping",
+      "category": "shopping",
+      "domains": ["momoshop.com.tw"],
+      "keywords": ["momo購物網", "momo購物"],
+      "tokens": ["momoshop"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "shopee",
+      "name": "蝦皮購物",
+      "nameEn": "Shopee",
+      "category": "shopping",
+      "domains": ["shopee.tw", "shopee.com"],
+      "keywords": ["蝦皮購物", "Shopee"],
+      "tokens": ["shopee"],
+      "ubiquitousEmbeds": false,
+      "tldSwap": false
+    },
+    {
+      "id": "pchome",
+      "name": "PChome 24h購物",
+      "nameEn": "PChome Online",
+      "category": "shopping",
+      "domains": ["pchome.com.tw"],
+      "keywords": ["PChome", "網路家庭"],
+      "tokens": ["pchome"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "books",
+      "name": "博客來",
+      "nameEn": "books.com.tw",
+      "category": "shopping",
+      "domains": ["books.com.tw"],
+      "keywords": ["博客來"],
+      "tokens": [],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "nameEn": "Apple",
+      "category": "tech",
+      "domains": ["apple.com", "icloud.com"],
+      "keywords": ["Apple ID", "iCloud"],
+      "tokens": ["icloud", "appleid"],
+      "noTypo": ["icloud"],
+      "ubiquitousEmbeds": true,
+      "tldSwap": false
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "nameEn": "Google",
+      "category": "tech",
+      "domains": ["google.com", "google.com.tw", "gmail.com", "youtube.com"],
+      "infraDomains": ["gstatic.com", "googletagmanager.com", "youtu.be"],
+      "keywords": ["Google 帳戶", "Gmail"],
+      "tokens": ["google", "gmail"],
+      "noTypo": ["gmail"],
+      "ubiquitousEmbeds": true,
+      "tldSwap": false
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "nameEn": "Facebook",
+      "category": "social",
+      "domains": ["facebook.com", "messenger.com", "instagram.com"],
+      "infraDomains": ["fb.com", "fbcdn.net"],
+      "keywords": ["Facebook", "臉書"],
+      "tokens": ["facebook", "instagram"],
+      "ubiquitousEmbeds": true,
+      "tldSwap": false
+    },
+    {
+      "id": "line",
+      "name": "LINE",
+      "nameEn": "LINE",
+      "category": "social",
+      "domains": ["line.me"],
+      "infraDomains": ["line-apps.com", "lin.ee"],
+      "keywords": ["LINE Pay", "LINE官方帳號"],
+      "tokens": ["linepay"],
+      "ubiquitousEmbeds": true,
+      "tldSwap": false
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "nameEn": "Microsoft",
+      "category": "tech",
+      "domains": ["microsoft.com", "office.com", "live.com"],
+      "infraDomains": ["microsoftonline.com"],
+      "keywords": ["Microsoft 帳戶", "Outlook"],
+      "tokens": ["microsoft", "office365", "onedrive"],
+      "ubiquitousEmbeds": true,
+      "tldSwap": false
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "nameEn": "PayPal",
+      "category": "payment",
+      "domains": ["paypal.com"],
+      "keywords": ["PayPal"],
+      "tokens": ["paypal"],
+      "ubiquitousEmbeds": false,
+      "tldSwap": false
+    },
+    {
+      "id": "ecpay",
+      "name": "綠界科技",
+      "nameEn": "ECPay",
+      "category": "payment",
+      "domains": ["ecpay.com.tw"],
+      "keywords": ["綠界科技", "ECPay"],
+      "tokens": ["ecpay"],
+      "noTypo": ["ecpay"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "fetc",
+      "name": "遠通電收",
+      "nameEn": "Far Eastern Electronic Toll Collection",
+      "category": "transport",
+      "domains": ["fetc.net.tw"],
+      "keywords": ["遠通電收", "eTag"],
+      "tokens": ["fetc"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "mvdis",
+      "name": "監理服務網",
+      "nameEn": "Motor Vehicles Driver Information Service",
+      "category": "government",
+      "domains": ["mvdis.gov.tw"],
+      "keywords": ["監理服務網", "公路監理"],
+      "tokens": ["mvdis"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "post",
+      "name": "中華郵政",
+      "nameEn": "Chunghwa Post",
+      "category": "government",
+      "domains": ["post.gov.tw"],
+      "keywords": ["中華郵政"],
+      "tokens": ["chunghwapost"],
+      "ubiquitousEmbeds": false
+    },
+    {
+      "id": "seven",
+      "name": "7-ELEVEN",
+      "nameEn": "7-ELEVEN",
+      "category": "retail",
+      "domains": ["7-11.com.tw"],
+      "keywords": ["7-ELEVEN", "統一超商"],
+      "tokens": [],
+      "ubiquitousEmbeds": false
+    }
+  ]
+}

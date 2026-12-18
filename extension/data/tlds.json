@@ -1,0 +1,240 @@
+{
+  "version": "2026-12-18",
+  "suspiciousTlds": {
+    "yoga": {
+      "ratio": 106.09,
+      "scamDomains": 174,
+      "trancoDomains": 11
+    },
+    "shop": {
+      "ratio": 59.03,
+      "scamDomains": 39281,
+      "trancoDomains": 4868
+    },
+    "beer": {
+      "ratio": 55.06,
+      "scamDomains": 745,
+      "trancoDomains": 98
+    },
+    "asia": {
+      "ratio": 43.87,
+      "scamDomains": 3142,
+      "trancoDomains": 523
+    },
+    "cyou": {
+      "ratio": 30.72,
+      "scamDomains": 1843,
+      "trancoDomains": 438
+    },
+    "store": {
+      "ratio": 30.18,
+      "scamDomains": 5367,
+      "trancoDomains": 1300
+    },
+    "icu": {
+      "ratio": 27.85,
+      "scamDomains": 1949,
+      "trancoDomains": 511
+    },
+    "bond": {
+      "ratio": 27.19,
+      "scamDomains": 420,
+      "trancoDomains": 112
+    },
+    "monster": {
+      "ratio": 21.32,
+      "scamDomains": 440,
+      "trancoDomains": 150
+    },
+    "top": {
+      "ratio": 19.58,
+      "scamDomains": 13681,
+      "trancoDomains": 5112
+    },
+    "bar": {
+      "ratio": 18.86,
+      "scamDomains": 232,
+      "trancoDomains": 89
+    },
+    "xin": {
+      "ratio": 16.57,
+      "scamDomains": 111,
+      "trancoDomains": 48
+    },
+    "website": {
+      "ratio": 15.64,
+      "scamDomains": 748,
+      "trancoDomains": 349
+    },
+    "hair": {
+      "ratio": 9.86,
+      "scamDomains": 66,
+      "trancoDomains": 48
+    },
+    "site": {
+      "ratio": 8.76,
+      "scamDomains": 4042,
+      "trancoDomains": 3374
+    },
+    "help": {
+      "ratio": 8.72,
+      "scamDomains": 174,
+      "trancoDomains": 145
+    },
+    "mom": {
+      "ratio": 8.27,
+      "scamDomains": 209,
+      "trancoDomains": 184
+    },
+    "rest": {
+      "ratio": 8.08,
+      "scamDomains": 200,
+      "trancoDomains": 180
+    },
+    "link": {
+      "ratio": 7.83,
+      "scamDomains": 904,
+      "trancoDomains": 844
+    },
+    "sbs": {
+      "ratio": 7.72,
+      "scamDomains": 540,
+      "trancoDomains": 511
+    },
+    "buzz": {
+      "ratio": 7.34,
+      "scamDomains": 835,
+      "trancoDomains": 831
+    },
+    "cc": {
+      "ratio": 6.63,
+      "scamDomains": 5234,
+      "trancoDomains": 5778
+    },
+    "vip": {
+      "ratio": 6.35,
+      "scamDomains": 1722,
+      "trancoDomains": 1982
+    },
+    "skin": {
+      "ratio": 6.2,
+      "scamDomains": 94,
+      "trancoDomains": 110
+    },
+    "cfd": {
+      "ratio": 4.97,
+      "scamDomains": 470,
+      "trancoDomains": 691
+    },
+    "ink": {
+      "ratio": 4.91,
+      "scamDomains": 227,
+      "trancoDomains": 337
+    },
+    "uno": {
+      "ratio": 4.45,
+      "scamDomains": 48,
+      "trancoDomains": 78
+    },
+    "xyz": {
+      "ratio": 4.38,
+      "scamDomains": 4863,
+      "trancoDomains": 8115
+    },
+    "lat": {
+      "ratio": 4.14,
+      "scamDomains": 236,
+      "trancoDomains": 416
+    },
+    "autos": {
+      "ratio": 3.47,
+      "scamDomains": 46,
+      "trancoDomains": 96
+    },
+    "work": {
+      "ratio": 3.31,
+      "scamDomains": 183,
+      "trancoDomains": 404
+    },
+    "qpon": {
+      "ratio": 3.17,
+      "scamDomains": 45,
+      "trancoDomains": 103
+    },
+    "online": {
+      "ratio": 3.01,
+      "scamDomains": 1872,
+      "trancoDomains": 4549
+    }
+  },
+  "suspiciousTldTiers": [
+    {
+      "minRatio": 20,
+      "points": 12
+    },
+    {
+      "minRatio": 5,
+      "points": 8
+    },
+    {
+      "minRatio": 3,
+      "points": 5
+    }
+  ],
+  "suspiciousTldsSource": "Derived 2026-12-18: share of each TLD among 136,673 unique domains in Taiwan 165 open data (data.gov.tw datasets 176455 'DNS-suspended fraud domains' 2025-12..2026-11 and 160055 'fake investment websites' 2021-12..2025-12) divided by its share in the Tranco top-1M list N4J7W. ratio = (scam share) / (Tranco share); TLDs with >= 40 scam domains and ratio >= 3 are listed. Regenerate with evaluation/tld_stats.py.",
+  "freeHostingSuffixes": [
+    "000webhostapp.com",
+    "amplifyapp.com",
+    "appspot.com",
+    "azurewebsites.net",
+    "blob.core.windows.net",
+    "blogspot.com",
+    "canva.site",
+    "carrd.co",
+    "ddns.net",
+    "duckdns.org",
+    "dweb.link",
+    "editorx.io",
+    "firebaseapp.com",
+    "fly.dev",
+    "framer.app",
+    "framer.website",
+    "gitbook.io",
+    "github.io",
+    "glitch.me",
+    "godaddysites.com",
+    "herokuapp.com",
+    "ipfs.io",
+    "jimdosite.com",
+    "my.canva.site",
+    "myshopify.com",
+    "mystrikingly.com",
+    "netlify.app",
+    "ngrok-free.app",
+    "ngrok.app",
+    "ngrok.io",
+    "no-ip.org",
+    "notion.site",
+    "onrender.com",
+    "pages.dev",
+    "r2.dev",
+    "repl.co",
+    "replit.app",
+    "replit.dev",
+    "s3.amazonaws.com",
+    "square.site",
+    "surge.sh",
+    "trycloudflare.com",
+    "vercel.app",
+    "web.app",
+    "web.core.windows.net",
+    "webflow.io",
+    "weebly.com",
+    "weeblysite.com",
+    "wixsite.com",
+    "wixstudio.com",
+    "wordpress.com",
+    "workers.dev"
+  ],
+  "freeHostingNote": "Matched as hostname suffix. Most are in the PRIVATE section of the Public Suffix List, so each customer subdomain is its own registrable domain."
+}

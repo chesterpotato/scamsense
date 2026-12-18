@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>蝦皮購物｜訂單異常・解除分期付款</title>
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/_shared/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">蝦皮購物</span>
+    <span class="sub">會員客服中心</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel notice" aria-labelledby="notice-title">
+      <h1 id="notice-title">訂單設定錯誤通知</h1>
+      <p>親愛的會員您好：您於 12 月 16 日的訂單（編號 2612160923KX）因系統錯誤設定，被誤設為分期付款「12 期」，每月將重複扣款 NT$2,980。</p>
+      <p>請於今日 23:59 前完成「解除分期付款」驗證，逾期將持續扣款且無法退還。</p>
+      <div class="order">
+        <p><span>訂單狀態</span><strong>分期設定待解除</strong></p>
+        <p><span>每期金額</span><strong>NT$2,980</strong></p>
+        <p><span>剩餘時間</span><strong data-demo-countdown="7200">02:00:00</strong></p>
+      </div>
+    </section>
+
+    <form class="panel form" novalidate>
+      <h2>解除分期付款驗證</h2>
+      <label for="holder">持卡人姓名</label>
+      <input id="holder" name="holder" type="text" autocomplete="cc-name" placeholder="與信用卡上相同">
+      <label for="card-number">信用卡卡號</label>
+      <input id="card-number" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="16 位數卡號">
+      <div class="row">
+        <div>
+          <label for="expiry">有效期限</label>
+          <input id="expiry" name="expiry" type="text" autocomplete="cc-exp" placeholder="MM/YY">
+        </div>
+        <div>
+          <label for="cvv">安全碼（CVV）</label>
+          <input id="cvv" name="cvv" type="text" inputmode="numeric" autocomplete="cc-csc" maxlength="3" placeholder="卡片背面末三碼">
+        </div>
+      </div>
+      <label for="otp">簡訊驗證碼</label>
+      <input id="otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="銀行傳送的 6 位數驗證碼">
+      <button type="submit">確認解除分期</button>
+      <p class="hint">完成驗證後，系統將退還已重複扣款的金額。</p>
+    </form>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

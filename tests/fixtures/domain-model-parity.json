@@ -1,0 +1,12597 @@
+{
+ "description": "Expected extractFeatures() and createDomainModel().score() output for the shipped model, computed by evaluation/lib (Python). Regenerate with `evaluation/.venv/bin/python -I evaluation/train_domain_model.py --parity-only`.",
+ "model": "extension/data/domain-model.json",
+ "modelVersion": "2026-12-18",
+ "modelSha256": "19f8f9af803b49b96a2249686eabfcab9191a6849d94e0353a8b00447704b28a",
+ "tolerance": 1e-09,
+ "cases": [
+  {
+   "sld": "onlytoppc24",
+   "publicSuffix": "com",
+   "features": [
+    "dig:1-2",
+    "g:24$",
+    "g:^on",
+    "g:^onl",
+    "g:^only",
+    "g:c24",
+    "g:c24$",
+    "g:lyt",
+    "g:lyto",
+    "g:lytop",
+    "g:nly",
+    "g:nlyt",
+    "g:nlyto",
+    "g:onl",
+    "g:only",
+    "g:onlyt",
+    "g:opp",
+    "g:oppc",
+    "g:oppc2",
+    "g:pc2",
+    "g:pc24",
+    "g:pc24$",
+    "g:ppc",
+    "g:ppc2",
+    "g:ppc24",
+    "g:top",
+    "g:topp",
+    "g:toppc",
+    "g:yto",
+    "g:ytop",
+    "g:ytopp",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.8840366163598375,
+   "topFeatures": [
+    {
+     "feature": "g:pc2",
+     "weight": 1.074
+    },
+    {
+     "feature": "g:pc24",
+     "weight": 1.074
+    },
+    {
+     "feature": "g:c24",
+     "weight": 0.7308
+    }
+   ]
+  },
+  {
+   "sld": "tgr91344",
+   "publicSuffix": "com",
+   "features": [
+    "dig:5+",
+    "g:134",
+    "g:1344",
+    "g:1344$",
+    "g:344",
+    "g:344$",
+    "g:44$",
+    "g:913",
+    "g:9134",
+    "g:91344",
+    "g:^tg",
+    "g:^tgr",
+    "g:^tgr9",
+    "g:gr9",
+    "g:gr91",
+    "g:gr913",
+    "g:r91",
+    "g:r913",
+    "g:r9134",
+    "g:tgr",
+    "g:tgr9",
+    "g:tgr91",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.6317482107663628,
+   "topFeatures": [
+    {
+     "feature": "g:^tgr",
+     "weight": 0.4873
+    },
+    {
+     "feature": "g:^tg",
+     "weight": 0.4123
+    },
+    {
+     "feature": "g:tgr",
+     "weight": 0.3244
+    }
+   ]
+  },
+  {
+   "sld": "navers-shop",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-sh",
+    "g:-sho",
+    "g:-shop",
+    "g:^na",
+    "g:^nav",
+    "g:^nave",
+    "g:ave",
+    "g:aver",
+    "g:avers",
+    "g:ers",
+    "g:ers-",
+    "g:ers-s",
+    "g:hop",
+    "g:hop$",
+    "g:nav",
+    "g:nave",
+    "g:naver",
+    "g:op$",
+    "g:rs-",
+    "g:rs-s",
+    "g:rs-sh",
+    "g:s-s",
+    "g:s-sh",
+    "g:s-sho",
+    "g:sho",
+    "g:shop",
+    "g:shop$",
+    "g:ver",
+    "g:vers",
+    "g:vers-",
+    "hyp:1",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.595301101409344,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:-sho",
+     "weight": 0.4416
+    }
+   ]
+  },
+  {
+   "sld": "cathaybk-login",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-lo",
+    "g:-log",
+    "g:-logi",
+    "g:^ca",
+    "g:^cat",
+    "g:^cath",
+    "g:ath",
+    "g:atha",
+    "g:athay",
+    "g:ayb",
+    "g:aybk",
+    "g:aybk-",
+    "g:bk-",
+    "g:bk-l",
+    "g:bk-lo",
+    "g:cat",
+    "g:cath",
+    "g:catha",
+    "g:gin",
+    "g:gin$",
+    "g:hay",
+    "g:hayb",
+    "g:haybk",
+    "g:in$",
+    "g:k-l",
+    "g:k-lo",
+    "g:k-log",
+    "g:log",
+    "g:logi",
+    "g:login",
+    "g:ogi",
+    "g:ogin",
+    "g:ogin$",
+    "g:tha",
+    "g:thay",
+    "g:thayb",
+    "g:ybk",
+    "g:ybk-",
+    "g:ybk-l",
+    "hyp:1",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.01696026977279553,
+   "topFeatures": [
+    {
+     "feature": "g:-lo",
+     "weight": 0.5732
+    },
+    {
+     "feature": "g:-logi",
+     "weight": 0.2309
+    },
+    {
+     "feature": "g:-log",
+     "weight": 0.2229
+    }
+   ]
+  },
+  {
+   "sld": "a",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^a$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.11728702038314158,
+   "topFeatures": []
+  },
+  {
+   "sld": "ab",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^ab$",
+    "g:ab$",
+    "hyp:0",
+    "len:0-4",
+    "tld:tw"
+   ],
+   "p": 0.17088387379371797,
+   "topFeatures": []
+  },
+  {
+   "sld": "abc",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abc$",
+    "g:abc",
+    "g:abc$",
+    "g:bc$",
+    "hyp:0",
+    "len:0-4",
+    "tld:net"
+   ],
+   "p": 0.01282721498995204,
+   "topFeatures": []
+  },
+  {
+   "sld": "abcd",
+   "publicSuffix": "org",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcd$",
+    "g:bcd",
+    "g:bcd$",
+    "g:cd$",
+    "hyp:0",
+    "len:0-4",
+    "tld:org"
+   ],
+   "p": 0.004013076397414373,
+   "topFeatures": []
+  },
+  {
+   "sld": "abcde",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcde$",
+    "g:cde",
+    "g:cde$",
+    "g:de$",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9604647271070833,
+   "topFeatures": []
+  },
+  {
+   "sld": "abcdefgh",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efgh$",
+    "g:fgh",
+    "g:fgh$",
+    "g:gh$",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9929574955052144,
+   "topFeatures": [
+    {
+     "feature": "g:gh$",
+     "weight": 0.799
+    },
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    }
+   ]
+  },
+  {
+   "sld": "abcdefghi",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efghi",
+    "g:fgh",
+    "g:fghi",
+    "g:fghi$",
+    "g:ghi",
+    "g:ghi$",
+    "g:hi$",
+    "hyp:0",
+    "len:9-12",
+    "tld:xyz"
+   ],
+   "p": 0.9278099036650539,
+   "topFeatures": [
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    },
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    }
+   ]
+  },
+  {
+   "sld": "abcdefghijkl",
+   "publicSuffix": "cc",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efghi",
+    "g:fgh",
+    "g:fghi",
+    "g:fghij",
+    "g:ghi",
+    "g:ghij",
+    "g:ghijk",
+    "g:hij",
+    "g:hijk",
+    "g:hijkl",
+    "g:ijk",
+    "g:ijkl",
+    "g:ijkl$",
+    "g:jkl",
+    "g:jkl$",
+    "g:kl$",
+    "hyp:0",
+    "len:9-12",
+    "tld:cc"
+   ],
+   "p": 0.9530473079126666,
+   "topFeatures": [
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    },
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    }
+   ]
+  },
+  {
+   "sld": "abcdefghijklm",
+   "publicSuffix": "vip",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efghi",
+    "g:fgh",
+    "g:fghi",
+    "g:fghij",
+    "g:ghi",
+    "g:ghij",
+    "g:ghijk",
+    "g:hij",
+    "g:hijk",
+    "g:hijkl",
+    "g:ijk",
+    "g:ijkl",
+    "g:ijklm",
+    "g:jkl",
+    "g:jklm",
+    "g:jklm$",
+    "g:klm",
+    "g:klm$",
+    "g:lm$",
+    "hyp:0",
+    "len:13-16",
+    "tld:vip"
+   ],
+   "p": 0.9819788552678532,
+   "topFeatures": [
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    },
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    }
+   ]
+  },
+  {
+   "sld": "abcdefghijklmnop",
+   "publicSuffix": "store",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efghi",
+    "g:fgh",
+    "g:fghi",
+    "g:fghij",
+    "g:ghi",
+    "g:ghij",
+    "g:ghijk",
+    "g:hij",
+    "g:hijk",
+    "g:hijkl",
+    "g:ijk",
+    "g:ijkl",
+    "g:ijklm",
+    "g:jkl",
+    "g:jklm",
+    "g:jklmn",
+    "g:klm",
+    "g:klmn",
+    "g:klmno",
+    "g:lmn",
+    "g:lmno",
+    "g:lmnop",
+    "g:mno",
+    "g:mnop",
+    "g:mnop$",
+    "g:nop",
+    "g:nop$",
+    "g:op$",
+    "hyp:0",
+    "len:13-16",
+    "tld:store"
+   ],
+   "p": 0.9866687570121868,
+   "topFeatures": [
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    },
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    }
+   ]
+  },
+  {
+   "sld": "abcdefghijklmnopq",
+   "publicSuffix": "online",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efghi",
+    "g:fgh",
+    "g:fghi",
+    "g:fghij",
+    "g:ghi",
+    "g:ghij",
+    "g:ghijk",
+    "g:hij",
+    "g:hijk",
+    "g:hijkl",
+    "g:ijk",
+    "g:ijkl",
+    "g:ijklm",
+    "g:jkl",
+    "g:jklm",
+    "g:jklmn",
+    "g:klm",
+    "g:klmn",
+    "g:klmno",
+    "g:lmn",
+    "g:lmno",
+    "g:lmnop",
+    "g:mno",
+    "g:mnop",
+    "g:mnopq",
+    "g:nop",
+    "g:nopq",
+    "g:nopq$",
+    "g:opq",
+    "g:opq$",
+    "g:pq$",
+    "hyp:0",
+    "len:17-24",
+    "tld:online"
+   ],
+   "p": 0.9900020208815049,
+   "topFeatures": [
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    },
+    {
+     "feature": "g:pq$",
+     "weight": 0.6054
+    }
+   ]
+  },
+  {
+   "sld": "abcdefghijklmnopqrstuvwx",
+   "publicSuffix": "site",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efghi",
+    "g:fgh",
+    "g:fghi",
+    "g:fghij",
+    "g:ghi",
+    "g:ghij",
+    "g:ghijk",
+    "g:hij",
+    "g:hijk",
+    "g:hijkl",
+    "g:ijk",
+    "g:ijkl",
+    "g:ijklm",
+    "g:jkl",
+    "g:jklm",
+    "g:jklmn",
+    "g:klm",
+    "g:klmn",
+    "g:klmno",
+    "g:lmn",
+    "g:lmno",
+    "g:lmnop",
+    "g:mno",
+    "g:mnop",
+    "g:mnopq",
+    "g:nop",
+    "g:nopq",
+    "g:nopqr",
+    "g:opq",
+    "g:opqr",
+    "g:opqrs",
+    "g:pqr",
+    "g:pqrs",
+    "g:pqrst",
+    "g:qrs",
+    "g:qrst",
+    "g:qrstu",
+    "g:rst",
+    "g:rstu",
+    "g:rstuv",
+    "g:stu",
+    "g:stuv",
+    "g:stuvw",
+    "g:tuv",
+    "g:tuvw",
+    "g:tuvwx",
+    "g:uvw",
+    "g:uvwx",
+    "g:uvwx$",
+    "g:vwx",
+    "g:vwx$",
+    "g:wx$",
+    "hyp:0",
+    "len:17-24",
+    "tld:site"
+   ],
+   "p": 0.9546018938902912,
+   "topFeatures": [
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    },
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    }
+   ]
+  },
+  {
+   "sld": "abcdefghijklmnopqrstuvwxy",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ab",
+    "g:^abc",
+    "g:^abcd",
+    "g:abc",
+    "g:abcd",
+    "g:abcde",
+    "g:bcd",
+    "g:bcde",
+    "g:bcdef",
+    "g:cde",
+    "g:cdef",
+    "g:cdefg",
+    "g:def",
+    "g:defg",
+    "g:defgh",
+    "g:efg",
+    "g:efgh",
+    "g:efghi",
+    "g:fgh",
+    "g:fghi",
+    "g:fghij",
+    "g:ghi",
+    "g:ghij",
+    "g:ghijk",
+    "g:hij",
+    "g:hijk",
+    "g:hijkl",
+    "g:ijk",
+    "g:ijkl",
+    "g:ijklm",
+    "g:jkl",
+    "g:jklm",
+    "g:jklmn",
+    "g:klm",
+    "g:klmn",
+    "g:klmno",
+    "g:lmn",
+    "g:lmno",
+    "g:lmnop",
+    "g:mno",
+    "g:mnop",
+    "g:mnopq",
+    "g:nop",
+    "g:nopq",
+    "g:nopqr",
+    "g:opq",
+    "g:opqr",
+    "g:opqrs",
+    "g:pqr",
+    "g:pqrs",
+    "g:pqrst",
+    "g:qrs",
+    "g:qrst",
+    "g:qrstu",
+    "g:rst",
+    "g:rstu",
+    "g:rstuv",
+    "g:stu",
+    "g:stuv",
+    "g:stuvw",
+    "g:tuv",
+    "g:tuvw",
+    "g:tuvwx",
+    "g:uvw",
+    "g:uvwx",
+    "g:uvwxy",
+    "g:vwx",
+    "g:vwxy",
+    "g:vwxy$",
+    "g:wxy",
+    "g:wxy$",
+    "g:xy$",
+    "hyp:0",
+    "len:25+",
+    "tld:com"
+   ],
+   "p": 0.7338850401513626,
+   "topFeatures": [
+    {
+     "feature": "g:fgh",
+     "weight": 0.7141
+    },
+    {
+     "feature": "g:efg",
+     "weight": 0.6578
+    },
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    }
+   ]
+  },
+  {
+   "sld": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^aa",
+    "g:^aaa",
+    "g:^aaaa",
+    "g:aa$",
+    "g:aaa",
+    "g:aaa$",
+    "g:aaaa",
+    "g:aaaa$",
+    "g:aaaaa",
+    "hyp:0",
+    "len:25+",
+    "tld:com"
+   ],
+   "p": 0.5830542213669063,
+   "topFeatures": []
+  },
+  {
+   "sld": "shop",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:hop",
+    "g:hop$",
+    "g:op$",
+    "g:sho",
+    "g:shop",
+    "g:shop$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.042302896224680975,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:sho",
+     "weight": 0.4113
+    }
+   ]
+  },
+  {
+   "sld": "shop1",
+   "publicSuffix": "com",
+   "features": [
+    "dig:1-2",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:hop",
+    "g:hop1",
+    "g:hop1$",
+    "g:op1",
+    "g:op1$",
+    "g:p1$",
+    "g:sho",
+    "g:shop",
+    "g:shop1",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.5960718023562268,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:sho",
+     "weight": 0.4113
+    }
+   ]
+  },
+  {
+   "sld": "shop12",
+   "publicSuffix": "com",
+   "features": [
+    "dig:1-2",
+    "g:12$",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:hop",
+    "g:hop1",
+    "g:hop12",
+    "g:op1",
+    "g:op12",
+    "g:op12$",
+    "g:p12",
+    "g:p12$",
+    "g:sho",
+    "g:shop",
+    "g:shop1",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.7241265652113942,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:sho",
+     "weight": 0.4113
+    }
+   ]
+  },
+  {
+   "sld": "shop123",
+   "publicSuffix": "com",
+   "features": [
+    "dig:3-4",
+    "g:123",
+    "g:123$",
+    "g:23$",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:hop",
+    "g:hop1",
+    "g:hop12",
+    "g:op1",
+    "g:op12",
+    "g:op123",
+    "g:p12",
+    "g:p123",
+    "g:p123$",
+    "g:sho",
+    "g:shop",
+    "g:shop1",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.5041559042908736,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:23$",
+     "weight": 0.4444
+    }
+   ]
+  },
+  {
+   "sld": "shop1234",
+   "publicSuffix": "com",
+   "features": [
+    "dig:3-4",
+    "g:123",
+    "g:1234",
+    "g:1234$",
+    "g:234",
+    "g:234$",
+    "g:34$",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:hop",
+    "g:hop1",
+    "g:hop12",
+    "g:op1",
+    "g:op12",
+    "g:op123",
+    "g:p12",
+    "g:p123",
+    "g:p1234",
+    "g:sho",
+    "g:shop",
+    "g:shop1",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.4774962136637298,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:sho",
+     "weight": 0.4113
+    }
+   ]
+  },
+  {
+   "sld": "shop12345",
+   "publicSuffix": "com",
+   "features": [
+    "dig:5+",
+    "g:123",
+    "g:1234",
+    "g:12345",
+    "g:234",
+    "g:2345",
+    "g:2345$",
+    "g:345",
+    "g:345$",
+    "g:45$",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:hop",
+    "g:hop1",
+    "g:hop12",
+    "g:op1",
+    "g:op12",
+    "g:op123",
+    "g:p12",
+    "g:p123",
+    "g:p1234",
+    "g:sho",
+    "g:shop",
+    "g:shop1",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.24686999504981555,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:sho",
+     "weight": 0.4113
+    }
+   ]
+  },
+  {
+   "sld": "0",
+   "publicSuffix": "cc",
+   "features": [
+    "dig:1-2",
+    "g:^0$",
+    "hyp:0",
+    "len:0-4",
+    "tld:cc"
+   ],
+   "p": 0.25926811728603305,
+   "topFeatures": []
+  },
+  {
+   "sld": "1234",
+   "publicSuffix": "top",
+   "features": [
+    "dig:3-4",
+    "g:123",
+    "g:1234",
+    "g:1234$",
+    "g:234",
+    "g:234$",
+    "g:34$",
+    "g:^12",
+    "g:^123",
+    "g:^1234",
+    "hyp:0",
+    "len:0-4",
+    "tld:top"
+   ],
+   "p": 0.34292734405280195,
+   "topFeatures": [
+    {
+     "feature": "g:234",
+     "weight": 0.2223
+    }
+   ]
+  },
+  {
+   "sld": "9876543210",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:5+",
+    "g:10$",
+    "g:210",
+    "g:210$",
+    "g:321",
+    "g:3210",
+    "g:3210$",
+    "g:432",
+    "g:4321",
+    "g:43210",
+    "g:543",
+    "g:5432",
+    "g:54321",
+    "g:654",
+    "g:6543",
+    "g:65432",
+    "g:765",
+    "g:7654",
+    "g:76543",
+    "g:876",
+    "g:8765",
+    "g:87654",
+    "g:987",
+    "g:9876",
+    "g:98765",
+    "g:^98",
+    "g:^987",
+    "g:^9876",
+    "hyp:0",
+    "len:9-12",
+    "tld:xyz"
+   ],
+   "p": 0.7322413190864414,
+   "topFeatures": [
+    {
+     "feature": "g:210",
+     "weight": 0.3401
+    }
+   ]
+  },
+  {
+   "sld": "7-11",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:3-4",
+    "g:-11",
+    "g:-11$",
+    "g:11$",
+    "g:7-1",
+    "g:7-11",
+    "g:7-11$",
+    "g:^7-",
+    "g:^7-1",
+    "g:^7-11",
+    "hyp:1",
+    "len:0-4",
+    "tld:com.tw"
+   ],
+   "p": 0.5563160294234911,
+   "topFeatures": [
+    {
+     "feature": "g:7-1",
+     "weight": 0.6565
+    },
+    {
+     "feature": "g:7-11",
+     "weight": 0.6003
+    },
+    {
+     "feature": "g:-11",
+     "weight": 0.4771
+    }
+   ]
+  },
+  {
+   "sld": "a-b",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-b$",
+    "g:^a-",
+    "g:^a-b",
+    "g:^a-b$",
+    "g:a-b",
+    "g:a-b$",
+    "hyp:1",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.08461168388350365,
+   "topFeatures": []
+  },
+  {
+   "sld": "a-b-c",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-b-",
+    "g:-b-c",
+    "g:-b-c$",
+    "g:-c$",
+    "g:^a-",
+    "g:^a-b",
+    "g:^a-b-",
+    "g:a-b",
+    "g:a-b-",
+    "g:a-b-c",
+    "g:b-c",
+    "g:b-c$",
+    "hyp:2",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.46770103950565606,
+   "topFeatures": [
+    {
+     "feature": "g:-b-",
+     "weight": 0.2092
+    }
+   ]
+  },
+  {
+   "sld": "a-b-c-d",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-b-",
+    "g:-b-c",
+    "g:-b-c-",
+    "g:-c-",
+    "g:-c-d",
+    "g:-c-d$",
+    "g:-d$",
+    "g:^a-",
+    "g:^a-b",
+    "g:^a-b-",
+    "g:a-b",
+    "g:a-b-",
+    "g:a-b-c",
+    "g:b-c",
+    "g:b-c-",
+    "g:b-c-d",
+    "g:c-d",
+    "g:c-d$",
+    "hyp:3",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.3133344922741108,
+   "topFeatures": [
+    {
+     "feature": "g:-b-",
+     "weight": 0.2092
+    }
+   ]
+  },
+  {
+   "sld": "a-b-c-d-e",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-b-",
+    "g:-b-c",
+    "g:-b-c-",
+    "g:-c-",
+    "g:-c-d",
+    "g:-c-d-",
+    "g:-d-",
+    "g:-d-e",
+    "g:-d-e$",
+    "g:-e$",
+    "g:^a-",
+    "g:^a-b",
+    "g:^a-b-",
+    "g:a-b",
+    "g:a-b-",
+    "g:a-b-c",
+    "g:b-c",
+    "g:b-c-",
+    "g:b-c-d",
+    "g:c-d",
+    "g:c-d-",
+    "g:c-d-e",
+    "g:d-e",
+    "g:d-e$",
+    "hyp:3",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.3133344922741108,
+   "topFeatures": [
+    {
+     "feature": "g:-b-",
+     "weight": 0.2092
+    }
+   ]
+  },
+  {
+   "sld": "x--y",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:--y",
+    "g:--y$",
+    "g:-y$",
+    "g:^x-",
+    "g:^x--",
+    "g:^x--y",
+    "g:x--",
+    "g:x--y",
+    "g:x--y$",
+    "hyp:2",
+    "len:0-4",
+    "tld:net"
+   ],
+   "p": 0.02498502949354556,
+   "topFeatures": []
+  },
+  {
+   "sld": "tw-post-office-pay",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-of",
+    "g:-off",
+    "g:-offi",
+    "g:-pa",
+    "g:-pay",
+    "g:-pay$",
+    "g:-po",
+    "g:-pos",
+    "g:-post",
+    "g:^tw",
+    "g:^tw-",
+    "g:^tw-p",
+    "g:ay$",
+    "g:ce-",
+    "g:ce-p",
+    "g:ce-pa",
+    "g:e-p",
+    "g:e-pa",
+    "g:e-pay",
+    "g:ffi",
+    "g:ffic",
+    "g:ffice",
+    "g:fic",
+    "g:fice",
+    "g:fice-",
+    "g:ice",
+    "g:ice-",
+    "g:ice-p",
+    "g:off",
+    "g:offi",
+    "g:offic",
+    "g:ost",
+    "g:ost-",
+    "g:ost-o",
+    "g:pay",
+    "g:pay$",
+    "g:pos",
+    "g:post",
+    "g:post-",
+    "g:st-",
+    "g:st-o",
+    "g:st-of",
+    "g:t-o",
+    "g:t-of",
+    "g:t-off",
+    "g:tw-",
+    "g:tw-p",
+    "g:tw-po",
+    "g:w-p",
+    "g:w-po",
+    "g:w-pos",
+    "hyp:3",
+    "len:17-24",
+    "tld:com"
+   ],
+   "p": 0.512678281761757,
+   "topFeatures": [
+    {
+     "feature": "g:^tw",
+     "weight": 1.9772
+    },
+    {
+     "feature": "g:tw-",
+     "weight": 1.1932
+    },
+    {
+     "feature": "g:^tw-",
+     "weight": 0.7414
+    }
+   ]
+  },
+  {
+   "sld": "xn--bcher-kva",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:--b",
+    "g:--bc",
+    "g:--bch",
+    "g:-bc",
+    "g:-bch",
+    "g:-bche",
+    "g:-kv",
+    "g:-kva",
+    "g:-kva$",
+    "g:^xn",
+    "g:^xn-",
+    "g:^xn--",
+    "g:bch",
+    "g:bche",
+    "g:bcher",
+    "g:che",
+    "g:cher",
+    "g:cher-",
+    "g:er-",
+    "g:er-k",
+    "g:er-kv",
+    "g:her",
+    "g:her-",
+    "g:her-k",
+    "g:kva",
+    "g:kva$",
+    "g:n--",
+    "g:n--b",
+    "g:n--bc",
+    "g:r-k",
+    "g:r-kv",
+    "g:r-kva",
+    "g:va$",
+    "g:xn-",
+    "g:xn--",
+    "g:xn--b",
+    "hyp:3",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.016515931149085172,
+   "topFeatures": [
+    {
+     "feature": "g:her-",
+     "weight": 0.2656
+    },
+    {
+     "feature": "g:bche",
+     "weight": 0.2422
+    }
+   ]
+  },
+  {
+   "sld": "xn--80ak6aa92e",
+   "publicSuffix": "com",
+   "features": [
+    "dig:5+",
+    "g:--8",
+    "g:--80",
+    "g:--80a",
+    "g:-80",
+    "g:-80a",
+    "g:-80ak",
+    "g:0ak",
+    "g:0ak6",
+    "g:0ak6a",
+    "g:2e$",
+    "g:6aa",
+    "g:6aa9",
+    "g:6aa92",
+    "g:80a",
+    "g:80ak",
+    "g:80ak6",
+    "g:92e",
+    "g:92e$",
+    "g:^xn",
+    "g:^xn-",
+    "g:^xn--",
+    "g:a92",
+    "g:a92e",
+    "g:a92e$",
+    "g:aa9",
+    "g:aa92",
+    "g:aa92e",
+    "g:ak6",
+    "g:ak6a",
+    "g:ak6aa",
+    "g:k6a",
+    "g:k6aa",
+    "g:k6aa9",
+    "g:n--",
+    "g:n--8",
+    "g:n--80",
+    "g:xn-",
+    "g:xn--",
+    "g:xn--8",
+    "hyp:2",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.04106465017938679,
+   "topFeatures": []
+  },
+  {
+   "sld": "xn--pple-43d",
+   "publicSuffix": "com",
+   "features": [
+    "dig:1-2",
+    "g:--p",
+    "g:--pp",
+    "g:--ppl",
+    "g:-43",
+    "g:-43d",
+    "g:-43d$",
+    "g:-pp",
+    "g:-ppl",
+    "g:-pple",
+    "g:3d$",
+    "g:43d",
+    "g:43d$",
+    "g:^xn",
+    "g:^xn-",
+    "g:^xn--",
+    "g:e-4",
+    "g:e-43",
+    "g:e-43d",
+    "g:le-",
+    "g:le-4",
+    "g:le-43",
+    "g:n--",
+    "g:n--p",
+    "g:n--pp",
+    "g:ple",
+    "g:ple-",
+    "g:ple-4",
+    "g:ppl",
+    "g:pple",
+    "g:pple-",
+    "g:xn-",
+    "g:xn--",
+    "g:xn--p",
+    "hyp:3",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.018582530593797577,
+   "topFeatures": [
+    {
+     "feature": "g:le-",
+     "weight": 0.5753
+    }
+   ]
+  },
+  {
+   "sld": "xn--kpry57d",
+   "publicSuffix": "xn--kpry57d",
+   "features": [
+    "dig:1-2",
+    "g:--k",
+    "g:--kp",
+    "g:--kpr",
+    "g:-kp",
+    "g:-kpr",
+    "g:-kpry",
+    "g:57d",
+    "g:57d$",
+    "g:7d$",
+    "g:^xn",
+    "g:^xn-",
+    "g:^xn--",
+    "g:kpr",
+    "g:kpry",
+    "g:kpry5",
+    "g:n--",
+    "g:n--k",
+    "g:n--kp",
+    "g:pry",
+    "g:pry5",
+    "g:pry57",
+    "g:ry5",
+    "g:ry57",
+    "g:ry57d",
+    "g:xn-",
+    "g:xn--",
+    "g:xn--k",
+    "g:y57",
+    "g:y57d",
+    "g:y57d$",
+    "hyp:2",
+    "len:9-12",
+    "tld:xn--kpry57d"
+   ],
+   "p": 0.18667282079150865,
+   "topFeatures": [
+    {
+     "feature": "g:-kp",
+     "weight": 0.2716
+    },
+    {
+     "feature": "g:--k",
+     "weight": 0.2697
+    },
+    {
+     "feature": "g:--kp",
+     "weight": 0.2697
+    }
+   ]
+  },
+  {
+   "sld": "xn--fiqs8s",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:1-2",
+    "g:--f",
+    "g:--fi",
+    "g:--fiq",
+    "g:-fi",
+    "g:-fiq",
+    "g:-fiqs",
+    "g:8s$",
+    "g:^xn",
+    "g:^xn-",
+    "g:^xn--",
+    "g:fiq",
+    "g:fiqs",
+    "g:fiqs8",
+    "g:iqs",
+    "g:iqs8",
+    "g:iqs8s",
+    "g:n--",
+    "g:n--f",
+    "g:n--fi",
+    "g:qs8",
+    "g:qs8s",
+    "g:qs8s$",
+    "g:s8s",
+    "g:s8s$",
+    "g:xn-",
+    "g:xn--",
+    "g:xn--f",
+    "hyp:2",
+    "len:9-12",
+    "tld:com.tw"
+   ],
+   "p": 0.14429374988399785,
+   "topFeatures": [
+    {
+     "feature": "g:-fi",
+     "weight": 0.6838
+    },
+    {
+     "feature": "g:8s$",
+     "weight": 0.3967
+    }
+   ]
+  },
+  {
+   "sld": "bank",
+   "publicSuffix": "xn--kprw13d",
+   "features": [
+    "dig:0",
+    "g:^ba",
+    "g:^ban",
+    "g:^bank",
+    "g:ank",
+    "g:ank$",
+    "g:ban",
+    "g:bank",
+    "g:bank$",
+    "g:nk$",
+    "hyp:0",
+    "len:0-4",
+    "tld:xn--kprw13d"
+   ],
+   "p": 0.0026048394479391613,
+   "topFeatures": [
+    {
+     "feature": "g:bank",
+     "weight": 0.9024
+    }
+   ]
+  },
+  {
+   "sld": "cathaybk",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^ca",
+    "g:^cat",
+    "g:^cath",
+    "g:ath",
+    "g:atha",
+    "g:athay",
+    "g:ayb",
+    "g:aybk",
+    "g:aybk$",
+    "g:bk$",
+    "g:cat",
+    "g:cath",
+    "g:catha",
+    "g:hay",
+    "g:hayb",
+    "g:haybk",
+    "g:tha",
+    "g:thay",
+    "g:thayb",
+    "g:ybk",
+    "g:ybk$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.09398028841117202,
+   "topFeatures": [
+    {
+     "feature": "g:bk$",
+     "weight": 0.6371
+    }
+   ]
+  },
+  {
+   "sld": "cathay-bk",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:-bk",
+    "g:-bk$",
+    "g:^ca",
+    "g:^cat",
+    "g:^cath",
+    "g:ath",
+    "g:atha",
+    "g:athay",
+    "g:ay-",
+    "g:ay-b",
+    "g:ay-bk",
+    "g:bk$",
+    "g:cat",
+    "g:cath",
+    "g:catha",
+    "g:hay",
+    "g:hay-",
+    "g:hay-b",
+    "g:tha",
+    "g:thay",
+    "g:thay-",
+    "g:y-b",
+    "g:y-bk",
+    "g:y-bk$",
+    "hyp:1",
+    "len:9-12",
+    "tld:com.tw"
+   ],
+   "p": 0.2786081814745053,
+   "topFeatures": [
+    {
+     "feature": "g:ay-",
+     "weight": 0.9564
+    },
+    {
+     "feature": "g:bk$",
+     "weight": 0.6371
+    },
+    {
+     "feature": "g:-bk",
+     "weight": 0.2151
+    }
+   ]
+  },
+  {
+   "sld": "www",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^ww",
+    "g:^www",
+    "g:^www$",
+    "g:ww$",
+    "g:www",
+    "g:www$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.027234036221390454,
+   "topFeatures": [
+    {
+     "feature": "g:^www",
+     "weight": 0.2988
+    },
+    {
+     "feature": "g:^ww",
+     "weight": 0.2856
+    }
+   ]
+  },
+  {
+   "sld": "ntu",
+   "publicSuffix": "edu.tw",
+   "features": [
+    "dig:0",
+    "g:^nt",
+    "g:^ntu",
+    "g:^ntu$",
+    "g:ntu",
+    "g:ntu$",
+    "g:tu$",
+    "hyp:0",
+    "len:0-4",
+    "tld:edu.tw"
+   ],
+   "p": 0.009523950070025052,
+   "topFeatures": []
+  },
+  {
+   "sld": "shopee",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:ee$",
+    "g:hop",
+    "g:hope",
+    "g:hopee",
+    "g:ope",
+    "g:opee",
+    "g:opee$",
+    "g:pee",
+    "g:pee$",
+    "g:sho",
+    "g:shop",
+    "g:shope",
+    "hyp:0",
+    "len:5-8",
+    "tld:tw"
+   ],
+   "p": 0.8749358758540456,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:pee",
+     "weight": 0.5871
+    }
+   ]
+  },
+  {
+   "sld": "bbc",
+   "publicSuffix": "co.uk",
+   "features": [
+    "dig:0",
+    "g:^bb",
+    "g:^bbc",
+    "g:^bbc$",
+    "g:bbc",
+    "g:bbc$",
+    "g:bc$",
+    "hyp:0",
+    "len:0-4",
+    "tld:co.uk"
+   ],
+   "p": 0.008094235224229683,
+   "topFeatures": [
+    {
+     "feature": "g:bbc$",
+     "weight": 0.3362
+    }
+   ]
+  },
+  {
+   "sld": "stock0372",
+   "publicSuffix": "netlify.app",
+   "features": [
+    "dig:3-4",
+    "g:037",
+    "g:0372",
+    "g:0372$",
+    "g:372",
+    "g:372$",
+    "g:72$",
+    "g:^st",
+    "g:^sto",
+    "g:^stoc",
+    "g:ck0",
+    "g:ck03",
+    "g:ck037",
+    "g:k03",
+    "g:k037",
+    "g:k0372",
+    "g:ock",
+    "g:ock0",
+    "g:ock03",
+    "g:sto",
+    "g:stoc",
+    "g:stock",
+    "g:toc",
+    "g:tock",
+    "g:tock0",
+    "hyp:0",
+    "len:9-12",
+    "tld:netlify.app"
+   ],
+   "p": 0.7191449021518458,
+   "topFeatures": [
+    {
+     "feature": "g:stoc",
+     "weight": 0.5012
+    },
+    {
+     "feature": "g:toc",
+     "weight": 0.3014
+    },
+    {
+     "feature": "g:stock",
+     "weight": 0.2884
+    }
+   ]
+  },
+  {
+   "sld": "myshop",
+   "publicSuffix": "github.io",
+   "features": [
+    "dig:0",
+    "g:^my",
+    "g:^mys",
+    "g:^mysh",
+    "g:hop",
+    "g:hop$",
+    "g:mys",
+    "g:mysh",
+    "g:mysho",
+    "g:op$",
+    "g:sho",
+    "g:shop",
+    "g:shop$",
+    "g:ysh",
+    "g:ysho",
+    "g:yshop",
+    "hyp:0",
+    "len:5-8",
+    "tld:github.io"
+   ],
+   "p": 0.3983904721232802,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:ysh",
+     "weight": 0.438
+    }
+   ]
+  },
+  {
+   "sld": "coinbase_prologin_log",
+   "publicSuffix": "web.app",
+   "features": [
+    "dig:0",
+    "g:^co",
+    "g:^coi",
+    "g:^coin",
+    "g:_lo",
+    "g:_log",
+    "g:_log$",
+    "g:_pr",
+    "g:_pro",
+    "g:_prol",
+    "g:ase",
+    "g:ase_",
+    "g:ase_p",
+    "g:bas",
+    "g:base",
+    "g:base_",
+    "g:coi",
+    "g:coin",
+    "g:coinb",
+    "g:e_p",
+    "g:e_pr",
+    "g:e_pro",
+    "g:gin",
+    "g:gin_",
+    "g:gin_l",
+    "g:in_",
+    "g:in_l",
+    "g:in_lo",
+    "g:inb",
+    "g:inba",
+    "g:inbas",
+    "g:log",
+    "g:log$",
+    "g:logi",
+    "g:login",
+    "g:n_l",
+    "g:n_lo",
+    "g:n_log",
+    "g:nba",
+    "g:nbas",
+    "g:nbase",
+    "g:og$",
+    "g:ogi",
+    "g:ogin",
+    "g:ogin_",
+    "g:oin",
+    "g:oinb",
+    "g:oinba",
+    "g:olo",
+    "g:olog",
+    "g:ologi",
+    "g:pro",
+    "g:prol",
+    "g:prolo",
+    "g:rol",
+    "g:rolo",
+    "g:rolog",
+    "g:se_",
+    "g:se_p",
+    "g:se_pr",
+    "hyp:0",
+    "len:17-24",
+    "tld:web.app"
+   ],
+   "p": 0.692668380748352,
+   "topFeatures": [
+    {
+     "feature": "g:coi",
+     "weight": 1.7466
+    },
+    {
+     "feature": "g:coin",
+     "weight": 1.2552
+    },
+    {
+     "feature": "g:olog",
+     "weight": 0.6619
+    }
+   ]
+  },
+  {
+   "sld": "login-secure",
+   "publicSuffix": "pages.dev",
+   "features": [
+    "dig:0",
+    "g:-se",
+    "g:-sec",
+    "g:-secu",
+    "g:^lo",
+    "g:^log",
+    "g:^logi",
+    "g:cur",
+    "g:cure",
+    "g:cure$",
+    "g:ecu",
+    "g:ecur",
+    "g:ecure",
+    "g:gin",
+    "g:gin-",
+    "g:gin-s",
+    "g:in-",
+    "g:in-s",
+    "g:in-se",
+    "g:log",
+    "g:logi",
+    "g:login",
+    "g:n-s",
+    "g:n-se",
+    "g:n-sec",
+    "g:ogi",
+    "g:ogin",
+    "g:ogin-",
+    "g:re$",
+    "g:sec",
+    "g:secu",
+    "g:secur",
+    "g:ure",
+    "g:ure$",
+    "hyp:1",
+    "len:9-12",
+    "tld:pages.dev"
+   ],
+   "p": 0.003742037400698679,
+   "topFeatures": [
+    {
+     "feature": "g:ure",
+     "weight": 0.2677
+    }
+   ]
+  },
+  {
+   "sld": "shilic",
+   "publicSuffix": "s3.ap-east-1.amazonaws.com",
+   "features": [
+    "dig:0",
+    "g:^sh",
+    "g:^shi",
+    "g:^shil",
+    "g:hil",
+    "g:hili",
+    "g:hilic",
+    "g:ic$",
+    "g:ili",
+    "g:ilic",
+    "g:ilic$",
+    "g:lic",
+    "g:lic$",
+    "g:shi",
+    "g:shil",
+    "g:shili",
+    "hyp:0",
+    "len:5-8",
+    "tld:s3.ap-east-1.amazonaws.com"
+   ],
+   "p": 0.19729677430178694,
+   "topFeatures": [
+    {
+     "feature": "g:hili",
+     "weight": 0.4316
+    },
+    {
+     "feature": "g:hilic",
+     "weight": 0.4028
+    },
+    {
+     "feature": "g:ilic$",
+     "weight": 0.2991
+    }
+   ]
+  },
+  {
+   "sld": "example",
+   "publicSuffix": "zzzz",
+   "features": [
+    "dig:0",
+    "g:^ex",
+    "g:^exa",
+    "g:^exam",
+    "g:amp",
+    "g:ampl",
+    "g:ample",
+    "g:exa",
+    "g:exam",
+    "g:examp",
+    "g:le$",
+    "g:mpl",
+    "g:mple",
+    "g:mple$",
+    "g:ple",
+    "g:ple$",
+    "g:xam",
+    "g:xamp",
+    "g:xampl",
+    "hyp:0",
+    "len:5-8",
+    "tld:zzzz"
+   ],
+   "p": 0.004597767727182121,
+   "topFeatures": []
+  },
+  {
+   "sld": "metafb-o4hcv2v",
+   "publicSuffix": "firebaseapp.com",
+   "features": [
+    "dig:1-2",
+    "g:-o4",
+    "g:-o4h",
+    "g:-o4hc",
+    "g:2v$",
+    "g:4hc",
+    "g:4hcv",
+    "g:4hcv2",
+    "g:^me",
+    "g:^met",
+    "g:^meta",
+    "g:afb",
+    "g:afb-",
+    "g:afb-o",
+    "g:b-o",
+    "g:b-o4",
+    "g:b-o4h",
+    "g:cv2",
+    "g:cv2v",
+    "g:cv2v$",
+    "g:eta",
+    "g:etaf",
+    "g:etafb",
+    "g:fb-",
+    "g:fb-o",
+    "g:fb-o4",
+    "g:hcv",
+    "g:hcv2",
+    "g:hcv2v",
+    "g:met",
+    "g:meta",
+    "g:metaf",
+    "g:o4h",
+    "g:o4hc",
+    "g:o4hcv",
+    "g:taf",
+    "g:tafb",
+    "g:tafb-",
+    "g:v2v",
+    "g:v2v$",
+    "hyp:1",
+    "len:13-16",
+    "tld:firebaseapp.com"
+   ],
+   "p": 0.12054534669053565,
+   "topFeatures": [
+    {
+     "feature": "g:meta",
+     "weight": 0.5342
+    }
+   ]
+  },
+  {
+   "sld": "718881780-x4mm0h1r-fzpijkwtmx-u24yfjtk",
+   "publicSuffix": "pages.dev",
+   "features": [
+    "dig:5+",
+    "g:-fz",
+    "g:-fzp",
+    "g:-fzpi",
+    "g:-u2",
+    "g:-u24",
+    "g:-u24y",
+    "g:-x4",
+    "g:-x4m",
+    "g:-x4mm",
+    "g:0-x",
+    "g:0-x4",
+    "g:0-x4m",
+    "g:0h1",
+    "g:0h1r",
+    "g:0h1r-",
+    "g:178",
+    "g:1780",
+    "g:1780-",
+    "g:188",
+    "g:1888",
+    "g:18881",
+    "g:1r-",
+    "g:1r-f",
+    "g:1r-fz",
+    "g:24y",
+    "g:24yf",
+    "g:24yfj",
+    "g:4mm",
+    "g:4mm0",
+    "g:4mm0h",
+    "g:4yf",
+    "g:4yfj",
+    "g:4yfjt",
+    "g:718",
+    "g:7188",
+    "g:71888",
+    "g:780",
+    "g:780-",
+    "g:780-x",
+    "g:80-",
+    "g:80-x",
+    "g:80-x4",
+    "g:817",
+    "g:8178",
+    "g:81780",
+    "g:881",
+    "g:8817",
+    "g:88178",
+    "g:888",
+    "g:8881",
+    "g:88817",
+    "g:^71",
+    "g:^718",
+    "g:^7188",
+    "g:fjt",
+    "g:fjtk",
+    "g:fjtk$",
+    "g:fzp",
+    "g:fzpi",
+    "g:fzpij",
+    "g:h1r",
+    "g:h1r-",
+    "g:h1r-f",
+    "g:ijk",
+    "g:ijkw",
+    "g:ijkwt",
+    "g:jkw",
+    "g:jkwt",
+    "g:jkwtm",
+    "g:jtk",
+    "g:jtk$",
+    "g:kwt",
+    "g:kwtm",
+    "g:kwtmx",
+    "g:m0h",
+    "g:m0h1",
+    "g:m0h1r",
+    "g:mm0",
+    "g:mm0h",
+    "g:mm0h1",
+    "g:mx-",
+    "g:mx-u",
+    "g:mx-u2",
+    "g:pij",
+    "g:pijk",
+    "g:pijkw",
+    "g:r-f",
+    "g:r-fz",
+    "g:r-fzp",
+    "g:tk$",
+    "g:tmx",
+    "g:tmx-",
+    "g:tmx-u",
+    "g:u24",
+    "g:u24y",
+    "g:u24yf",
+    "g:wtm",
+    "g:wtmx",
+    "g:wtmx-",
+    "g:x-u",
+    "g:x-u2",
+    "g:x-u24",
+    "g:x4m",
+    "g:x4mm",
+    "g:x4mm0",
+    "g:yfj",
+    "g:yfjt",
+    "g:yfjtk",
+    "g:zpi",
+    "g:zpij",
+    "g:zpijk",
+    "hyp:3",
+    "len:25+",
+    "tld:pages.dev"
+   ],
+   "p": 0.7856538383094271,
+   "topFeatures": [
+    {
+     "feature": "g:888",
+     "weight": 0.5169
+    },
+    {
+     "feature": "g:tk$",
+     "weight": 0.4308
+    },
+    {
+     "feature": "g:zpi",
+     "weight": 0.4098
+    }
+   ]
+  },
+  {
+   "sld": "recouvrement-scan",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-sc",
+    "g:-sca",
+    "g:-scan",
+    "g:^re",
+    "g:^rec",
+    "g:^reco",
+    "g:an$",
+    "g:can",
+    "g:can$",
+    "g:cou",
+    "g:couv",
+    "g:couvr",
+    "g:eco",
+    "g:ecou",
+    "g:ecouv",
+    "g:eme",
+    "g:emen",
+    "g:ement",
+    "g:ent",
+    "g:ent-",
+    "g:ent-s",
+    "g:men",
+    "g:ment",
+    "g:ment-",
+    "g:nt-",
+    "g:nt-s",
+    "g:nt-sc",
+    "g:ouv",
+    "g:ouvr",
+    "g:ouvre",
+    "g:rec",
+    "g:reco",
+    "g:recou",
+    "g:rem",
+    "g:reme",
+    "g:remen",
+    "g:sca",
+    "g:scan",
+    "g:scan$",
+    "g:t-s",
+    "g:t-sc",
+    "g:t-sca",
+    "g:uvr",
+    "g:uvre",
+    "g:uvrem",
+    "g:vre",
+    "g:vrem",
+    "g:vreme",
+    "hyp:1",
+    "len:17-24",
+    "tld:com"
+   ],
+   "p": 0.001101834851155318,
+   "topFeatures": [
+    {
+     "feature": "g:ent-",
+     "weight": 0.2933
+    },
+    {
+     "feature": "g:ment-",
+     "weight": 0.2494
+    },
+    {
+     "feature": "g:nt-",
+     "weight": 0.2105
+    }
+   ]
+  },
+  {
+   "sld": "global68",
+   "publicSuffix": "eu.cc",
+   "features": [
+    "dig:1-2",
+    "g:68$",
+    "g:^gl",
+    "g:^glo",
+    "g:^glob",
+    "g:al6",
+    "g:al68",
+    "g:al68$",
+    "g:bal",
+    "g:bal6",
+    "g:bal68",
+    "g:glo",
+    "g:glob",
+    "g:globa",
+    "g:l68",
+    "g:l68$",
+    "g:lob",
+    "g:loba",
+    "g:lobal",
+    "g:oba",
+    "g:obal",
+    "g:obal6",
+    "hyp:0",
+    "len:5-8",
+    "tld:eu.cc"
+   ],
+   "p": 0.9454128911140343,
+   "topFeatures": [
+    {
+     "feature": "g:68$",
+     "weight": 1.2993
+    },
+    {
+     "feature": "g:obal",
+     "weight": 0.4974
+    },
+    {
+     "feature": "g:globa",
+     "weight": 0.3776
+    }
+   ]
+  },
+  {
+   "sld": "gzxom",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^gz",
+    "g:^gzx",
+    "g:^gzxo",
+    "g:gzx",
+    "g:gzxo",
+    "g:gzxom",
+    "g:om$",
+    "g:xom",
+    "g:xom$",
+    "g:zxo",
+    "g:zxom",
+    "g:zxom$",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9455005572179097,
+   "topFeatures": [
+    {
+     "feature": "g:^gzx",
+     "weight": 0.1983
+    },
+    {
+     "feature": "g:gzx",
+     "weight": 0.1983
+    }
+   ]
+  },
+  {
+   "sld": "agentratewww",
+   "publicSuffix": "blob.core.windows.net",
+   "features": [
+    "dig:0",
+    "g:^ag",
+    "g:^age",
+    "g:^agen",
+    "g:age",
+    "g:agen",
+    "g:agent",
+    "g:ate",
+    "g:atew",
+    "g:ateww",
+    "g:ent",
+    "g:entr",
+    "g:entra",
+    "g:eww",
+    "g:ewww",
+    "g:ewww$",
+    "g:gen",
+    "g:gent",
+    "g:gentr",
+    "g:ntr",
+    "g:ntra",
+    "g:ntrat",
+    "g:rat",
+    "g:rate",
+    "g:ratew",
+    "g:tew",
+    "g:teww",
+    "g:tewww",
+    "g:tra",
+    "g:trat",
+    "g:trate",
+    "g:ww$",
+    "g:www",
+    "g:www$",
+    "hyp:0",
+    "len:9-12",
+    "tld:blob.core.windows.net"
+   ],
+   "p": 0.10611288664509436,
+   "topFeatures": [
+    {
+     "feature": "g:tew",
+     "weight": 0.2219
+    },
+    {
+     "feature": "g:ntra",
+     "weight": 0.2055
+    },
+    {
+     "feature": "g:agen",
+     "weight": 0.1914
+    }
+   ]
+  },
+  {
+   "sld": "hh1iil",
+   "publicSuffix": "firebaseapp.com",
+   "features": [
+    "dig:1-2",
+    "g:1ii",
+    "g:1iil",
+    "g:1iil$",
+    "g:^hh",
+    "g:^hh1",
+    "g:^hh1i",
+    "g:h1i",
+    "g:h1ii",
+    "g:h1iil",
+    "g:hh1",
+    "g:hh1i",
+    "g:hh1ii",
+    "g:iil",
+    "g:iil$",
+    "g:il$",
+    "hyp:0",
+    "len:5-8",
+    "tld:firebaseapp.com"
+   ],
+   "p": 0.13447289927314038,
+   "topFeatures": [
+    {
+     "feature": "g:^hh",
+     "weight": 0.4279
+    }
+   ]
+  },
+  {
+   "sld": "onlineaccess-3riversfcu",
+   "publicSuffix": "firebaseapp.com",
+   "features": [
+    "dig:1-2",
+    "g:-3r",
+    "g:-3ri",
+    "g:-3riv",
+    "g:3ri",
+    "g:3riv",
+    "g:3rive",
+    "g:^on",
+    "g:^onl",
+    "g:^onli",
+    "g:acc",
+    "g:acce",
+    "g:acces",
+    "g:cce",
+    "g:cces",
+    "g:ccess",
+    "g:ces",
+    "g:cess",
+    "g:cess-",
+    "g:cu$",
+    "g:eac",
+    "g:eacc",
+    "g:eacce",
+    "g:ers",
+    "g:ersf",
+    "g:ersfc",
+    "g:ess",
+    "g:ess-",
+    "g:ess-3",
+    "g:fcu",
+    "g:fcu$",
+    "g:ine",
+    "g:inea",
+    "g:ineac",
+    "g:ive",
+    "g:iver",
+    "g:ivers",
+    "g:lin",
+    "g:line",
+    "g:linea",
+    "g:nea",
+    "g:neac",
+    "g:neacc",
+    "g:nli",
+    "g:nlin",
+    "g:nline",
+    "g:onl",
+    "g:onli",
+    "g:onlin",
+    "g:riv",
+    "g:rive",
+    "g:river",
+    "g:rsf",
+    "g:rsfc",
+    "g:rsfcu",
+    "g:s-3",
+    "g:s-3r",
+    "g:s-3ri",
+    "g:sfc",
+    "g:sfcu",
+    "g:sfcu$",
+    "g:ss-",
+    "g:ss-3",
+    "g:ss-3r",
+    "g:ver",
+    "g:vers",
+    "g:versf",
+    "hyp:1",
+    "len:17-24",
+    "tld:firebaseapp.com"
+   ],
+   "p": 0.005350097677831049,
+   "topFeatures": [
+    {
+     "feature": "g:line",
+     "weight": 0.4599
+    },
+    {
+     "feature": "g:neac",
+     "weight": 0.2133
+    },
+    {
+     "feature": "g:nea",
+     "weight": 0.2126
+    }
+   ]
+  },
+  {
+   "sld": "time-worked",
+   "publicSuffix": "web.app",
+   "features": [
+    "dig:0",
+    "g:-wo",
+    "g:-wor",
+    "g:-work",
+    "g:^ti",
+    "g:^tim",
+    "g:^time",
+    "g:e-w",
+    "g:e-wo",
+    "g:e-wor",
+    "g:ed$",
+    "g:ime",
+    "g:ime-",
+    "g:ime-w",
+    "g:ked",
+    "g:ked$",
+    "g:me-",
+    "g:me-w",
+    "g:me-wo",
+    "g:ork",
+    "g:orke",
+    "g:orked",
+    "g:rke",
+    "g:rked",
+    "g:rked$",
+    "g:tim",
+    "g:time",
+    "g:time-",
+    "g:wor",
+    "g:work",
+    "g:worke",
+    "hyp:1",
+    "len:9-12",
+    "tld:web.app"
+   ],
+   "p": 0.11191020994128141,
+   "topFeatures": [
+    {
+     "feature": "g:-wor",
+     "weight": 0.548
+    },
+    {
+     "feature": "g:rke",
+     "weight": 0.5097
+    },
+    {
+     "feature": "g:worke",
+     "weight": 0.443
+    }
+   ]
+  },
+  {
+   "sld": "pidz",
+   "publicSuffix": "live",
+   "features": [
+    "dig:0",
+    "g:^pi",
+    "g:^pid",
+    "g:^pidz",
+    "g:dz$",
+    "g:idz",
+    "g:idz$",
+    "g:pid",
+    "g:pidz",
+    "g:pidz$",
+    "hyp:0",
+    "len:0-4",
+    "tld:live"
+   ],
+   "p": 0.044058602025201885,
+   "topFeatures": []
+  },
+  {
+   "sld": "vebeje",
+   "publicSuffix": "duckdns.org",
+   "features": [
+    "dig:0",
+    "g:^ve",
+    "g:^veb",
+    "g:^vebe",
+    "g:bej",
+    "g:beje",
+    "g:beje$",
+    "g:ebe",
+    "g:ebej",
+    "g:ebeje",
+    "g:eje",
+    "g:eje$",
+    "g:je$",
+    "g:veb",
+    "g:vebe",
+    "g:vebej",
+    "hyp:0",
+    "len:5-8",
+    "tld:duckdns.org"
+   ],
+   "p": 0.10367184651571965,
+   "topFeatures": [
+    {
+     "feature": "g:je$",
+     "weight": 0.5564
+    }
+   ]
+  },
+  {
+   "sld": "clientepjnetempresa",
+   "publicSuffix": "digital",
+   "features": [
+    "dig:0",
+    "g:^cl",
+    "g:^cli",
+    "g:^clie",
+    "g:cli",
+    "g:clie",
+    "g:clien",
+    "g:emp",
+    "g:empr",
+    "g:empre",
+    "g:ent",
+    "g:ente",
+    "g:entep",
+    "g:epj",
+    "g:epjn",
+    "g:epjne",
+    "g:esa",
+    "g:esa$",
+    "g:ete",
+    "g:etem",
+    "g:etemp",
+    "g:ien",
+    "g:ient",
+    "g:iente",
+    "g:jne",
+    "g:jnet",
+    "g:jnete",
+    "g:lie",
+    "g:lien",
+    "g:lient",
+    "g:mpr",
+    "g:mpre",
+    "g:mpres",
+    "g:net",
+    "g:nete",
+    "g:netem",
+    "g:nte",
+    "g:ntep",
+    "g:ntepj",
+    "g:pjn",
+    "g:pjne",
+    "g:pjnet",
+    "g:pre",
+    "g:pres",
+    "g:presa",
+    "g:res",
+    "g:resa",
+    "g:resa$",
+    "g:sa$",
+    "g:tem",
+    "g:temp",
+    "g:tempr",
+    "g:tep",
+    "g:tepj",
+    "g:tepjn",
+    "hyp:0",
+    "len:17-24",
+    "tld:digital"
+   ],
+   "p": 0.002943300698740916,
+   "topFeatures": [
+    {
+     "feature": "g:nete",
+     "weight": 0.2777
+    }
+   ]
+  },
+  {
+   "sld": "free-5479882",
+   "publicSuffix": "webadorsite.com",
+   "features": [
+    "dig:5+",
+    "g:-54",
+    "g:-547",
+    "g:-5479",
+    "g:479",
+    "g:4798",
+    "g:47988",
+    "g:547",
+    "g:5479",
+    "g:54798",
+    "g:798",
+    "g:7988",
+    "g:79882",
+    "g:82$",
+    "g:882",
+    "g:882$",
+    "g:988",
+    "g:9882",
+    "g:9882$",
+    "g:^fr",
+    "g:^fre",
+    "g:^free",
+    "g:e-5",
+    "g:e-54",
+    "g:e-547",
+    "g:ee-",
+    "g:ee-5",
+    "g:ee-54",
+    "g:fre",
+    "g:free",
+    "g:free-",
+    "g:ree",
+    "g:ree-",
+    "g:ree-5",
+    "hyp:1",
+    "len:9-12",
+    "tld:webadorsite.com"
+   ],
+   "p": 0.016649654427374726,
+   "topFeatures": [
+    {
+     "feature": "g:988",
+     "weight": 0.3838
+    },
+    {
+     "feature": "g:82$",
+     "weight": 0.2272
+    }
+   ]
+  },
+  {
+   "sld": "metamskdwnld",
+   "publicSuffix": "gitbook.io",
+   "features": [
+    "dig:0",
+    "g:^me",
+    "g:^met",
+    "g:^meta",
+    "g:ams",
+    "g:amsk",
+    "g:amskd",
+    "g:dwn",
+    "g:dwnl",
+    "g:dwnld",
+    "g:eta",
+    "g:etam",
+    "g:etams",
+    "g:kdw",
+    "g:kdwn",
+    "g:kdwnl",
+    "g:ld$",
+    "g:met",
+    "g:meta",
+    "g:metam",
+    "g:msk",
+    "g:mskd",
+    "g:mskdw",
+    "g:nld",
+    "g:nld$",
+    "g:skd",
+    "g:skdw",
+    "g:skdwn",
+    "g:tam",
+    "g:tams",
+    "g:tamsk",
+    "g:wnl",
+    "g:wnld",
+    "g:wnld$",
+    "hyp:0",
+    "len:9-12",
+    "tld:gitbook.io"
+   ],
+   "p": 0.1604240932476774,
+   "topFeatures": [
+    {
+     "feature": "g:meta",
+     "weight": 0.5342
+    },
+    {
+     "feature": "g:nld",
+     "weight": 0.2312
+    },
+    {
+     "feature": "g:msk",
+     "weight": 0.2074
+    }
+   ]
+  },
+  {
+   "sld": "plusbhd1-dot",
+   "publicSuffix": "github.io",
+   "features": [
+    "dig:1-2",
+    "g:-do",
+    "g:-dot",
+    "g:-dot$",
+    "g:1-d",
+    "g:1-do",
+    "g:1-dot",
+    "g:^pl",
+    "g:^plu",
+    "g:^plus",
+    "g:bhd",
+    "g:bhd1",
+    "g:bhd1-",
+    "g:d1-",
+    "g:d1-d",
+    "g:d1-do",
+    "g:dot",
+    "g:dot$",
+    "g:hd1",
+    "g:hd1-",
+    "g:hd1-d",
+    "g:lus",
+    "g:lusb",
+    "g:lusbh",
+    "g:ot$",
+    "g:plu",
+    "g:plus",
+    "g:plusb",
+    "g:sbh",
+    "g:sbhd",
+    "g:sbhd1",
+    "g:usb",
+    "g:usbh",
+    "g:usbhd",
+    "hyp:1",
+    "len:9-12",
+    "tld:github.io"
+   ],
+   "p": 0.5643963542674241,
+   "topFeatures": [
+    {
+     "feature": "g:plus",
+     "weight": 0.4773
+    },
+    {
+     "feature": "g:bhd",
+     "weight": 0.4504
+    },
+    {
+     "feature": "g:usb",
+     "weight": 0.4484
+    }
+   ]
+  },
+  {
+   "sld": "mylogis03",
+   "publicSuffix": "bolt.host",
+   "features": [
+    "dig:1-2",
+    "g:03$",
+    "g:^my",
+    "g:^myl",
+    "g:^mylo",
+    "g:gis",
+    "g:gis0",
+    "g:gis03",
+    "g:is0",
+    "g:is03",
+    "g:is03$",
+    "g:log",
+    "g:logi",
+    "g:logis",
+    "g:myl",
+    "g:mylo",
+    "g:mylog",
+    "g:ogi",
+    "g:ogis",
+    "g:ogis0",
+    "g:s03",
+    "g:s03$",
+    "g:ylo",
+    "g:ylog",
+    "g:ylogi",
+    "hyp:0",
+    "len:9-12",
+    "tld:bolt.host"
+   ],
+   "p": 0.015196514826473722,
+   "topFeatures": [
+    {
+     "feature": "g:03$",
+     "weight": 0.6927
+    }
+   ]
+  },
+  {
+   "sld": "dominikcaco",
+   "publicSuffix": "sk",
+   "features": [
+    "dig:0",
+    "g:^do",
+    "g:^dom",
+    "g:^domi",
+    "g:aco",
+    "g:aco$",
+    "g:cac",
+    "g:caco",
+    "g:caco$",
+    "g:co$",
+    "g:dom",
+    "g:domi",
+    "g:domin",
+    "g:ikc",
+    "g:ikca",
+    "g:ikcac",
+    "g:ini",
+    "g:inik",
+    "g:inikc",
+    "g:kca",
+    "g:kcac",
+    "g:kcaco",
+    "g:min",
+    "g:mini",
+    "g:minik",
+    "g:nik",
+    "g:nikc",
+    "g:nikca",
+    "g:omi",
+    "g:omin",
+    "g:omini",
+    "hyp:0",
+    "len:9-12",
+    "tld:sk"
+   ],
+   "p": 0.0058092593268823265,
+   "topFeatures": [
+    {
+     "feature": "g:kca",
+     "weight": 0.5822
+    },
+    {
+     "feature": "g:mini",
+     "weight": 0.253
+    }
+   ]
+  },
+  {
+   "sld": "pub-7f14a4c3c90f4102b5550560fd0918e0",
+   "publicSuffix": "r2.dev",
+   "features": [
+    "dig:5+",
+    "g:-7f",
+    "g:-7f1",
+    "g:-7f14",
+    "g:02b",
+    "g:02b5",
+    "g:02b55",
+    "g:056",
+    "g:0560",
+    "g:0560f",
+    "g:091",
+    "g:0918",
+    "g:0918e",
+    "g:0f4",
+    "g:0f41",
+    "g:0f410",
+    "g:0fd",
+    "g:0fd0",
+    "g:0fd09",
+    "g:102",
+    "g:102b",
+    "g:102b5",
+    "g:14a",
+    "g:14a4",
+    "g:14a4c",
+    "g:18e",
+    "g:18e0",
+    "g:18e0$",
+    "g:2b5",
+    "g:2b55",
+    "g:2b555",
+    "g:3c9",
+    "g:3c90",
+    "g:3c90f",
+    "g:410",
+    "g:4102",
+    "g:4102b",
+    "g:4a4",
+    "g:4a4c",
+    "g:4a4c3",
+    "g:4c3",
+    "g:4c3c",
+    "g:4c3c9",
+    "g:505",
+    "g:5056",
+    "g:50560",
+    "g:550",
+    "g:5505",
+    "g:55056",
+    "g:555",
+    "g:5550",
+    "g:55505",
+    "g:560",
+    "g:560f",
+    "g:560fd",
+    "g:60f",
+    "g:60fd",
+    "g:60fd0",
+    "g:7f1",
+    "g:7f14",
+    "g:7f14a",
+    "g:8e0",
+    "g:8e0$",
+    "g:90f",
+    "g:90f4",
+    "g:90f41",
+    "g:918",
+    "g:918e",
+    "g:918e0",
+    "g:^pu",
+    "g:^pub",
+    "g:^pub-",
+    "g:a4c",
+    "g:a4c3",
+    "g:a4c3c",
+    "g:b-7",
+    "g:b-7f",
+    "g:b-7f1",
+    "g:b55",
+    "g:b555",
+    "g:b5550",
+    "g:c3c",
+    "g:c3c9",
+    "g:c3c90",
+    "g:c90",
+    "g:c90f",
+    "g:c90f4",
+    "g:d09",
+    "g:d091",
+    "g:d0918",
+    "g:e0$",
+    "g:f14",
+    "g:f14a",
+    "g:f14a4",
+    "g:f41",
+    "g:f410",
+    "g:f4102",
+    "g:fd0",
+    "g:fd09",
+    "g:fd091",
+    "g:pub",
+    "g:pub-",
+    "g:pub-7",
+    "g:ub-",
+    "g:ub-7",
+    "g:ub-7f",
+    "hyp:1",
+    "len:25+",
+    "tld:r2.dev"
+   ],
+   "p": 0.09427873019117644,
+   "topFeatures": [
+    {
+     "feature": "g:918",
+     "weight": 0.3295
+    },
+    {
+     "feature": "g:18e",
+     "weight": 0.317
+    },
+    {
+     "feature": "g:b55",
+     "weight": 0.2231
+    }
+   ]
+  },
+  {
+   "sld": "8312211422245222224552245596",
+   "publicSuffix": "biz",
+   "features": [
+    "dig:5+",
+    "g:114",
+    "g:1142",
+    "g:11422",
+    "g:122",
+    "g:1221",
+    "g:12211",
+    "g:142",
+    "g:1422",
+    "g:14222",
+    "g:211",
+    "g:2114",
+    "g:21142",
+    "g:221",
+    "g:2211",
+    "g:22114",
+    "g:222",
+    "g:2222",
+    "g:22222",
+    "g:22224",
+    "g:2224",
+    "g:22245",
+    "g:224",
+    "g:2245",
+    "g:22452",
+    "g:22455",
+    "g:245",
+    "g:2452",
+    "g:24522",
+    "g:2455",
+    "g:24552",
+    "g:24559",
+    "g:312",
+    "g:3122",
+    "g:31221",
+    "g:422",
+    "g:4222",
+    "g:42224",
+    "g:452",
+    "g:4522",
+    "g:45222",
+    "g:455",
+    "g:4552",
+    "g:45522",
+    "g:4559",
+    "g:45596",
+    "g:522",
+    "g:5222",
+    "g:52222",
+    "g:5224",
+    "g:52245",
+    "g:552",
+    "g:5522",
+    "g:55224",
+    "g:559",
+    "g:5596",
+    "g:5596$",
+    "g:596",
+    "g:596$",
+    "g:831",
+    "g:8312",
+    "g:83122",
+    "g:96$",
+    "g:^83",
+    "g:^831",
+    "g:^8312",
+    "hyp:0",
+    "len:25+",
+    "tld:biz"
+   ],
+   "p": 0.06735320946533563,
+   "topFeatures": [
+    {
+     "feature": "g:96$",
+     "weight": 0.7489
+    },
+    {
+     "feature": "g:^83",
+     "weight": 0.4559
+    },
+    {
+     "feature": "g:552",
+     "weight": 0.2294
+    }
+   ]
+  },
+  {
+   "sld": "carterb2b",
+   "publicSuffix": "com",
+   "features": [
+    "dig:1-2",
+    "g:2b$",
+    "g:^ca",
+    "g:^car",
+    "g:^cart",
+    "g:art",
+    "g:arte",
+    "g:arter",
+    "g:b2b",
+    "g:b2b$",
+    "g:car",
+    "g:cart",
+    "g:carte",
+    "g:erb",
+    "g:erb2",
+    "g:erb2b",
+    "g:rb2",
+    "g:rb2b",
+    "g:rb2b$",
+    "g:rte",
+    "g:rter",
+    "g:rterb",
+    "g:ter",
+    "g:terb",
+    "g:terb2",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.0959136992723244,
+   "topFeatures": [
+    {
+     "feature": "g:carte",
+     "weight": 0.3855
+    },
+    {
+     "feature": "g:cart",
+     "weight": 0.3001
+    },
+    {
+     "feature": "g:rte",
+     "weight": 0.2507
+    }
+   ]
+  },
+  {
+   "sld": "helpid994739571849185962888",
+   "publicSuffix": "web.app",
+   "features": [
+    "dig:5+",
+    "g:184",
+    "g:1849",
+    "g:18491",
+    "g:185",
+    "g:1859",
+    "g:18596",
+    "g:288",
+    "g:2888",
+    "g:2888$",
+    "g:395",
+    "g:3957",
+    "g:39571",
+    "g:473",
+    "g:4739",
+    "g:47395",
+    "g:491",
+    "g:4918",
+    "g:49185",
+    "g:571",
+    "g:5718",
+    "g:57184",
+    "g:596",
+    "g:5962",
+    "g:59628",
+    "g:628",
+    "g:6288",
+    "g:62888",
+    "g:718",
+    "g:7184",
+    "g:71849",
+    "g:739",
+    "g:7395",
+    "g:73957",
+    "g:849",
+    "g:8491",
+    "g:84918",
+    "g:859",
+    "g:8596",
+    "g:85962",
+    "g:88$",
+    "g:888",
+    "g:888$",
+    "g:918",
+    "g:9185",
+    "g:91859",
+    "g:947",
+    "g:9473",
+    "g:94739",
+    "g:957",
+    "g:9571",
+    "g:95718",
+    "g:962",
+    "g:9628",
+    "g:96288",
+    "g:994",
+    "g:9947",
+    "g:99473",
+    "g:^he",
+    "g:^hel",
+    "g:^help",
+    "g:d99",
+    "g:d994",
+    "g:d9947",
+    "g:elp",
+    "g:elpi",
+    "g:elpid",
+    "g:hel",
+    "g:help",
+    "g:helpi",
+    "g:id9",
+    "g:id99",
+    "g:id994",
+    "g:lpi",
+    "g:lpid",
+    "g:lpid9",
+    "g:pid",
+    "g:pid9",
+    "g:pid99",
+    "hyp:0",
+    "len:25+",
+    "tld:web.app"
+   ],
+   "p": 0.6181548895406151,
+   "topFeatures": [
+    {
+     "feature": "g:88$",
+     "weight": 1.0326
+    },
+    {
+     "feature": "g:888$",
+     "weight": 0.5489
+    },
+    {
+     "feature": "g:888",
+     "weight": 0.5169
+    }
+   ]
+  },
+  {
+   "sld": "icssteun",
+   "publicSuffix": "firebaseapp.com",
+   "features": [
+    "dig:0",
+    "g:^ic",
+    "g:^ics",
+    "g:^icss",
+    "g:css",
+    "g:csst",
+    "g:csste",
+    "g:eun",
+    "g:eun$",
+    "g:ics",
+    "g:icss",
+    "g:icsst",
+    "g:sst",
+    "g:sste",
+    "g:ssteu",
+    "g:ste",
+    "g:steu",
+    "g:steun",
+    "g:teu",
+    "g:teun",
+    "g:teun$",
+    "g:un$",
+    "hyp:0",
+    "len:5-8",
+    "tld:firebaseapp.com"
+   ],
+   "p": 0.11515066359911057,
+   "topFeatures": [
+    {
+     "feature": "g:teu",
+     "weight": 0.4729
+    },
+    {
+     "feature": "g:sst",
+     "weight": 0.2367
+    }
+   ]
+  },
+  {
+   "sld": "d28zyuve5ft9dj",
+   "publicSuffix": "cloudfront.net",
+   "features": [
+    "dig:3-4",
+    "g:28z",
+    "g:28zy",
+    "g:28zyu",
+    "g:5ft",
+    "g:5ft9",
+    "g:5ft9d",
+    "g:8zy",
+    "g:8zyu",
+    "g:8zyuv",
+    "g:9dj",
+    "g:9dj$",
+    "g:^d2",
+    "g:^d28",
+    "g:^d28z",
+    "g:d28",
+    "g:d28z",
+    "g:d28zy",
+    "g:dj$",
+    "g:e5f",
+    "g:e5ft",
+    "g:e5ft9",
+    "g:ft9",
+    "g:ft9d",
+    "g:ft9dj",
+    "g:t9d",
+    "g:t9dj",
+    "g:t9dj$",
+    "g:uve",
+    "g:uve5",
+    "g:uve5f",
+    "g:ve5",
+    "g:ve5f",
+    "g:ve5ft",
+    "g:yuv",
+    "g:yuve",
+    "g:yuve5",
+    "g:zyu",
+    "g:zyuv",
+    "g:zyuve",
+    "hyp:0",
+    "len:13-16",
+    "tld:cloudfront.net"
+   ],
+   "p": 0.9134434886164547,
+   "topFeatures": [
+    {
+     "feature": "g:ft9",
+     "weight": 0.5826
+    },
+    {
+     "feature": "g:^d2",
+     "weight": 0.5628
+    }
+   ]
+  },
+  {
+   "sld": "id632449",
+   "publicSuffix": "info",
+   "features": [
+    "dig:5+",
+    "g:244",
+    "g:2449",
+    "g:2449$",
+    "g:324",
+    "g:3244",
+    "g:32449",
+    "g:449",
+    "g:449$",
+    "g:49$",
+    "g:632",
+    "g:6324",
+    "g:63244",
+    "g:^id",
+    "g:^id6",
+    "g:^id63",
+    "g:d63",
+    "g:d632",
+    "g:d6324",
+    "g:id6",
+    "g:id63",
+    "g:id632",
+    "hyp:0",
+    "len:5-8",
+    "tld:info"
+   ],
+   "p": 0.24212286087976292,
+   "topFeatures": [
+    {
+     "feature": "g:324",
+     "weight": 0.3081
+    },
+    {
+     "feature": "g:244",
+     "weight": 0.1993
+    }
+   ]
+  },
+  {
+   "sld": "mrl2808",
+   "publicSuffix": "pro",
+   "features": [
+    "dig:3-4",
+    "g:08$",
+    "g:280",
+    "g:2808",
+    "g:2808$",
+    "g:808",
+    "g:808$",
+    "g:^mr",
+    "g:^mrl",
+    "g:^mrl2",
+    "g:l28",
+    "g:l280",
+    "g:l2808",
+    "g:mrl",
+    "g:mrl2",
+    "g:mrl28",
+    "g:rl2",
+    "g:rl28",
+    "g:rl280",
+    "hyp:0",
+    "len:5-8",
+    "tld:pro"
+   ],
+   "p": 0.32885329720153905,
+   "topFeatures": [
+    {
+     "feature": "g:08$",
+     "weight": 0.7486
+    }
+   ]
+  },
+  {
+   "sld": "infinityfree",
+   "publicSuffix": "me",
+   "features": [
+    "dig:0",
+    "g:^in",
+    "g:^inf",
+    "g:^infi",
+    "g:ee$",
+    "g:fin",
+    "g:fini",
+    "g:finit",
+    "g:fre",
+    "g:free",
+    "g:free$",
+    "g:inf",
+    "g:infi",
+    "g:infin",
+    "g:ini",
+    "g:init",
+    "g:inity",
+    "g:ity",
+    "g:ityf",
+    "g:ityfr",
+    "g:nfi",
+    "g:nfin",
+    "g:nfini",
+    "g:nit",
+    "g:nity",
+    "g:nityf",
+    "g:ree",
+    "g:ree$",
+    "g:tyf",
+    "g:tyfr",
+    "g:tyfre",
+    "g:yfr",
+    "g:yfre",
+    "g:yfree",
+    "hyp:0",
+    "len:9-12",
+    "tld:me"
+   ],
+   "p": 0.012725051009651545,
+   "topFeatures": [
+    {
+     "feature": "g:fin",
+     "weight": 0.4536
+    },
+    {
+     "feature": "g:ityf",
+     "weight": 0.3916
+    },
+    {
+     "feature": "g:tyf",
+     "weight": 0.3001
+    }
+   ]
+  },
+  {
+   "sld": "saweria",
+   "publicSuffix": "co",
+   "features": [
+    "dig:0",
+    "g:^sa",
+    "g:^saw",
+    "g:^sawe",
+    "g:awe",
+    "g:awer",
+    "g:aweri",
+    "g:eri",
+    "g:eria",
+    "g:eria$",
+    "g:ia$",
+    "g:ria",
+    "g:ria$",
+    "g:saw",
+    "g:sawe",
+    "g:sawer",
+    "g:wer",
+    "g:weri",
+    "g:weria",
+    "hyp:0",
+    "len:5-8",
+    "tld:co"
+   ],
+   "p": 0.037928863581573796,
+   "topFeatures": []
+  },
+  {
+   "sld": "whiteessence",
+   "publicSuffix": "clinic",
+   "features": [
+    "dig:0",
+    "g:^wh",
+    "g:^whi",
+    "g:^whit",
+    "g:ce$",
+    "g:ees",
+    "g:eess",
+    "g:eesse",
+    "g:enc",
+    "g:ence",
+    "g:ence$",
+    "g:ess",
+    "g:esse",
+    "g:essen",
+    "g:hit",
+    "g:hite",
+    "g:hitee",
+    "g:ite",
+    "g:itee",
+    "g:itees",
+    "g:nce",
+    "g:nce$",
+    "g:sen",
+    "g:senc",
+    "g:sence",
+    "g:sse",
+    "g:ssen",
+    "g:ssenc",
+    "g:tee",
+    "g:tees",
+    "g:teess",
+    "g:whi",
+    "g:whit",
+    "g:white",
+    "hyp:0",
+    "len:9-12",
+    "tld:clinic"
+   ],
+   "p": 0.01302626145534264,
+   "topFeatures": [
+    {
+     "feature": "g:itee",
+     "weight": 0.2822
+    },
+    {
+     "feature": "g:tees",
+     "weight": 0.1904
+    }
+   ]
+  },
+  {
+   "sld": "lucheeebezlimitnoekino",
+   "publicSuffix": "stream",
+   "features": [
+    "dig:0",
+    "g:^lu",
+    "g:^luc",
+    "g:^luch",
+    "g:bez",
+    "g:bezl",
+    "g:bezli",
+    "g:che",
+    "g:chee",
+    "g:cheee",
+    "g:ebe",
+    "g:ebez",
+    "g:ebezl",
+    "g:eeb",
+    "g:eebe",
+    "g:eebez",
+    "g:eee",
+    "g:eeeb",
+    "g:eeebe",
+    "g:eki",
+    "g:ekin",
+    "g:ekino",
+    "g:ezl",
+    "g:ezli",
+    "g:ezlim",
+    "g:hee",
+    "g:heee",
+    "g:heeeb",
+    "g:imi",
+    "g:imit",
+    "g:imitn",
+    "g:ino",
+    "g:ino$",
+    "g:itn",
+    "g:itno",
+    "g:itnoe",
+    "g:kin",
+    "g:kino",
+    "g:kino$",
+    "g:lim",
+    "g:limi",
+    "g:limit",
+    "g:luc",
+    "g:luch",
+    "g:luche",
+    "g:mit",
+    "g:mitn",
+    "g:mitno",
+    "g:no$",
+    "g:noe",
+    "g:noek",
+    "g:noeki",
+    "g:oek",
+    "g:oeki",
+    "g:oekin",
+    "g:tno",
+    "g:tnoe",
+    "g:tnoek",
+    "g:uch",
+    "g:uche",
+    "g:uchee",
+    "g:zli",
+    "g:zlim",
+    "g:zlimi",
+    "hyp:0",
+    "len:17-24",
+    "tld:stream"
+   ],
+   "p": 0.0020318472704466796,
+   "topFeatures": [
+    {
+     "feature": "g:zli",
+     "weight": 0.4778
+    },
+    {
+     "feature": "g:oek",
+     "weight": 0.4382
+    },
+    {
+     "feature": "g:limit",
+     "weight": 0.2929
+    }
+   ]
+  },
+  {
+   "sld": "gaydudesfucking",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ga",
+    "g:^gay",
+    "g:^gayd",
+    "g:ayd",
+    "g:aydu",
+    "g:aydud",
+    "g:cki",
+    "g:ckin",
+    "g:cking",
+    "g:des",
+    "g:desf",
+    "g:desfu",
+    "g:dud",
+    "g:dude",
+    "g:dudes",
+    "g:esf",
+    "g:esfu",
+    "g:esfuc",
+    "g:fuc",
+    "g:fuck",
+    "g:fucki",
+    "g:gay",
+    "g:gayd",
+    "g:gaydu",
+    "g:ing",
+    "g:ing$",
+    "g:kin",
+    "g:king",
+    "g:king$",
+    "g:ng$",
+    "g:sfu",
+    "g:sfuc",
+    "g:sfuck",
+    "g:uck",
+    "g:ucki",
+    "g:uckin",
+    "g:ude",
+    "g:udes",
+    "g:udesf",
+    "g:ydu",
+    "g:ydud",
+    "g:ydude",
+    "hyp:0",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.01151439600511537,
+   "topFeatures": [
+    {
+     "feature": "g:sfu",
+     "weight": 0.2716
+    },
+    {
+     "feature": "g:king",
+     "weight": 0.2102
+    },
+    {
+     "feature": "g:ckin",
+     "weight": 0.2069
+    }
+   ]
+  },
+  {
+   "sld": "defense-arabic",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-ar",
+    "g:-ara",
+    "g:-arab",
+    "g:^de",
+    "g:^def",
+    "g:^defe",
+    "g:abi",
+    "g:abic",
+    "g:abic$",
+    "g:ara",
+    "g:arab",
+    "g:arabi",
+    "g:bic",
+    "g:bic$",
+    "g:def",
+    "g:defe",
+    "g:defen",
+    "g:e-a",
+    "g:e-ar",
+    "g:e-ara",
+    "g:efe",
+    "g:efen",
+    "g:efens",
+    "g:ens",
+    "g:ense",
+    "g:ense-",
+    "g:fen",
+    "g:fens",
+    "g:fense",
+    "g:ic$",
+    "g:nse",
+    "g:nse-",
+    "g:nse-a",
+    "g:rab",
+    "g:rabi",
+    "g:rabic",
+    "g:se-",
+    "g:se-a",
+    "g:se-ar",
+    "hyp:1",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.023223889429571,
+   "topFeatures": [
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    },
+    {
+     "feature": "g:e-a",
+     "weight": 0.3939
+    },
+    {
+     "feature": "g:bic",
+     "weight": 0.2811
+    }
+   ]
+  },
+  {
+   "sld": "thisnameserverdoesnotexist",
+   "publicSuffix": "at",
+   "features": [
+    "dig:0",
+    "g:^th",
+    "g:^thi",
+    "g:^this",
+    "g:ame",
+    "g:ames",
+    "g:amese",
+    "g:doe",
+    "g:does",
+    "g:doesn",
+    "g:erd",
+    "g:erdo",
+    "g:erdoe",
+    "g:erv",
+    "g:erve",
+    "g:erver",
+    "g:ese",
+    "g:eser",
+    "g:eserv",
+    "g:esn",
+    "g:esno",
+    "g:esnot",
+    "g:exi",
+    "g:exis",
+    "g:exist",
+    "g:his",
+    "g:hisn",
+    "g:hisna",
+    "g:isn",
+    "g:isna",
+    "g:isnam",
+    "g:ist",
+    "g:ist$",
+    "g:mes",
+    "g:mese",
+    "g:meser",
+    "g:nam",
+    "g:name",
+    "g:names",
+    "g:not",
+    "g:note",
+    "g:notex",
+    "g:oes",
+    "g:oesn",
+    "g:oesno",
+    "g:ote",
+    "g:otex",
+    "g:otexi",
+    "g:rdo",
+    "g:rdoe",
+    "g:rdoes",
+    "g:rve",
+    "g:rver",
+    "g:rverd",
+    "g:ser",
+    "g:serv",
+    "g:serve",
+    "g:sna",
+    "g:snam",
+    "g:sname",
+    "g:sno",
+    "g:snot",
+    "g:snote",
+    "g:st$",
+    "g:tex",
+    "g:texi",
+    "g:texis",
+    "g:thi",
+    "g:this",
+    "g:thisn",
+    "g:ver",
+    "g:verd",
+    "g:verdo",
+    "g:xis",
+    "g:xist",
+    "g:xist$",
+    "hyp:0",
+    "len:25+",
+    "tld:at"
+   ],
+   "p": 1.3730516361697357e-05,
+   "topFeatures": [
+    {
+     "feature": "g:mese",
+     "weight": 0.2817
+    },
+    {
+     "feature": "g:exi",
+     "weight": 0.2388
+    },
+    {
+     "feature": "g:isna",
+     "weight": 0.2043
+    }
+   ]
+  },
+  {
+   "sld": "xbiao",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^xb",
+    "g:^xbi",
+    "g:^xbia",
+    "g:ao$",
+    "g:bia",
+    "g:biao",
+    "g:biao$",
+    "g:iao",
+    "g:iao$",
+    "g:xbi",
+    "g:xbia",
+    "g:xbiao",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.5897238725200505,
+   "topFeatures": [
+    {
+     "feature": "g:xbi",
+     "weight": 0.3483
+    },
+    {
+     "feature": "g:^xb",
+     "weight": 0.2785
+    },
+    {
+     "feature": "g:iao$",
+     "weight": 0.23
+    }
+   ]
+  },
+  {
+   "sld": "digital",
+   "publicSuffix": "gov",
+   "features": [
+    "dig:0",
+    "g:^di",
+    "g:^dig",
+    "g:^digi",
+    "g:al$",
+    "g:dig",
+    "g:digi",
+    "g:digit",
+    "g:git",
+    "g:gita",
+    "g:gital",
+    "g:igi",
+    "g:igit",
+    "g:igita",
+    "g:ita",
+    "g:ital",
+    "g:ital$",
+    "g:tal",
+    "g:tal$",
+    "hyp:0",
+    "len:5-8",
+    "tld:gov"
+   ],
+   "p": 0.004281863116366732,
+   "topFeatures": [
+    {
+     "feature": "g:digit",
+     "weight": 0.3745
+    },
+    {
+     "feature": "g:igit",
+     "weight": 0.3559
+    },
+    {
+     "feature": "g:^digi",
+     "weight": 0.2466
+    }
+   ]
+  },
+  {
+   "sld": "appstack",
+   "publicSuffix": "link",
+   "features": [
+    "dig:0",
+    "g:^ap",
+    "g:^app",
+    "g:^apps",
+    "g:ack",
+    "g:ack$",
+    "g:app",
+    "g:apps",
+    "g:appst",
+    "g:ck$",
+    "g:pps",
+    "g:ppst",
+    "g:ppsta",
+    "g:pst",
+    "g:psta",
+    "g:pstac",
+    "g:sta",
+    "g:stac",
+    "g:stack",
+    "g:tac",
+    "g:tack",
+    "g:tack$",
+    "hyp:0",
+    "len:5-8",
+    "tld:link"
+   ],
+   "p": 0.12101258837441627,
+   "topFeatures": [
+    {
+     "feature": "g:pst",
+     "weight": 0.3024
+    }
+   ]
+  },
+  {
+   "sld": "oxo",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ox",
+    "g:^oxo",
+    "g:^oxo$",
+    "g:oxo",
+    "g:oxo$",
+    "g:xo$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.0947923204045963,
+   "topFeatures": []
+  },
+  {
+   "sld": "xn----gtbdhedngtjwm0ak2j",
+   "publicSuffix": "xn--p1ai",
+   "features": [
+    "dig:1-2",
+    "g:---",
+    "g:----",
+    "g:----g",
+    "g:---g",
+    "g:---gt",
+    "g:--g",
+    "g:--gt",
+    "g:--gtb",
+    "g:-gt",
+    "g:-gtb",
+    "g:-gtbd",
+    "g:0ak",
+    "g:0ak2",
+    "g:0ak2j",
+    "g:2j$",
+    "g:^xn",
+    "g:^xn-",
+    "g:^xn--",
+    "g:ak2",
+    "g:ak2j",
+    "g:ak2j$",
+    "g:bdh",
+    "g:bdhe",
+    "g:bdhed",
+    "g:dhe",
+    "g:dhed",
+    "g:dhedn",
+    "g:dng",
+    "g:dngt",
+    "g:dngtj",
+    "g:edn",
+    "g:edng",
+    "g:edngt",
+    "g:gtb",
+    "g:gtbd",
+    "g:gtbdh",
+    "g:gtj",
+    "g:gtjw",
+    "g:gtjwm",
+    "g:hed",
+    "g:hedn",
+    "g:hedng",
+    "g:jwm",
+    "g:jwm0",
+    "g:jwm0a",
+    "g:k2j",
+    "g:k2j$",
+    "g:m0a",
+    "g:m0ak",
+    "g:m0ak2",
+    "g:n--",
+    "g:n---",
+    "g:n----",
+    "g:ngt",
+    "g:ngtj",
+    "g:ngtjw",
+    "g:tbd",
+    "g:tbdh",
+    "g:tbdhe",
+    "g:tjw",
+    "g:tjwm",
+    "g:tjwm0",
+    "g:wm0",
+    "g:wm0a",
+    "g:wm0ak",
+    "g:xn-",
+    "g:xn--",
+    "g:xn---",
+    "hyp:3",
+    "len:17-24",
+    "tld:xn--p1ai"
+   ],
+   "p": 0.017368499253978414,
+   "topFeatures": [
+    {
+     "feature": "g:jwm",
+     "weight": 0.2902
+    },
+    {
+     "feature": "g:tjw",
+     "weight": 0.2268
+    },
+    {
+     "feature": "g:gtj",
+     "weight": 0.2216
+    }
+   ]
+  },
+  {
+   "sld": "veryweb",
+   "publicSuffix": "jp",
+   "features": [
+    "dig:0",
+    "g:^ve",
+    "g:^ver",
+    "g:^very",
+    "g:eb$",
+    "g:ery",
+    "g:eryw",
+    "g:erywe",
+    "g:ryw",
+    "g:rywe",
+    "g:ryweb",
+    "g:ver",
+    "g:very",
+    "g:veryw",
+    "g:web",
+    "g:web$",
+    "g:ywe",
+    "g:yweb",
+    "g:yweb$",
+    "hyp:0",
+    "len:5-8",
+    "tld:jp"
+   ],
+   "p": 0.0041339639735760905,
+   "topFeatures": [
+    {
+     "feature": "g:ery",
+     "weight": 0.3278
+    }
+   ]
+  },
+  {
+   "sld": "pazucloud",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^pa",
+    "g:^paz",
+    "g:^pazu",
+    "g:azu",
+    "g:azuc",
+    "g:azucl",
+    "g:clo",
+    "g:clou",
+    "g:cloud",
+    "g:lou",
+    "g:loud",
+    "g:loud$",
+    "g:oud",
+    "g:oud$",
+    "g:paz",
+    "g:pazu",
+    "g:pazuc",
+    "g:ucl",
+    "g:uclo",
+    "g:uclou",
+    "g:ud$",
+    "g:zuc",
+    "g:zucl",
+    "g:zuclo",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.014102837961935299,
+   "topFeatures": [
+    {
+     "feature": "g:uclo",
+     "weight": 0.2116
+    }
+   ]
+  },
+  {
+   "sld": "newzoo",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ne",
+    "g:^new",
+    "g:^newz",
+    "g:ewz",
+    "g:ewzo",
+    "g:ewzoo",
+    "g:new",
+    "g:newz",
+    "g:newzo",
+    "g:oo$",
+    "g:wzo",
+    "g:wzoo",
+    "g:wzoo$",
+    "g:zoo",
+    "g:zoo$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.16412153572426652,
+   "topFeatures": [
+    {
+     "feature": "g:^new",
+     "weight": 0.6816
+    }
+   ]
+  },
+  {
+   "sld": "loginpanens",
+   "publicSuffix": "online",
+   "features": [
+    "dig:0",
+    "g:^lo",
+    "g:^log",
+    "g:^logi",
+    "g:ane",
+    "g:anen",
+    "g:anens",
+    "g:ens",
+    "g:ens$",
+    "g:gin",
+    "g:ginp",
+    "g:ginpa",
+    "g:inp",
+    "g:inpa",
+    "g:inpan",
+    "g:log",
+    "g:logi",
+    "g:login",
+    "g:nen",
+    "g:nens",
+    "g:nens$",
+    "g:npa",
+    "g:npan",
+    "g:npane",
+    "g:ns$",
+    "g:ogi",
+    "g:ogin",
+    "g:oginp",
+    "g:pan",
+    "g:pane",
+    "g:panen",
+    "hyp:0",
+    "len:9-12",
+    "tld:online"
+   ],
+   "p": 0.02321028259819285,
+   "topFeatures": []
+  },
+  {
+   "sld": "worldline-solutions",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-so",
+    "g:-sol",
+    "g:-solu",
+    "g:^wo",
+    "g:^wor",
+    "g:^worl",
+    "g:dli",
+    "g:dlin",
+    "g:dline",
+    "g:e-s",
+    "g:e-so",
+    "g:e-sol",
+    "g:ine",
+    "g:ine-",
+    "g:ine-s",
+    "g:ion",
+    "g:ions",
+    "g:ions$",
+    "g:ldl",
+    "g:ldli",
+    "g:ldlin",
+    "g:lin",
+    "g:line",
+    "g:line-",
+    "g:lut",
+    "g:luti",
+    "g:lutio",
+    "g:ne-",
+    "g:ne-s",
+    "g:ne-so",
+    "g:ns$",
+    "g:olu",
+    "g:olut",
+    "g:oluti",
+    "g:ons",
+    "g:ons$",
+    "g:orl",
+    "g:orld",
+    "g:orldl",
+    "g:rld",
+    "g:rldl",
+    "g:rldli",
+    "g:sol",
+    "g:solu",
+    "g:solut",
+    "g:tio",
+    "g:tion",
+    "g:tions",
+    "g:uti",
+    "g:utio",
+    "g:ution",
+    "g:wor",
+    "g:worl",
+    "g:world",
+    "hyp:1",
+    "len:17-24",
+    "tld:com"
+   ],
+   "p": 0.04612506745915055,
+   "topFeatures": [
+    {
+     "feature": "g:tio",
+     "weight": 0.6119
+    },
+    {
+     "feature": "g:ne-",
+     "weight": 0.568
+    },
+    {
+     "feature": "g:line",
+     "weight": 0.4599
+    }
+   ]
+  },
+  {
+   "sld": "freepornvideo",
+   "publicSuffix": "sex",
+   "features": [
+    "dig:0",
+    "g:^fr",
+    "g:^fre",
+    "g:^free",
+    "g:deo",
+    "g:deo$",
+    "g:eep",
+    "g:eepo",
+    "g:eepor",
+    "g:eo$",
+    "g:epo",
+    "g:epor",
+    "g:eporn",
+    "g:fre",
+    "g:free",
+    "g:freep",
+    "g:ide",
+    "g:ideo",
+    "g:ideo$",
+    "g:nvi",
+    "g:nvid",
+    "g:nvide",
+    "g:orn",
+    "g:ornv",
+    "g:ornvi",
+    "g:por",
+    "g:porn",
+    "g:pornv",
+    "g:ree",
+    "g:reep",
+    "g:reepo",
+    "g:rnv",
+    "g:rnvi",
+    "g:rnvid",
+    "g:vid",
+    "g:vide",
+    "g:video",
+    "hyp:0",
+    "len:13-16",
+    "tld:sex"
+   ],
+   "p": 0.0009118015251836169,
+   "topFeatures": [
+    {
+     "feature": "g:reepo",
+     "weight": 0.8308
+    },
+    {
+     "feature": "g:eepo",
+     "weight": 0.7031
+    },
+    {
+     "feature": "g:freep",
+     "weight": 0.6718
+    }
+   ]
+  },
+  {
+   "sld": "njspotlightnews",
+   "publicSuffix": "org",
+   "features": [
+    "dig:0",
+    "g:^nj",
+    "g:^njs",
+    "g:^njsp",
+    "g:ews",
+    "g:ews$",
+    "g:ght",
+    "g:ghtn",
+    "g:ghtne",
+    "g:htn",
+    "g:htne",
+    "g:htnew",
+    "g:igh",
+    "g:ight",
+    "g:ightn",
+    "g:jsp",
+    "g:jspo",
+    "g:jspot",
+    "g:lig",
+    "g:ligh",
+    "g:light",
+    "g:new",
+    "g:news",
+    "g:news$",
+    "g:njs",
+    "g:njsp",
+    "g:njspo",
+    "g:otl",
+    "g:otli",
+    "g:otlig",
+    "g:pot",
+    "g:potl",
+    "g:potli",
+    "g:spo",
+    "g:spot",
+    "g:spotl",
+    "g:tli",
+    "g:tlig",
+    "g:tligh",
+    "g:tne",
+    "g:tnew",
+    "g:tnews",
+    "g:ws$",
+    "hyp:0",
+    "len:13-16",
+    "tld:org"
+   ],
+   "p": 0.0020557103406477245,
+   "topFeatures": [
+    {
+     "feature": "g:njs",
+     "weight": 0.6048
+    },
+    {
+     "feature": "g:^njs",
+     "weight": 0.2435
+    },
+    {
+     "feature": "g:tlig",
+     "weight": 0.2089
+    }
+   ]
+  },
+  {
+   "sld": "balance-pl",
+   "publicSuffix": "ru",
+   "features": [
+    "dig:0",
+    "g:-pl",
+    "g:-pl$",
+    "g:^ba",
+    "g:^bal",
+    "g:^bala",
+    "g:ala",
+    "g:alan",
+    "g:alanc",
+    "g:anc",
+    "g:ance",
+    "g:ance-",
+    "g:bal",
+    "g:bala",
+    "g:balan",
+    "g:ce-",
+    "g:ce-p",
+    "g:ce-pl",
+    "g:e-p",
+    "g:e-pl",
+    "g:e-pl$",
+    "g:lan",
+    "g:lanc",
+    "g:lance",
+    "g:nce",
+    "g:nce-",
+    "g:nce-p",
+    "g:pl$",
+    "hyp:1",
+    "len:9-12",
+    "tld:ru"
+   ],
+   "p": 0.004748928617409517,
+   "topFeatures": [
+    {
+     "feature": "g:ce-",
+     "weight": 0.4127
+    },
+    {
+     "feature": "g:ance",
+     "weight": 0.3535
+    },
+    {
+     "feature": "g:alan",
+     "weight": 0.3103
+    }
+   ]
+  },
+  {
+   "sld": "mscds",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ms",
+    "g:^msc",
+    "g:^mscd",
+    "g:cds",
+    "g:cds$",
+    "g:ds$",
+    "g:msc",
+    "g:mscd",
+    "g:mscds",
+    "g:scd",
+    "g:scds",
+    "g:scds$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.4385433255266487,
+   "topFeatures": []
+  },
+  {
+   "sld": "defenders",
+   "publicSuffix": "org",
+   "features": [
+    "dig:0",
+    "g:^de",
+    "g:^def",
+    "g:^defe",
+    "g:def",
+    "g:defe",
+    "g:defen",
+    "g:der",
+    "g:ders",
+    "g:ders$",
+    "g:efe",
+    "g:efen",
+    "g:efend",
+    "g:end",
+    "g:ende",
+    "g:ender",
+    "g:ers",
+    "g:ers$",
+    "g:fen",
+    "g:fend",
+    "g:fende",
+    "g:nde",
+    "g:nder",
+    "g:nders",
+    "g:rs$",
+    "hyp:0",
+    "len:9-12",
+    "tld:org"
+   ],
+   "p": 0.006053925798267542,
+   "topFeatures": [
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    }
+   ]
+  },
+  {
+   "sld": "threadless",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^th",
+    "g:^thr",
+    "g:^thre",
+    "g:adl",
+    "g:adle",
+    "g:adles",
+    "g:dle",
+    "g:dles",
+    "g:dless",
+    "g:ead",
+    "g:eadl",
+    "g:eadle",
+    "g:ess",
+    "g:ess$",
+    "g:hre",
+    "g:hrea",
+    "g:hread",
+    "g:les",
+    "g:less",
+    "g:less$",
+    "g:rea",
+    "g:read",
+    "g:readl",
+    "g:ss$",
+    "g:thr",
+    "g:thre",
+    "g:threa",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.022209484997080167,
+   "topFeatures": [
+    {
+     "feature": "g:^thre",
+     "weight": 0.2249
+    }
+   ]
+  },
+  {
+   "sld": "comik",
+   "publicSuffix": "to",
+   "features": [
+    "dig:0",
+    "g:^co",
+    "g:^com",
+    "g:^comi",
+    "g:com",
+    "g:comi",
+    "g:comik",
+    "g:ik$",
+    "g:mik",
+    "g:mik$",
+    "g:omi",
+    "g:omik",
+    "g:omik$",
+    "hyp:0",
+    "len:5-8",
+    "tld:to"
+   ],
+   "p": 0.007528697841495719,
+   "topFeatures": []
+  },
+  {
+   "sld": "videosfortoddlers",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^vi",
+    "g:^vid",
+    "g:^vide",
+    "g:ddl",
+    "g:ddle",
+    "g:ddler",
+    "g:deo",
+    "g:deos",
+    "g:deosf",
+    "g:dle",
+    "g:dler",
+    "g:dlers",
+    "g:eos",
+    "g:eosf",
+    "g:eosfo",
+    "g:ers",
+    "g:ers$",
+    "g:for",
+    "g:fort",
+    "g:forto",
+    "g:ide",
+    "g:ideo",
+    "g:ideos",
+    "g:ler",
+    "g:lers",
+    "g:lers$",
+    "g:odd",
+    "g:oddl",
+    "g:oddle",
+    "g:ort",
+    "g:orto",
+    "g:ortod",
+    "g:osf",
+    "g:osfo",
+    "g:osfor",
+    "g:rs$",
+    "g:rto",
+    "g:rtod",
+    "g:rtodd",
+    "g:sfo",
+    "g:sfor",
+    "g:sfort",
+    "g:tod",
+    "g:todd",
+    "g:toddl",
+    "g:vid",
+    "g:vide",
+    "g:video",
+    "hyp:0",
+    "len:17-24",
+    "tld:com"
+   ],
+   "p": 0.0010929557522375828,
+   "topFeatures": [
+    {
+     "feature": "g:lers$",
+     "weight": 0.2821
+    },
+    {
+     "feature": "g:rtod",
+     "weight": 0.2271
+    },
+    {
+     "feature": "g:sfo",
+     "weight": 0.2191
+    }
+   ]
+  },
+  {
+   "sld": "aiib",
+   "publicSuffix": "org",
+   "features": [
+    "dig:0",
+    "g:^ai",
+    "g:^aii",
+    "g:^aiib",
+    "g:aii",
+    "g:aiib",
+    "g:aiib$",
+    "g:ib$",
+    "g:iib",
+    "g:iib$",
+    "hyp:0",
+    "len:0-4",
+    "tld:org"
+   ],
+   "p": 0.048796195328207254,
+   "topFeatures": [
+    {
+     "feature": "g:aii",
+     "weight": 0.7605
+    },
+    {
+     "feature": "g:^ai",
+     "weight": 0.3077
+    }
+   ]
+  },
+  {
+   "sld": "devliang",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^de",
+    "g:^dev",
+    "g:^devl",
+    "g:ang",
+    "g:ang$",
+    "g:dev",
+    "g:devl",
+    "g:devli",
+    "g:evl",
+    "g:evli",
+    "g:evlia",
+    "g:ian",
+    "g:iang",
+    "g:iang$",
+    "g:lia",
+    "g:lian",
+    "g:liang",
+    "g:ng$",
+    "g:vli",
+    "g:vlia",
+    "g:vlian",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.365661194185034,
+   "topFeatures": [
+    {
+     "feature": "g:lian",
+     "weight": 0.289
+    }
+   ]
+  },
+  {
+   "sld": "recipetineats",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^re",
+    "g:^rec",
+    "g:^reci",
+    "g:ats",
+    "g:ats$",
+    "g:cip",
+    "g:cipe",
+    "g:cipet",
+    "g:eat",
+    "g:eats",
+    "g:eats$",
+    "g:eci",
+    "g:ecip",
+    "g:ecipe",
+    "g:eti",
+    "g:etin",
+    "g:etine",
+    "g:ine",
+    "g:inea",
+    "g:ineat",
+    "g:ipe",
+    "g:ipet",
+    "g:ipeti",
+    "g:nea",
+    "g:neat",
+    "g:neats",
+    "g:pet",
+    "g:peti",
+    "g:petin",
+    "g:rec",
+    "g:reci",
+    "g:recip",
+    "g:tin",
+    "g:tine",
+    "g:tinea",
+    "g:ts$",
+    "hyp:0",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.003512263960492279,
+   "topFeatures": [
+    {
+     "feature": "g:neat",
+     "weight": 0.2799
+    },
+    {
+     "feature": "g:nea",
+     "weight": 0.2126
+    }
+   ]
+  },
+  {
+   "sld": "wdrmaus",
+   "publicSuffix": "de",
+   "features": [
+    "dig:0",
+    "g:^wd",
+    "g:^wdr",
+    "g:^wdrm",
+    "g:aus",
+    "g:aus$",
+    "g:drm",
+    "g:drma",
+    "g:drmau",
+    "g:mau",
+    "g:maus",
+    "g:maus$",
+    "g:rma",
+    "g:rmau",
+    "g:rmaus",
+    "g:us$",
+    "g:wdr",
+    "g:wdrm",
+    "g:wdrma",
+    "hyp:0",
+    "len:5-8",
+    "tld:de"
+   ],
+   "p": 0.007242816182615148,
+   "topFeatures": [
+    {
+     "feature": "g:aus$",
+     "weight": 0.3141
+    },
+    {
+     "feature": "g:^wd",
+     "weight": 0.2588
+    }
+   ]
+  },
+  {
+   "sld": "adroll",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ad",
+    "g:^adr",
+    "g:^adro",
+    "g:adr",
+    "g:adro",
+    "g:adrol",
+    "g:dro",
+    "g:drol",
+    "g:droll",
+    "g:ll$",
+    "g:oll",
+    "g:oll$",
+    "g:rol",
+    "g:roll",
+    "g:roll$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.029052270405053024,
+   "topFeatures": []
+  },
+  {
+   "sld": "jpnsport",
+   "publicSuffix": "go.jp",
+   "features": [
+    "dig:0",
+    "g:^jp",
+    "g:^jpn",
+    "g:^jpns",
+    "g:jpn",
+    "g:jpns",
+    "g:jpnsp",
+    "g:nsp",
+    "g:nspo",
+    "g:nspor",
+    "g:ort",
+    "g:ort$",
+    "g:pns",
+    "g:pnsp",
+    "g:pnspo",
+    "g:por",
+    "g:port",
+    "g:port$",
+    "g:rt$",
+    "g:spo",
+    "g:spor",
+    "g:sport",
+    "hyp:0",
+    "len:5-8",
+    "tld:go.jp"
+   ],
+   "p": 0.03132914696686338,
+   "topFeatures": [
+    {
+     "feature": "g:^jp",
+     "weight": 0.5515
+    }
+   ]
+  },
+  {
+   "sld": "swanlibraries",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:^sw",
+    "g:^swa",
+    "g:^swan",
+    "g:anl",
+    "g:anli",
+    "g:anlib",
+    "g:ari",
+    "g:arie",
+    "g:aries",
+    "g:bra",
+    "g:brar",
+    "g:brari",
+    "g:es$",
+    "g:ibr",
+    "g:ibra",
+    "g:ibrar",
+    "g:ies",
+    "g:ies$",
+    "g:lib",
+    "g:libr",
+    "g:libra",
+    "g:nli",
+    "g:nlib",
+    "g:nlibr",
+    "g:rar",
+    "g:rari",
+    "g:rarie",
+    "g:rie",
+    "g:ries",
+    "g:ries$",
+    "g:swa",
+    "g:swan",
+    "g:swanl",
+    "g:wan",
+    "g:wanl",
+    "g:wanli",
+    "hyp:0",
+    "len:13-16",
+    "tld:net"
+   ],
+   "p": 0.0034895876887664976,
+   "topFeatures": [
+    {
+     "feature": "g:rari",
+     "weight": 0.549
+    }
+   ]
+  },
+  {
+   "sld": "worldfree4u",
+   "publicSuffix": "events",
+   "features": [
+    "dig:1-2",
+    "g:4u$",
+    "g:^wo",
+    "g:^wor",
+    "g:^worl",
+    "g:dfr",
+    "g:dfre",
+    "g:dfree",
+    "g:e4u",
+    "g:e4u$",
+    "g:ee4",
+    "g:ee4u",
+    "g:ee4u$",
+    "g:fre",
+    "g:free",
+    "g:free4",
+    "g:ldf",
+    "g:ldfr",
+    "g:ldfre",
+    "g:orl",
+    "g:orld",
+    "g:orldf",
+    "g:ree",
+    "g:ree4",
+    "g:ree4u",
+    "g:rld",
+    "g:rldf",
+    "g:rldfr",
+    "g:wor",
+    "g:worl",
+    "g:world",
+    "hyp:0",
+    "len:9-12",
+    "tld:events"
+   ],
+   "p": 0.021824071115392595,
+   "topFeatures": [
+    {
+     "feature": "g:ldf",
+     "weight": 0.2656
+    }
+   ]
+  },
+  {
+   "sld": "zoranromic",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^zo",
+    "g:^zor",
+    "g:^zora",
+    "g:anr",
+    "g:anro",
+    "g:anrom",
+    "g:ic$",
+    "g:mic",
+    "g:mic$",
+    "g:nro",
+    "g:nrom",
+    "g:nromi",
+    "g:omi",
+    "g:omic",
+    "g:omic$",
+    "g:ora",
+    "g:oran",
+    "g:oranr",
+    "g:ran",
+    "g:ranr",
+    "g:ranro",
+    "g:rom",
+    "g:romi",
+    "g:romic",
+    "g:zor",
+    "g:zora",
+    "g:zoran",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.06674643812434321,
+   "topFeatures": [
+    {
+     "feature": "g:zora",
+     "weight": 0.2436
+    }
+   ]
+  },
+  {
+   "sld": "cherryservers",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ch",
+    "g:^che",
+    "g:^cher",
+    "g:che",
+    "g:cher",
+    "g:cherr",
+    "g:err",
+    "g:erry",
+    "g:errys",
+    "g:ers",
+    "g:ers$",
+    "g:erv",
+    "g:erve",
+    "g:erver",
+    "g:her",
+    "g:herr",
+    "g:herry",
+    "g:rry",
+    "g:rrys",
+    "g:rryse",
+    "g:rs$",
+    "g:rve",
+    "g:rver",
+    "g:rvers",
+    "g:rys",
+    "g:ryse",
+    "g:ryser",
+    "g:ser",
+    "g:serv",
+    "g:serve",
+    "g:ver",
+    "g:vers",
+    "g:vers$",
+    "g:yse",
+    "g:yser",
+    "g:yserv",
+    "hyp:0",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.0045165683015679055,
+   "topFeatures": [
+    {
+     "feature": "g:^cher",
+     "weight": 0.3088
+    },
+    {
+     "feature": "g:ryse",
+     "weight": 0.2255
+    },
+    {
+     "feature": "g:erry",
+     "weight": 0.2104
+    }
+   ]
+  },
+  {
+   "sld": "entdata",
+   "publicSuffix": "co.in",
+   "features": [
+    "dig:0",
+    "g:^en",
+    "g:^ent",
+    "g:^entd",
+    "g:ata",
+    "g:ata$",
+    "g:dat",
+    "g:data",
+    "g:data$",
+    "g:ent",
+    "g:entd",
+    "g:entda",
+    "g:ntd",
+    "g:ntda",
+    "g:ntdat",
+    "g:ta$",
+    "g:tda",
+    "g:tdat",
+    "g:tdata",
+    "hyp:0",
+    "len:5-8",
+    "tld:co.in"
+   ],
+   "p": 0.005040604060749043,
+   "topFeatures": [
+    {
+     "feature": "g:dat",
+     "weight": 0.2874
+    }
+   ]
+  },
+  {
+   "sld": "wisn",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^wi",
+    "g:^wis",
+    "g:^wisn",
+    "g:isn",
+    "g:isn$",
+    "g:sn$",
+    "g:wis",
+    "g:wisn",
+    "g:wisn$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.16031637195422468,
+   "topFeatures": [
+    {
+     "feature": "g:^wis",
+     "weight": 0.3625
+    }
+   ]
+  },
+  {
+   "sld": "indelible",
+   "publicSuffix": "org",
+   "features": [
+    "dig:0",
+    "g:^in",
+    "g:^ind",
+    "g:^inde",
+    "g:ble",
+    "g:ble$",
+    "g:del",
+    "g:deli",
+    "g:delib",
+    "g:eli",
+    "g:elib",
+    "g:elibl",
+    "g:ibl",
+    "g:ible",
+    "g:ible$",
+    "g:ind",
+    "g:inde",
+    "g:indel",
+    "g:le$",
+    "g:lib",
+    "g:libl",
+    "g:lible",
+    "g:nde",
+    "g:ndel",
+    "g:ndeli",
+    "hyp:0",
+    "len:9-12",
+    "tld:org"
+   ],
+   "p": 0.012186369184728575,
+   "topFeatures": [
+    {
+     "feature": "g:libl",
+     "weight": 0.5435
+    },
+    {
+     "feature": "g:inde",
+     "weight": 0.2557
+    },
+    {
+     "feature": "g:ndel",
+     "weight": 0.2116
+    }
+   ]
+  },
+  {
+   "sld": "shoplytics",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:cs$",
+    "g:hop",
+    "g:hopl",
+    "g:hoply",
+    "g:ics",
+    "g:ics$",
+    "g:lyt",
+    "g:lyti",
+    "g:lytic",
+    "g:opl",
+    "g:oply",
+    "g:oplyt",
+    "g:ply",
+    "g:plyt",
+    "g:plyti",
+    "g:sho",
+    "g:shop",
+    "g:shopl",
+    "g:tic",
+    "g:tics",
+    "g:tics$",
+    "g:yti",
+    "g:ytic",
+    "g:ytics",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.043789835583450724,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:sho",
+     "weight": 0.4113
+    }
+   ]
+  },
+  {
+   "sld": "blackberry",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^bl",
+    "g:^bla",
+    "g:^blac",
+    "g:ack",
+    "g:ackb",
+    "g:ackbe",
+    "g:ber",
+    "g:berr",
+    "g:berry",
+    "g:bla",
+    "g:blac",
+    "g:black",
+    "g:ckb",
+    "g:ckbe",
+    "g:ckber",
+    "g:err",
+    "g:erry",
+    "g:erry$",
+    "g:kbe",
+    "g:kber",
+    "g:kberr",
+    "g:lac",
+    "g:lack",
+    "g:lackb",
+    "g:rry",
+    "g:rry$",
+    "g:ry$",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.04406702628168981,
+   "topFeatures": [
+    {
+     "feature": "g:blac",
+     "weight": 0.4044
+    },
+    {
+     "feature": "g:erry",
+     "weight": 0.2104
+    }
+   ]
+  },
+  {
+   "sld": "i-lug",
+   "publicSuffix": "gov.ua",
+   "features": [
+    "dig:0",
+    "g:-lu",
+    "g:-lug",
+    "g:-lug$",
+    "g:^i-",
+    "g:^i-l",
+    "g:^i-lu",
+    "g:i-l",
+    "g:i-lu",
+    "g:i-lug",
+    "g:lug",
+    "g:lug$",
+    "g:ug$",
+    "hyp:1",
+    "len:5-8",
+    "tld:gov.ua"
+   ],
+   "p": 0.04900548799636636,
+   "topFeatures": [
+    {
+     "feature": "g:ug$",
+     "weight": 0.2498
+    }
+   ]
+  },
+  {
+   "sld": "841045",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:5+",
+    "g:045",
+    "g:045$",
+    "g:104",
+    "g:1045",
+    "g:1045$",
+    "g:410",
+    "g:4104",
+    "g:41045",
+    "g:45$",
+    "g:841",
+    "g:8410",
+    "g:84104",
+    "g:^84",
+    "g:^841",
+    "g:^8410",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.7271526605761737,
+   "topFeatures": []
+  },
+  {
+   "sld": "decens",
+   "publicSuffix": "fi",
+   "features": [
+    "dig:0",
+    "g:^de",
+    "g:^dec",
+    "g:^dece",
+    "g:cen",
+    "g:cens",
+    "g:cens$",
+    "g:dec",
+    "g:dece",
+    "g:decen",
+    "g:ece",
+    "g:ecen",
+    "g:ecens",
+    "g:ens",
+    "g:ens$",
+    "g:ns$",
+    "hyp:0",
+    "len:5-8",
+    "tld:fi"
+   ],
+   "p": 0.013957588892375666,
+   "topFeatures": [
+    {
+     "feature": "g:^dec",
+     "weight": 0.2199
+    },
+    {
+     "feature": "g:dece",
+     "weight": 0.1913
+    }
+   ]
+  },
+  {
+   "sld": "niftygateway",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ni",
+    "g:^nif",
+    "g:^nift",
+    "g:ate",
+    "g:atew",
+    "g:atewa",
+    "g:ay$",
+    "g:ewa",
+    "g:eway",
+    "g:eway$",
+    "g:fty",
+    "g:ftyg",
+    "g:ftyga",
+    "g:gat",
+    "g:gate",
+    "g:gatew",
+    "g:ift",
+    "g:ifty",
+    "g:iftyg",
+    "g:nif",
+    "g:nift",
+    "g:nifty",
+    "g:tew",
+    "g:tewa",
+    "g:teway",
+    "g:tyg",
+    "g:tyga",
+    "g:tygat",
+    "g:way",
+    "g:way$",
+    "g:yga",
+    "g:ygat",
+    "g:ygate",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.012581381740023292,
+   "topFeatures": [
+    {
+     "feature": "g:gat",
+     "weight": 0.3159
+    },
+    {
+     "feature": "g:eway",
+     "weight": 0.2287
+    },
+    {
+     "feature": "g:tew",
+     "weight": 0.2219
+    }
+   ]
+  },
+  {
+   "sld": "zdnscloud",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:^zd",
+    "g:^zdn",
+    "g:^zdns",
+    "g:clo",
+    "g:clou",
+    "g:cloud",
+    "g:dns",
+    "g:dnsc",
+    "g:dnscl",
+    "g:lou",
+    "g:loud",
+    "g:loud$",
+    "g:nsc",
+    "g:nscl",
+    "g:nsclo",
+    "g:oud",
+    "g:oud$",
+    "g:scl",
+    "g:sclo",
+    "g:sclou",
+    "g:ud$",
+    "g:zdn",
+    "g:zdns",
+    "g:zdnsc",
+    "hyp:0",
+    "len:9-12",
+    "tld:net"
+   ],
+   "p": 0.001799085666908974,
+   "topFeatures": []
+  },
+  {
+   "sld": "visitengland",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^vi",
+    "g:^vis",
+    "g:^visi",
+    "g:and",
+    "g:and$",
+    "g:eng",
+    "g:engl",
+    "g:engla",
+    "g:gla",
+    "g:glan",
+    "g:gland",
+    "g:isi",
+    "g:isit",
+    "g:isite",
+    "g:ite",
+    "g:iten",
+    "g:iteng",
+    "g:lan",
+    "g:land",
+    "g:land$",
+    "g:nd$",
+    "g:ngl",
+    "g:ngla",
+    "g:nglan",
+    "g:sit",
+    "g:site",
+    "g:siten",
+    "g:ten",
+    "g:teng",
+    "g:tengl",
+    "g:vis",
+    "g:visi",
+    "g:visit",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.0010056892061443177,
+   "topFeatures": [
+    {
+     "feature": "g:land",
+     "weight": 0.1957
+    }
+   ]
+  },
+  {
+   "sld": "bangbros",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ba",
+    "g:^ban",
+    "g:^bang",
+    "g:ang",
+    "g:angb",
+    "g:angbr",
+    "g:ban",
+    "g:bang",
+    "g:bangb",
+    "g:bro",
+    "g:bros",
+    "g:bros$",
+    "g:gbr",
+    "g:gbro",
+    "g:gbros",
+    "g:ngb",
+    "g:ngbr",
+    "g:ngbro",
+    "g:os$",
+    "g:ros",
+    "g:ros$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.01543479121777005,
+   "topFeatures": []
+  },
+  {
+   "sld": "search",
+   "publicSuffix": "google",
+   "features": [
+    "dig:0",
+    "g:^se",
+    "g:^sea",
+    "g:^sear",
+    "g:arc",
+    "g:arch",
+    "g:arch$",
+    "g:ch$",
+    "g:ear",
+    "g:earc",
+    "g:earch",
+    "g:rch",
+    "g:rch$",
+    "g:sea",
+    "g:sear",
+    "g:searc",
+    "hyp:0",
+    "len:5-8",
+    "tld:google"
+   ],
+   "p": 0.008491380930634859,
+   "topFeatures": [
+    {
+     "feature": "g:^sear",
+     "weight": 0.3066
+    },
+    {
+     "feature": "g:sea",
+     "weight": 0.2063
+    },
+    {
+     "feature": "g:arch",
+     "weight": 0.1979
+    }
+   ]
+  },
+  {
+   "sld": "medicaleconomics",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^me",
+    "g:^med",
+    "g:^medi",
+    "g:ale",
+    "g:alec",
+    "g:aleco",
+    "g:cal",
+    "g:cale",
+    "g:calec",
+    "g:con",
+    "g:cono",
+    "g:conom",
+    "g:cs$",
+    "g:dic",
+    "g:dica",
+    "g:dical",
+    "g:eco",
+    "g:econ",
+    "g:econo",
+    "g:edi",
+    "g:edic",
+    "g:edica",
+    "g:ica",
+    "g:ical",
+    "g:icale",
+    "g:ics",
+    "g:ics$",
+    "g:lec",
+    "g:leco",
+    "g:lecon",
+    "g:med",
+    "g:medi",
+    "g:medic",
+    "g:mic",
+    "g:mics",
+    "g:mics$",
+    "g:nom",
+    "g:nomi",
+    "g:nomic",
+    "g:omi",
+    "g:omic",
+    "g:omics",
+    "g:ono",
+    "g:onom",
+    "g:onomi",
+    "hyp:0",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.0011389874231799329,
+   "topFeatures": [
+    {
+     "feature": "g:medic",
+     "weight": 0.5478
+    },
+    {
+     "feature": "g:edic",
+     "weight": 0.3484
+    },
+    {
+     "feature": "g:ical",
+     "weight": 0.3125
+    }
+   ]
+  },
+  {
+   "sld": "idrama",
+   "publicSuffix": "show",
+   "features": [
+    "dig:0",
+    "g:^id",
+    "g:^idr",
+    "g:^idra",
+    "g:ama",
+    "g:ama$",
+    "g:dra",
+    "g:dram",
+    "g:drama",
+    "g:idr",
+    "g:idra",
+    "g:idram",
+    "g:ma$",
+    "g:ram",
+    "g:rama",
+    "g:rama$",
+    "hyp:0",
+    "len:5-8",
+    "tld:show"
+   ],
+   "p": 0.005360217987057547,
+   "topFeatures": []
+  },
+  {
+   "sld": "revcontent",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^re",
+    "g:^rev",
+    "g:^revc",
+    "g:con",
+    "g:cont",
+    "g:conte",
+    "g:ent",
+    "g:ent$",
+    "g:evc",
+    "g:evco",
+    "g:evcon",
+    "g:nt$",
+    "g:nte",
+    "g:nten",
+    "g:ntent",
+    "g:ont",
+    "g:onte",
+    "g:onten",
+    "g:rev",
+    "g:revc",
+    "g:revco",
+    "g:ten",
+    "g:tent",
+    "g:tent$",
+    "g:vco",
+    "g:vcon",
+    "g:vcont",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.006027507244554323,
+   "topFeatures": []
+  },
+  {
+   "sld": "mmh",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^mm",
+    "g:^mmh",
+    "g:^mmh$",
+    "g:mh$",
+    "g:mmh",
+    "g:mmh$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.11728702038314158,
+   "topFeatures": []
+  },
+  {
+   "sld": "hq5",
+   "publicSuffix": "ru",
+   "features": [
+    "dig:1-2",
+    "g:^hq",
+    "g:^hq5",
+    "g:^hq5$",
+    "g:hq5",
+    "g:hq5$",
+    "g:q5$",
+    "hyp:0",
+    "len:0-4",
+    "tld:ru"
+   ],
+   "p": 0.0018225835591592454,
+   "topFeatures": [
+    {
+     "feature": "g:^hq",
+     "weight": 0.5449
+    }
+   ]
+  },
+  {
+   "sld": "sc888",
+   "publicSuffix": "net",
+   "features": [
+    "dig:3-4",
+    "g:88$",
+    "g:888",
+    "g:888$",
+    "g:^sc",
+    "g:^sc8",
+    "g:^sc88",
+    "g:c88",
+    "g:c888",
+    "g:c888$",
+    "g:sc8",
+    "g:sc88",
+    "g:sc888",
+    "hyp:0",
+    "len:5-8",
+    "tld:net"
+   ],
+   "p": 0.6195936885468756,
+   "topFeatures": [
+    {
+     "feature": "g:88$",
+     "weight": 1.0326
+    },
+    {
+     "feature": "g:888$",
+     "weight": 0.5489
+    },
+    {
+     "feature": "g:888",
+     "weight": 0.5169
+    }
+   ]
+  },
+  {
+   "sld": "1enrollment",
+   "publicSuffix": "com",
+   "features": [
+    "dig:1-2",
+    "g:1en",
+    "g:1enr",
+    "g:1enro",
+    "g:^1e",
+    "g:^1en",
+    "g:^1enr",
+    "g:enr",
+    "g:enro",
+    "g:enrol",
+    "g:ent",
+    "g:ent$",
+    "g:llm",
+    "g:llme",
+    "g:llmen",
+    "g:lme",
+    "g:lmen",
+    "g:lment",
+    "g:men",
+    "g:ment",
+    "g:ment$",
+    "g:nro",
+    "g:nrol",
+    "g:nroll",
+    "g:nt$",
+    "g:oll",
+    "g:ollm",
+    "g:ollme",
+    "g:rol",
+    "g:roll",
+    "g:rollm",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.031021076509523418,
+   "topFeatures": [
+    {
+     "feature": "g:ment$",
+     "weight": 0.2737
+    }
+   ]
+  },
+  {
+   "sld": "yamaha-motor",
+   "publicSuffix": "eu",
+   "features": [
+    "dig:0",
+    "g:-mo",
+    "g:-mot",
+    "g:-moto",
+    "g:^ya",
+    "g:^yam",
+    "g:^yama",
+    "g:a-m",
+    "g:a-mo",
+    "g:a-mot",
+    "g:aha",
+    "g:aha-",
+    "g:aha-m",
+    "g:ama",
+    "g:amah",
+    "g:amaha",
+    "g:ha-",
+    "g:ha-m",
+    "g:ha-mo",
+    "g:mah",
+    "g:maha",
+    "g:maha-",
+    "g:mot",
+    "g:moto",
+    "g:motor",
+    "g:or$",
+    "g:oto",
+    "g:otor",
+    "g:otor$",
+    "g:tor",
+    "g:tor$",
+    "g:yam",
+    "g:yama",
+    "g:yamah",
+    "hyp:1",
+    "len:9-12",
+    "tld:eu"
+   ],
+   "p": 0.0003885205102926836,
+   "topFeatures": [
+    {
+     "feature": "g:a-mo",
+     "weight": 0.2209
+    }
+   ]
+  },
+  {
+   "sld": "techtouch",
+   "publicSuffix": "jp",
+   "features": [
+    "dig:0",
+    "g:^te",
+    "g:^tec",
+    "g:^tech",
+    "g:ch$",
+    "g:cht",
+    "g:chto",
+    "g:chtou",
+    "g:ech",
+    "g:echt",
+    "g:echto",
+    "g:hto",
+    "g:htou",
+    "g:htouc",
+    "g:ouc",
+    "g:ouch",
+    "g:ouch$",
+    "g:tec",
+    "g:tech",
+    "g:techt",
+    "g:tou",
+    "g:touc",
+    "g:touch",
+    "g:uch",
+    "g:uch$",
+    "hyp:0",
+    "len:9-12",
+    "tld:jp"
+   ],
+   "p": 0.001750894586816858,
+   "topFeatures": [
+    {
+     "feature": "g:cht",
+     "weight": 0.4608
+    },
+    {
+     "feature": "g:chto",
+     "weight": 0.2741
+    }
+   ]
+  },
+  {
+   "sld": "mongobrain",
+   "publicSuffix": "app",
+   "features": [
+    "dig:0",
+    "g:^mo",
+    "g:^mon",
+    "g:^mong",
+    "g:ain",
+    "g:ain$",
+    "g:bra",
+    "g:brai",
+    "g:brain",
+    "g:gob",
+    "g:gobr",
+    "g:gobra",
+    "g:in$",
+    "g:mon",
+    "g:mong",
+    "g:mongo",
+    "g:ngo",
+    "g:ngob",
+    "g:ngobr",
+    "g:obr",
+    "g:obra",
+    "g:obrai",
+    "g:ong",
+    "g:ongo",
+    "g:ongob",
+    "g:rai",
+    "g:rain",
+    "g:rain$",
+    "hyp:0",
+    "len:9-12",
+    "tld:app"
+   ],
+   "p": 0.006727670023238679,
+   "topFeatures": []
+  },
+  {
+   "sld": "rankifyra",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^ra",
+    "g:^ran",
+    "g:^rank",
+    "g:ank",
+    "g:anki",
+    "g:ankif",
+    "g:fyr",
+    "g:fyra",
+    "g:fyra$",
+    "g:ify",
+    "g:ifyr",
+    "g:ifyra",
+    "g:kif",
+    "g:kify",
+    "g:kifyr",
+    "g:nki",
+    "g:nkif",
+    "g:nkify",
+    "g:ra$",
+    "g:ran",
+    "g:rank",
+    "g:ranki",
+    "g:yra",
+    "g:yra$",
+    "hyp:0",
+    "len:9-12",
+    "tld:shop"
+   ],
+   "p": 0.25550274725469413,
+   "topFeatures": []
+  },
+  {
+   "sld": "apptimize",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ap",
+    "g:^app",
+    "g:^appt",
+    "g:app",
+    "g:appt",
+    "g:appti",
+    "g:imi",
+    "g:imiz",
+    "g:imize",
+    "g:ize",
+    "g:ize$",
+    "g:miz",
+    "g:mize",
+    "g:mize$",
+    "g:ppt",
+    "g:ppti",
+    "g:pptim",
+    "g:pti",
+    "g:ptim",
+    "g:ptimi",
+    "g:tim",
+    "g:timi",
+    "g:timiz",
+    "g:ze$",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.06885090755513863,
+   "topFeatures": [
+    {
+     "feature": "g:ptimi",
+     "weight": 0.2986
+    }
+   ]
+  },
+  {
+   "sld": "xrutbc",
+   "publicSuffix": "icu",
+   "features": [
+    "dig:0",
+    "g:^xr",
+    "g:^xru",
+    "g:^xrut",
+    "g:bc$",
+    "g:rut",
+    "g:rutb",
+    "g:rutbc",
+    "g:tbc",
+    "g:tbc$",
+    "g:utb",
+    "g:utbc",
+    "g:utbc$",
+    "g:xru",
+    "g:xrut",
+    "g:xrutb",
+    "hyp:0",
+    "len:5-8",
+    "tld:icu"
+   ],
+   "p": 0.9667705289216759,
+   "topFeatures": [
+    {
+     "feature": "g:tbc",
+     "weight": 0.271
+    },
+    {
+     "feature": "g:rut",
+     "weight": 0.2475
+    },
+    {
+     "feature": "g:xru",
+     "weight": 0.2152
+    }
+   ]
+  },
+  {
+   "sld": "tw5433",
+   "publicSuffix": "com",
+   "features": [
+    "dig:3-4",
+    "g:33$",
+    "g:433",
+    "g:433$",
+    "g:543",
+    "g:5433",
+    "g:5433$",
+    "g:^tw",
+    "g:^tw5",
+    "g:^tw54",
+    "g:tw5",
+    "g:tw54",
+    "g:tw543",
+    "g:w54",
+    "g:w543",
+    "g:w5433",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.9181238083006094,
+   "topFeatures": [
+    {
+     "feature": "g:^tw",
+     "weight": 1.9772
+    },
+    {
+     "feature": "g:33$",
+     "weight": 0.5229
+    },
+    {
+     "feature": "g:tw5",
+     "weight": 0.3658
+    }
+   ]
+  },
+  {
+   "sld": "jsef12vor",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:1-2",
+    "g:12v",
+    "g:12vo",
+    "g:12vor",
+    "g:2vo",
+    "g:2vor",
+    "g:2vor$",
+    "g:^js",
+    "g:^jse",
+    "g:^jsef",
+    "g:ef1",
+    "g:ef12",
+    "g:ef12v",
+    "g:f12",
+    "g:f12v",
+    "g:f12vo",
+    "g:jse",
+    "g:jsef",
+    "g:jsef1",
+    "g:or$",
+    "g:sef",
+    "g:sef1",
+    "g:sef12",
+    "g:vor",
+    "g:vor$",
+    "hyp:0",
+    "len:9-12",
+    "tld:shop"
+   ],
+   "p": 0.9568152955366528,
+   "topFeatures": []
+  },
+  {
+   "sld": "ufindr",
+   "publicSuffix": "asia",
+   "features": [
+    "dig:0",
+    "g:^uf",
+    "g:^ufi",
+    "g:^ufin",
+    "g:dr$",
+    "g:fin",
+    "g:find",
+    "g:findr",
+    "g:ind",
+    "g:indr",
+    "g:indr$",
+    "g:ndr",
+    "g:ndr$",
+    "g:ufi",
+    "g:ufin",
+    "g:ufind",
+    "hyp:0",
+    "len:5-8",
+    "tld:asia"
+   ],
+   "p": 0.9551448244972818,
+   "topFeatures": [
+    {
+     "feature": "g:fin",
+     "weight": 0.4536
+    },
+    {
+     "feature": "g:ndr$",
+     "weight": 0.245
+    }
+   ]
+  },
+  {
+   "sld": "digitaldeza",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^di",
+    "g:^dig",
+    "g:^digi",
+    "g:ald",
+    "g:alde",
+    "g:aldez",
+    "g:dez",
+    "g:deza",
+    "g:deza$",
+    "g:dig",
+    "g:digi",
+    "g:digit",
+    "g:eza",
+    "g:eza$",
+    "g:git",
+    "g:gita",
+    "g:gital",
+    "g:igi",
+    "g:igit",
+    "g:igita",
+    "g:ita",
+    "g:ital",
+    "g:itald",
+    "g:lde",
+    "g:ldez",
+    "g:ldeza",
+    "g:tal",
+    "g:tald",
+    "g:talde",
+    "g:za$",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.06270975361698793,
+   "topFeatures": [
+    {
+     "feature": "g:digit",
+     "weight": 0.3745
+    },
+    {
+     "feature": "g:igit",
+     "weight": 0.3559
+    },
+    {
+     "feature": "g:^digi",
+     "weight": 0.2466
+    }
+   ]
+  },
+  {
+   "sld": "bjvsfd",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^bj",
+    "g:^bjv",
+    "g:^bjvs",
+    "g:bjv",
+    "g:bjvs",
+    "g:bjvsf",
+    "g:fd$",
+    "g:jvs",
+    "g:jvsf",
+    "g:jvsfd",
+    "g:sfd",
+    "g:sfd$",
+    "g:vsf",
+    "g:vsfd",
+    "g:vsfd$",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9632977325714155,
+   "topFeatures": [
+    {
+     "feature": "g:fd$",
+     "weight": 0.4498
+    },
+    {
+     "feature": "g:vsf",
+     "weight": 0.4439
+    },
+    {
+     "feature": "g:bjv",
+     "weight": 0.4105
+    }
+   ]
+  },
+  {
+   "sld": "qppxci",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^qp",
+    "g:^qpp",
+    "g:^qppx",
+    "g:ci$",
+    "g:ppx",
+    "g:ppxc",
+    "g:ppxci",
+    "g:pxc",
+    "g:pxci",
+    "g:pxci$",
+    "g:qpp",
+    "g:qppx",
+    "g:qppxc",
+    "g:xci",
+    "g:xci$",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9411230376228199,
+   "topFeatures": [
+    {
+     "feature": "g:ppx",
+     "weight": 0.3625
+    },
+    {
+     "feature": "g:pxc",
+     "weight": 0.3516
+    }
+   ]
+  },
+  {
+   "sld": "cskrv",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^cs",
+    "g:^csk",
+    "g:^cskr",
+    "g:csk",
+    "g:cskr",
+    "g:cskrv",
+    "g:krv",
+    "g:krv$",
+    "g:rv$",
+    "g:skr",
+    "g:skrv",
+    "g:skrv$",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9669211869122548,
+   "topFeatures": [
+    {
+     "feature": "g:csk",
+     "weight": 0.6377
+    },
+    {
+     "feature": "g:^csk",
+     "weight": 0.4771
+    }
+   ]
+  },
+  {
+   "sld": "caibvbage",
+   "publicSuffix": "monster",
+   "features": [
+    "dig:0",
+    "g:^ca",
+    "g:^cai",
+    "g:^caib",
+    "g:age",
+    "g:age$",
+    "g:aib",
+    "g:aibv",
+    "g:aibvb",
+    "g:bag",
+    "g:bage",
+    "g:bage$",
+    "g:bvb",
+    "g:bvba",
+    "g:bvbag",
+    "g:cai",
+    "g:caib",
+    "g:caibv",
+    "g:ge$",
+    "g:ibv",
+    "g:ibvb",
+    "g:ibvba",
+    "g:vba",
+    "g:vbag",
+    "g:vbage",
+    "hyp:0",
+    "len:9-12",
+    "tld:monster"
+   ],
+   "p": 0.299626723527201,
+   "topFeatures": [
+    {
+     "feature": "g:cai",
+     "weight": 0.3273
+    },
+    {
+     "feature": "g:aib",
+     "weight": 0.2508
+    },
+    {
+     "feature": "g:^cai",
+     "weight": 0.1968
+    }
+   ]
+  },
+  {
+   "sld": "7-11ai",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:3-4",
+    "g:-11",
+    "g:-11a",
+    "g:-11ai",
+    "g:11a",
+    "g:11ai",
+    "g:11ai$",
+    "g:1ai",
+    "g:1ai$",
+    "g:7-1",
+    "g:7-11",
+    "g:7-11a",
+    "g:^7-",
+    "g:^7-1",
+    "g:^7-11",
+    "g:ai$",
+    "hyp:1",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9789529670119138,
+   "topFeatures": [
+    {
+     "feature": "g:7-1",
+     "weight": 0.6565
+    },
+    {
+     "feature": "g:7-11",
+     "weight": 0.6003
+    },
+    {
+     "feature": "g:-11",
+     "weight": 0.4771
+    }
+   ]
+  },
+  {
+   "sld": "yzexqim",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^yz",
+    "g:^yze",
+    "g:^yzex",
+    "g:exq",
+    "g:exqi",
+    "g:exqim",
+    "g:im$",
+    "g:qim",
+    "g:qim$",
+    "g:xqi",
+    "g:xqim",
+    "g:xqim$",
+    "g:yze",
+    "g:yzex",
+    "g:yzexq",
+    "g:zex",
+    "g:zexq",
+    "g:zexqi",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9855146186198479,
+   "topFeatures": [
+    {
+     "feature": "g:exq",
+     "weight": 0.6714
+    },
+    {
+     "feature": "g:qim",
+     "weight": 0.2638
+    },
+    {
+     "feature": "g:zex",
+     "weight": 0.2105
+    }
+   ]
+  },
+  {
+   "sld": "bejc",
+   "publicSuffix": "uno",
+   "features": [
+    "dig:0",
+    "g:^be",
+    "g:^bej",
+    "g:^bejc",
+    "g:bej",
+    "g:bejc",
+    "g:bejc$",
+    "g:ejc",
+    "g:ejc$",
+    "g:jc$",
+    "hyp:0",
+    "len:0-4",
+    "tld:uno"
+   ],
+   "p": 0.32438857345036265,
+   "topFeatures": []
+  },
+  {
+   "sld": "marketwise",
+   "publicSuffix": "sbs",
+   "features": [
+    "dig:0",
+    "g:^ma",
+    "g:^mar",
+    "g:^mark",
+    "g:ark",
+    "g:arke",
+    "g:arket",
+    "g:etw",
+    "g:etwi",
+    "g:etwis",
+    "g:ise",
+    "g:ise$",
+    "g:ket",
+    "g:ketw",
+    "g:ketwi",
+    "g:mar",
+    "g:mark",
+    "g:marke",
+    "g:rke",
+    "g:rket",
+    "g:rketw",
+    "g:se$",
+    "g:twi",
+    "g:twis",
+    "g:twise",
+    "g:wis",
+    "g:wise",
+    "g:wise$",
+    "hyp:0",
+    "len:9-12",
+    "tld:sbs"
+   ],
+   "p": 0.7411825568497554,
+   "topFeatures": [
+    {
+     "feature": "g:etw",
+     "weight": 0.8285
+    },
+    {
+     "feature": "g:marke",
+     "weight": 0.6756
+    },
+    {
+     "feature": "g:rke",
+     "weight": 0.5097
+    }
+   ]
+  },
+  {
+   "sld": "dcruozk",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^dc",
+    "g:^dcr",
+    "g:^dcru",
+    "g:cru",
+    "g:cruo",
+    "g:cruoz",
+    "g:dcr",
+    "g:dcru",
+    "g:dcruo",
+    "g:ozk",
+    "g:ozk$",
+    "g:ruo",
+    "g:ruoz",
+    "g:ruozk",
+    "g:uoz",
+    "g:uozk",
+    "g:uozk$",
+    "g:zk$",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9715881033753708,
+   "topFeatures": [
+    {
+     "feature": "g:ruo",
+     "weight": 0.3769
+    },
+    {
+     "feature": "g:^dc",
+     "weight": 0.3303
+    },
+    {
+     "feature": "g:zk$",
+     "weight": 0.3181
+    }
+   ]
+  },
+  {
+   "sld": "cefxtbsst",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ce",
+    "g:^cef",
+    "g:^cefx",
+    "g:bss",
+    "g:bsst",
+    "g:bsst$",
+    "g:cef",
+    "g:cefx",
+    "g:cefxt",
+    "g:efx",
+    "g:efxt",
+    "g:efxtb",
+    "g:fxt",
+    "g:fxtb",
+    "g:fxtbs",
+    "g:sst",
+    "g:sst$",
+    "g:st$",
+    "g:tbs",
+    "g:tbss",
+    "g:tbsst",
+    "g:xtb",
+    "g:xtbs",
+    "g:xtbss",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.8492875365779053,
+   "topFeatures": [
+    {
+     "feature": "g:fxt",
+     "weight": 0.9202
+    },
+    {
+     "feature": "g:^cef",
+     "weight": 0.5022
+    },
+    {
+     "feature": "g:xtb",
+     "weight": 0.4772
+    }
+   ]
+  },
+  {
+   "sld": "teslaapp",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^te",
+    "g:^tes",
+    "g:^tesl",
+    "g:aap",
+    "g:aapp",
+    "g:aapp$",
+    "g:app",
+    "g:app$",
+    "g:esl",
+    "g:esla",
+    "g:eslaa",
+    "g:laa",
+    "g:laap",
+    "g:laapp",
+    "g:pp$",
+    "g:sla",
+    "g:slaa",
+    "g:slaap",
+    "g:tes",
+    "g:tesl",
+    "g:tesla",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9758758979786821,
+   "topFeatures": [
+    {
+     "feature": "g:^tes",
+     "weight": 0.4531
+    }
+   ]
+  },
+  {
+   "sld": "gjykij",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^gj",
+    "g:^gjy",
+    "g:^gjyk",
+    "g:gjy",
+    "g:gjyk",
+    "g:gjyki",
+    "g:ij$",
+    "g:jyk",
+    "g:jyki",
+    "g:jykij",
+    "g:kij",
+    "g:kij$",
+    "g:yki",
+    "g:ykij",
+    "g:ykij$",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9954948734854683,
+   "topFeatures": [
+    {
+     "feature": "g:^gj",
+     "weight": 0.9198
+    },
+    {
+     "feature": "g:ij$",
+     "weight": 0.3849
+    },
+    {
+     "feature": "g:gjy",
+     "weight": 0.3588
+    }
+   ]
+  },
+  {
+   "sld": "radcko",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^ra",
+    "g:^rad",
+    "g:^radc",
+    "g:adc",
+    "g:adck",
+    "g:adcko",
+    "g:cko",
+    "g:cko$",
+    "g:dck",
+    "g:dcko",
+    "g:dcko$",
+    "g:ko$",
+    "g:rad",
+    "g:radc",
+    "g:radck",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9332876894325524,
+   "topFeatures": [
+    {
+     "feature": "g:dck",
+     "weight": 0.2664
+    },
+    {
+     "feature": "g:radc",
+     "weight": 0.2512
+    },
+    {
+     "feature": "g:cko",
+     "weight": 0.2417
+    }
+   ]
+  },
+  {
+   "sld": "myci7-11",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:3-4",
+    "g:-11",
+    "g:-11$",
+    "g:11$",
+    "g:7-1",
+    "g:7-11",
+    "g:7-11$",
+    "g:^my",
+    "g:^myc",
+    "g:^myci",
+    "g:ci7",
+    "g:ci7-",
+    "g:ci7-1",
+    "g:i7-",
+    "g:i7-1",
+    "g:i7-11",
+    "g:myc",
+    "g:myci",
+    "g:myci7",
+    "g:yci",
+    "g:yci7",
+    "g:yci7-",
+    "hyp:1",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9050830148881375,
+   "topFeatures": [
+    {
+     "feature": "g:7-1",
+     "weight": 0.6565
+    },
+    {
+     "feature": "g:7-11",
+     "weight": 0.6003
+    },
+    {
+     "feature": "g:-11",
+     "weight": 0.4771
+    }
+   ]
+  },
+  {
+   "sld": "hhbhhhv",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^hh",
+    "g:^hhb",
+    "g:^hhbh",
+    "g:bhh",
+    "g:bhhh",
+    "g:bhhhv",
+    "g:hbh",
+    "g:hbhh",
+    "g:hbhhh",
+    "g:hhb",
+    "g:hhbh",
+    "g:hhbhh",
+    "g:hhh",
+    "g:hhhv",
+    "g:hhhv$",
+    "g:hhv",
+    "g:hhv$",
+    "g:hv$",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9928219529617666,
+   "topFeatures": [
+    {
+     "feature": "g:hhh",
+     "weight": 0.5158
+    },
+    {
+     "feature": "g:hv$",
+     "weight": 0.4748
+    },
+    {
+     "feature": "g:^hh",
+     "weight": 0.4279
+    }
+   ]
+  },
+  {
+   "sld": "niilxwgp",
+   "publicSuffix": "space",
+   "features": [
+    "dig:0",
+    "g:^ni",
+    "g:^nii",
+    "g:^niil",
+    "g:gp$",
+    "g:iil",
+    "g:iilx",
+    "g:iilxw",
+    "g:ilx",
+    "g:ilxw",
+    "g:ilxwg",
+    "g:lxw",
+    "g:lxwg",
+    "g:lxwgp",
+    "g:nii",
+    "g:niil",
+    "g:niilx",
+    "g:wgp",
+    "g:wgp$",
+    "g:xwg",
+    "g:xwgp",
+    "g:xwgp$",
+    "hyp:0",
+    "len:5-8",
+    "tld:space"
+   ],
+   "p": 0.7614097493158989,
+   "topFeatures": [
+    {
+     "feature": "g:nii",
+     "weight": 0.6123
+    }
+   ]
+  },
+  {
+   "sld": "qsrbr",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^qs",
+    "g:^qsr",
+    "g:^qsrb",
+    "g:br$",
+    "g:qsr",
+    "g:qsrb",
+    "g:qsrbr",
+    "g:rbr",
+    "g:rbr$",
+    "g:srb",
+    "g:srbr",
+    "g:srbr$",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9691960504508713,
+   "topFeatures": [
+    {
+     "feature": "g:rbr",
+     "weight": 0.3407
+    },
+    {
+     "feature": "g:^qs",
+     "weight": 0.2322
+    }
+   ]
+  },
+  {
+   "sld": "zgjrqh-6b5d-srjq9",
+   "publicSuffix": "ondigitalocean.app",
+   "features": [
+    "dig:3-4",
+    "g:-6b",
+    "g:-6b5",
+    "g:-6b5d",
+    "g:-sr",
+    "g:-srj",
+    "g:-srjq",
+    "g:5d-",
+    "g:5d-s",
+    "g:5d-sr",
+    "g:6b5",
+    "g:6b5d",
+    "g:6b5d-",
+    "g:^zg",
+    "g:^zgj",
+    "g:^zgjr",
+    "g:b5d",
+    "g:b5d-",
+    "g:b5d-s",
+    "g:d-s",
+    "g:d-sr",
+    "g:d-srj",
+    "g:gjr",
+    "g:gjrq",
+    "g:gjrqh",
+    "g:h-6",
+    "g:h-6b",
+    "g:h-6b5",
+    "g:jq9",
+    "g:jq9$",
+    "g:jrq",
+    "g:jrqh",
+    "g:jrqh-",
+    "g:q9$",
+    "g:qh-",
+    "g:qh-6",
+    "g:qh-6b",
+    "g:rjq",
+    "g:rjq9",
+    "g:rjq9$",
+    "g:rqh",
+    "g:rqh-",
+    "g:rqh-6",
+    "g:srj",
+    "g:srjq",
+    "g:srjq9",
+    "g:zgj",
+    "g:zgjr",
+    "g:zgjrq",
+    "hyp:2",
+    "len:17-24",
+    "tld:ondigitalocean.app"
+   ],
+   "p": 0.5498399377031179,
+   "topFeatures": [
+    {
+     "feature": "g:gjr",
+     "weight": 0.3975
+    },
+    {
+     "feature": "g:jrq",
+     "weight": 0.3649
+    },
+    {
+     "feature": "g:zgj",
+     "weight": 0.332
+    }
+   ]
+  },
+  {
+   "sld": "adznk",
+   "publicSuffix": "asia",
+   "features": [
+    "dig:0",
+    "g:^ad",
+    "g:^adz",
+    "g:^adzn",
+    "g:adz",
+    "g:adzn",
+    "g:adznk",
+    "g:dzn",
+    "g:dznk",
+    "g:dznk$",
+    "g:nk$",
+    "g:znk",
+    "g:znk$",
+    "hyp:0",
+    "len:5-8",
+    "tld:asia"
+   ],
+   "p": 0.8478483414334187,
+   "topFeatures": []
+  },
+  {
+   "sld": "classroomtw",
+   "publicSuffix": "vip",
+   "features": [
+    "dig:0",
+    "g:^cl",
+    "g:^cla",
+    "g:^clas",
+    "g:ass",
+    "g:assr",
+    "g:assro",
+    "g:cla",
+    "g:clas",
+    "g:class",
+    "g:las",
+    "g:lass",
+    "g:lassr",
+    "g:mtw",
+    "g:mtw$",
+    "g:omt",
+    "g:omtw",
+    "g:omtw$",
+    "g:oom",
+    "g:oomt",
+    "g:oomtw",
+    "g:roo",
+    "g:room",
+    "g:roomt",
+    "g:sro",
+    "g:sroo",
+    "g:sroom",
+    "g:ssr",
+    "g:ssro",
+    "g:ssroo",
+    "g:tw$",
+    "hyp:0",
+    "len:9-12",
+    "tld:vip"
+   ],
+   "p": 0.9573002492770208,
+   "topFeatures": [
+    {
+     "feature": "g:tw$",
+     "weight": 2.9026
+    },
+    {
+     "feature": "g:mtw",
+     "weight": 0.2263
+    }
+   ]
+  },
+  {
+   "sld": "hlsbdd",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^hl",
+    "g:^hls",
+    "g:^hlsb",
+    "g:bdd",
+    "g:bdd$",
+    "g:dd$",
+    "g:hls",
+    "g:hlsb",
+    "g:hlsbd",
+    "g:lsb",
+    "g:lsbd",
+    "g:lsbdd",
+    "g:sbd",
+    "g:sbdd",
+    "g:sbdd$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.5252096056054569,
+   "topFeatures": [
+    {
+     "feature": "g:dd$",
+     "weight": 0.4546
+    }
+   ]
+  },
+  {
+   "sld": "recalldefih",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^re",
+    "g:^rec",
+    "g:^reca",
+    "g:all",
+    "g:alld",
+    "g:allde",
+    "g:cal",
+    "g:call",
+    "g:calld",
+    "g:def",
+    "g:defi",
+    "g:defih",
+    "g:eca",
+    "g:ecal",
+    "g:ecall",
+    "g:efi",
+    "g:efih",
+    "g:efih$",
+    "g:fih",
+    "g:fih$",
+    "g:ih$",
+    "g:lde",
+    "g:ldef",
+    "g:ldefi",
+    "g:lld",
+    "g:llde",
+    "g:lldef",
+    "g:rec",
+    "g:reca",
+    "g:recal",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.31795711974985086,
+   "topFeatures": [
+    {
+     "feature": "g:defi",
+     "weight": 1.464
+    },
+    {
+     "feature": "g:def",
+     "weight": 0.5068
+    },
+    {
+     "feature": "g:ih$",
+     "weight": 0.4613
+    }
+   ]
+  },
+  {
+   "sld": "pluffer",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^pl",
+    "g:^plu",
+    "g:^pluf",
+    "g:er$",
+    "g:fer",
+    "g:fer$",
+    "g:ffe",
+    "g:ffer",
+    "g:ffer$",
+    "g:luf",
+    "g:luff",
+    "g:luffe",
+    "g:plu",
+    "g:pluf",
+    "g:pluff",
+    "g:uff",
+    "g:uffe",
+    "g:uffer",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.6561816070169461,
+   "topFeatures": [
+    {
+     "feature": "g:ffe",
+     "weight": 0.2656
+    }
+   ]
+  },
+  {
+   "sld": "cail8888",
+   "publicSuffix": "net",
+   "features": [
+    "dig:3-4",
+    "g:88$",
+    "g:888",
+    "g:888$",
+    "g:8888",
+    "g:8888$",
+    "g:^ca",
+    "g:^cai",
+    "g:^cail",
+    "g:ail",
+    "g:ail8",
+    "g:ail88",
+    "g:cai",
+    "g:cail",
+    "g:cail8",
+    "g:il8",
+    "g:il88",
+    "g:il888",
+    "g:l88",
+    "g:l888",
+    "g:l8888",
+    "hyp:0",
+    "len:5-8",
+    "tld:net"
+   ],
+   "p": 0.5976839190354796,
+   "topFeatures": [
+    {
+     "feature": "g:88$",
+     "weight": 1.0326
+    },
+    {
+     "feature": "g:888$",
+     "weight": 0.5489
+    },
+    {
+     "feature": "g:888",
+     "weight": 0.5169
+    }
+   ]
+  },
+  {
+   "sld": "bnor",
+   "publicSuffix": "rest",
+   "features": [
+    "dig:0",
+    "g:^bn",
+    "g:^bno",
+    "g:^bnor",
+    "g:bno",
+    "g:bnor",
+    "g:bnor$",
+    "g:nor",
+    "g:nor$",
+    "g:or$",
+    "hyp:0",
+    "len:0-4",
+    "tld:rest"
+   ],
+   "p": 0.538032394371659,
+   "topFeatures": [
+    {
+     "feature": "g:^bn",
+     "weight": 0.3988
+    }
+   ]
+  },
+  {
+   "sld": "erstegro",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^er",
+    "g:^ers",
+    "g:^erst",
+    "g:egr",
+    "g:egro",
+    "g:egro$",
+    "g:ers",
+    "g:erst",
+    "g:erste",
+    "g:gro",
+    "g:gro$",
+    "g:ro$",
+    "g:rst",
+    "g:rste",
+    "g:rsteg",
+    "g:ste",
+    "g:steg",
+    "g:stegr",
+    "g:teg",
+    "g:tegr",
+    "g:tegro",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9672427124083016,
+   "topFeatures": [
+    {
+     "feature": "g:erst",
+     "weight": 0.2993
+    }
+   ]
+  },
+  {
+   "sld": "corvingouwu",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^co",
+    "g:^cor",
+    "g:^corv",
+    "g:cor",
+    "g:corv",
+    "g:corvi",
+    "g:gou",
+    "g:gouw",
+    "g:gouwu",
+    "g:ing",
+    "g:ingo",
+    "g:ingou",
+    "g:ngo",
+    "g:ngou",
+    "g:ngouw",
+    "g:orv",
+    "g:orvi",
+    "g:orvin",
+    "g:ouw",
+    "g:ouwu",
+    "g:ouwu$",
+    "g:rvi",
+    "g:rvin",
+    "g:rving",
+    "g:uwu",
+    "g:uwu$",
+    "g:vin",
+    "g:ving",
+    "g:vingo",
+    "g:wu$",
+    "hyp:0",
+    "len:9-12",
+    "tld:top"
+   ],
+   "p": 0.9969921699165222,
+   "topFeatures": [
+    {
+     "feature": "g:gou",
+     "weight": 0.7354
+    },
+    {
+     "feature": "g:gouw",
+     "weight": 0.6994
+    },
+    {
+     "feature": "g:gouwu",
+     "weight": 0.6615
+    }
+   ]
+  },
+  {
+   "sld": "q4z7pv8tn",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:3-4",
+    "g:4z7",
+    "g:4z7p",
+    "g:4z7pv",
+    "g:7pv",
+    "g:7pv8",
+    "g:7pv8t",
+    "g:8tn",
+    "g:8tn$",
+    "g:^q4",
+    "g:^q4z",
+    "g:^q4z7",
+    "g:pv8",
+    "g:pv8t",
+    "g:pv8tn",
+    "g:q4z",
+    "g:q4z7",
+    "g:q4z7p",
+    "g:tn$",
+    "g:v8t",
+    "g:v8tn",
+    "g:v8tn$",
+    "g:z7p",
+    "g:z7pv",
+    "g:z7pv8",
+    "hyp:0",
+    "len:9-12",
+    "tld:shop"
+   ],
+   "p": 0.9812406233902162,
+   "topFeatures": []
+  },
+  {
+   "sld": "yeodwfg",
+   "publicSuffix": "online",
+   "features": [
+    "dig:0",
+    "g:^ye",
+    "g:^yeo",
+    "g:^yeod",
+    "g:dwf",
+    "g:dwfg",
+    "g:dwfg$",
+    "g:eod",
+    "g:eodw",
+    "g:eodwf",
+    "g:fg$",
+    "g:odw",
+    "g:odwf",
+    "g:odwfg",
+    "g:wfg",
+    "g:wfg$",
+    "g:yeo",
+    "g:yeod",
+    "g:yeodw",
+    "hyp:0",
+    "len:5-8",
+    "tld:online"
+   ],
+   "p": 0.983436050557864,
+   "topFeatures": [
+    {
+     "feature": "g:fg$",
+     "weight": 0.7476
+    },
+    {
+     "feature": "g:eod",
+     "weight": 0.5809
+    },
+    {
+     "feature": "g:^ye",
+     "weight": 0.4412
+    }
+   ]
+  },
+  {
+   "sld": "myrnashopping",
+   "publicSuffix": "store",
+   "features": [
+    "dig:0",
+    "g:^my",
+    "g:^myr",
+    "g:^myrn",
+    "g:ash",
+    "g:asho",
+    "g:ashop",
+    "g:hop",
+    "g:hopp",
+    "g:hoppi",
+    "g:ing",
+    "g:ing$",
+    "g:myr",
+    "g:myrn",
+    "g:myrna",
+    "g:nas",
+    "g:nash",
+    "g:nasho",
+    "g:ng$",
+    "g:opp",
+    "g:oppi",
+    "g:oppin",
+    "g:pin",
+    "g:ping",
+    "g:ping$",
+    "g:ppi",
+    "g:ppin",
+    "g:pping",
+    "g:rna",
+    "g:rnas",
+    "g:rnash",
+    "g:sho",
+    "g:shop",
+    "g:shopp",
+    "g:yrn",
+    "g:yrna",
+    "g:yrnas",
+    "hyp:0",
+    "len:13-16",
+    "tld:store"
+   ],
+   "p": 0.9990224899532196,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:ping$",
+     "weight": 0.7208
+    }
+   ]
+  },
+  {
+   "sld": "teaches",
+   "publicSuffix": "cc",
+   "features": [
+    "dig:0",
+    "g:^te",
+    "g:^tea",
+    "g:^teac",
+    "g:ach",
+    "g:ache",
+    "g:aches",
+    "g:che",
+    "g:ches",
+    "g:ches$",
+    "g:eac",
+    "g:each",
+    "g:eache",
+    "g:es$",
+    "g:hes",
+    "g:hes$",
+    "g:tea",
+    "g:teac",
+    "g:teach",
+    "hyp:0",
+    "len:5-8",
+    "tld:cc"
+   ],
+   "p": 0.14242708780338253,
+   "topFeatures": [
+    {
+     "feature": "g:tea",
+     "weight": 0.38
+    },
+    {
+     "feature": "g:^tea",
+     "weight": 0.3373
+    }
+   ]
+  },
+  {
+   "sld": "zsger",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^zs",
+    "g:^zsg",
+    "g:^zsge",
+    "g:er$",
+    "g:ger",
+    "g:ger$",
+    "g:sge",
+    "g:sger",
+    "g:sger$",
+    "g:zsg",
+    "g:zsge",
+    "g:zsger",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.91672231642815,
+   "topFeatures": [
+    {
+     "feature": "g:sge",
+     "weight": 0.5708
+    }
+   ]
+  },
+  {
+   "sld": "kerikana",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ke",
+    "g:^ker",
+    "g:^keri",
+    "g:ana",
+    "g:ana$",
+    "g:eri",
+    "g:erik",
+    "g:erika",
+    "g:ika",
+    "g:ikan",
+    "g:ikana",
+    "g:kan",
+    "g:kana",
+    "g:kana$",
+    "g:ker",
+    "g:keri",
+    "g:kerik",
+    "g:na$",
+    "g:rik",
+    "g:rika",
+    "g:rikan",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.06611386727572571,
+   "topFeatures": [
+    {
+     "feature": "g:^ker",
+     "weight": 0.4751
+    },
+    {
+     "feature": "g:ikan",
+     "weight": 0.2393
+    }
+   ]
+  },
+  {
+   "sld": "chills-snowfall",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-sn",
+    "g:-sno",
+    "g:-snow",
+    "g:^ch",
+    "g:^chi",
+    "g:^chil",
+    "g:all",
+    "g:all$",
+    "g:chi",
+    "g:chil",
+    "g:chill",
+    "g:fal",
+    "g:fall",
+    "g:fall$",
+    "g:hil",
+    "g:hill",
+    "g:hills",
+    "g:ill",
+    "g:ills",
+    "g:ills-",
+    "g:ll$",
+    "g:lls",
+    "g:lls-",
+    "g:lls-s",
+    "g:ls-",
+    "g:ls-s",
+    "g:ls-sn",
+    "g:now",
+    "g:nowf",
+    "g:nowfa",
+    "g:owf",
+    "g:owfa",
+    "g:owfal",
+    "g:s-s",
+    "g:s-sn",
+    "g:s-sno",
+    "g:sno",
+    "g:snow",
+    "g:snowf",
+    "g:wfa",
+    "g:wfal",
+    "g:wfall",
+    "hyp:1",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.042636355429164045,
+   "topFeatures": [
+    {
+     "feature": "g:s-s",
+     "weight": 0.343
+    },
+    {
+     "feature": "g:snow",
+     "weight": 0.3154
+    }
+   ]
+  },
+  {
+   "sld": "securet",
+   "publicSuffix": "buzz",
+   "features": [
+    "dig:0",
+    "g:^se",
+    "g:^sec",
+    "g:^secu",
+    "g:cur",
+    "g:cure",
+    "g:curet",
+    "g:ecu",
+    "g:ecur",
+    "g:ecure",
+    "g:et$",
+    "g:ret",
+    "g:ret$",
+    "g:sec",
+    "g:secu",
+    "g:secur",
+    "g:ure",
+    "g:uret",
+    "g:uret$",
+    "hyp:0",
+    "len:5-8",
+    "tld:buzz"
+   ],
+   "p": 0.8862124909241421,
+   "topFeatures": [
+    {
+     "feature": "g:ret$",
+     "weight": 0.5262
+    },
+    {
+     "feature": "g:ret",
+     "weight": 0.4469
+    },
+    {
+     "feature": "g:^secu",
+     "weight": 0.3308
+    }
+   ]
+  },
+  {
+   "sld": "qy01micp",
+   "publicSuffix": "cfd",
+   "features": [
+    "dig:1-2",
+    "g:01m",
+    "g:01mi",
+    "g:01mic",
+    "g:1mi",
+    "g:1mic",
+    "g:1micp",
+    "g:^qy",
+    "g:^qy0",
+    "g:^qy01",
+    "g:cp$",
+    "g:icp",
+    "g:icp$",
+    "g:mic",
+    "g:micp",
+    "g:micp$",
+    "g:qy0",
+    "g:qy01",
+    "g:qy01m",
+    "g:y01",
+    "g:y01m",
+    "g:y01mi",
+    "hyp:0",
+    "len:5-8",
+    "tld:cfd"
+   ],
+   "p": 0.691837529803768,
+   "topFeatures": [
+    {
+     "feature": "g:^qy",
+     "weight": 0.6801
+    },
+    {
+     "feature": "g:icp",
+     "weight": 0.3797
+    }
+   ]
+  },
+  {
+   "sld": "investaq",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^in",
+    "g:^inv",
+    "g:^inve",
+    "g:aq$",
+    "g:est",
+    "g:esta",
+    "g:estaq",
+    "g:inv",
+    "g:inve",
+    "g:inves",
+    "g:nve",
+    "g:nves",
+    "g:nvest",
+    "g:sta",
+    "g:staq",
+    "g:staq$",
+    "g:taq",
+    "g:taq$",
+    "g:ves",
+    "g:vest",
+    "g:vesta",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9119856190217871,
+   "topFeatures": [
+    {
+     "feature": "g:inv",
+     "weight": 1.1715
+    },
+    {
+     "feature": "g:aq$",
+     "weight": 0.5599
+    }
+   ]
+  },
+  {
+   "sld": "malislao",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^ma",
+    "g:^mal",
+    "g:^mali",
+    "g:ali",
+    "g:alis",
+    "g:alisl",
+    "g:ao$",
+    "g:isl",
+    "g:isla",
+    "g:islao",
+    "g:lao",
+    "g:lao$",
+    "g:lis",
+    "g:lisl",
+    "g:lisla",
+    "g:mal",
+    "g:mali",
+    "g:malis",
+    "g:sla",
+    "g:slao",
+    "g:slao$",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9846341706328327,
+   "topFeatures": [
+    {
+     "feature": "g:lao",
+     "weight": 0.6812
+    },
+    {
+     "feature": "g:mal",
+     "weight": 0.4459
+    },
+    {
+     "feature": "g:lao$",
+     "weight": 0.2058
+    }
+   ]
+  },
+  {
+   "sld": "yuobn",
+   "publicSuffix": "site",
+   "features": [
+    "dig:0",
+    "g:^yu",
+    "g:^yuo",
+    "g:^yuob",
+    "g:bn$",
+    "g:obn",
+    "g:obn$",
+    "g:uob",
+    "g:uobn",
+    "g:uobn$",
+    "g:yuo",
+    "g:yuob",
+    "g:yuobn",
+    "hyp:0",
+    "len:5-8",
+    "tld:site"
+   ],
+   "p": 0.9802009568911794,
+   "topFeatures": [
+    {
+     "feature": "g:bn$",
+     "weight": 0.6474
+    },
+    {
+     "feature": "g:^yu",
+     "weight": 0.4218
+    },
+    {
+     "feature": "g:yuo",
+     "weight": 0.413
+    }
+   ]
+  },
+  {
+   "sld": "hhuutml",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^hh",
+    "g:^hhu",
+    "g:^hhuu",
+    "g:hhu",
+    "g:hhuu",
+    "g:hhuut",
+    "g:huu",
+    "g:huut",
+    "g:huutm",
+    "g:ml$",
+    "g:tml",
+    "g:tml$",
+    "g:utm",
+    "g:utml",
+    "g:utml$",
+    "g:uut",
+    "g:uutm",
+    "g:uutml",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9231916859590208,
+   "topFeatures": [
+    {
+     "feature": "g:^hh",
+     "weight": 0.4279
+    },
+    {
+     "feature": "g:uut",
+     "weight": 0.2735
+    },
+    {
+     "feature": "g:hhu",
+     "weight": 0.2239
+    }
+   ]
+  },
+  {
+   "sld": "daisywardrobe-collective",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:-co",
+    "g:-col",
+    "g:-coll",
+    "g:^da",
+    "g:^dai",
+    "g:^dais",
+    "g:ais",
+    "g:aisy",
+    "g:aisyw",
+    "g:ard",
+    "g:ardr",
+    "g:ardro",
+    "g:be-",
+    "g:be-c",
+    "g:be-co",
+    "g:col",
+    "g:coll",
+    "g:colle",
+    "g:cti",
+    "g:ctiv",
+    "g:ctive",
+    "g:dai",
+    "g:dais",
+    "g:daisy",
+    "g:dro",
+    "g:drob",
+    "g:drobe",
+    "g:e-c",
+    "g:e-co",
+    "g:e-col",
+    "g:ect",
+    "g:ecti",
+    "g:ectiv",
+    "g:isy",
+    "g:isyw",
+    "g:isywa",
+    "g:ive",
+    "g:ive$",
+    "g:lec",
+    "g:lect",
+    "g:lecti",
+    "g:lle",
+    "g:llec",
+    "g:llect",
+    "g:obe",
+    "g:obe-",
+    "g:obe-c",
+    "g:oll",
+    "g:olle",
+    "g:ollec",
+    "g:rdr",
+    "g:rdro",
+    "g:rdrob",
+    "g:rob",
+    "g:robe",
+    "g:robe-",
+    "g:syw",
+    "g:sywa",
+    "g:sywar",
+    "g:tiv",
+    "g:tive",
+    "g:tive$",
+    "g:ve$",
+    "g:war",
+    "g:ward",
+    "g:wardr",
+    "g:ywa",
+    "g:ywar",
+    "g:yward",
+    "hyp:1",
+    "len:17-24",
+    "tld:shop"
+   ],
+   "p": 0.3790044428469347,
+   "topFeatures": [
+    {
+     "feature": "g:-co",
+     "weight": 0.5159
+    },
+    {
+     "feature": "g:e-c",
+     "weight": 0.3761
+    },
+    {
+     "feature": "g:robe",
+     "weight": 0.2693
+    }
+   ]
+  },
+  {
+   "sld": "dvccfhh",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^dv",
+    "g:^dvc",
+    "g:^dvcc",
+    "g:ccf",
+    "g:ccfh",
+    "g:ccfhh",
+    "g:cfh",
+    "g:cfhh",
+    "g:cfhh$",
+    "g:dvc",
+    "g:dvcc",
+    "g:dvccf",
+    "g:fhh",
+    "g:fhh$",
+    "g:hh$",
+    "g:vcc",
+    "g:vccf",
+    "g:vccfh",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.7590217952410878,
+   "topFeatures": [
+    {
+     "feature": "g:hh$",
+     "weight": 0.4458
+    },
+    {
+     "feature": "g:dvc",
+     "weight": 0.4323
+    },
+    {
+     "feature": "g:vcc",
+     "weight": 0.2449
+    }
+   ]
+  },
+  {
+   "sld": "newebpay22",
+   "publicSuffix": "bid",
+   "features": [
+    "dig:1-2",
+    "g:22$",
+    "g:^ne",
+    "g:^new",
+    "g:^newe",
+    "g:ay2",
+    "g:ay22",
+    "g:ay22$",
+    "g:bpa",
+    "g:bpay",
+    "g:bpay2",
+    "g:ebp",
+    "g:ebpa",
+    "g:ebpay",
+    "g:ewe",
+    "g:eweb",
+    "g:ewebp",
+    "g:new",
+    "g:newe",
+    "g:neweb",
+    "g:pay",
+    "g:pay2",
+    "g:pay22",
+    "g:web",
+    "g:webp",
+    "g:webpa",
+    "g:y22",
+    "g:y22$",
+    "hyp:0",
+    "len:9-12",
+    "tld:bid"
+   ],
+   "p": 0.9822144616081345,
+   "topFeatures": [
+    {
+     "feature": "g:^newe",
+     "weight": 1.2298
+    },
+    {
+     "feature": "g:neweb",
+     "weight": 1.1275
+    },
+    {
+     "feature": "g:newe",
+     "weight": 0.8137
+    }
+   ]
+  },
+  {
+   "sld": "lp-1004014124",
+   "publicSuffix": "netlify.app",
+   "features": [
+    "dig:5+",
+    "g:-10",
+    "g:-100",
+    "g:-1004",
+    "g:004",
+    "g:0040",
+    "g:00401",
+    "g:014",
+    "g:0141",
+    "g:01412",
+    "g:040",
+    "g:0401",
+    "g:04014",
+    "g:100",
+    "g:1004",
+    "g:10040",
+    "g:124",
+    "g:124$",
+    "g:141",
+    "g:1412",
+    "g:14124",
+    "g:24$",
+    "g:401",
+    "g:4014",
+    "g:40141",
+    "g:412",
+    "g:4124",
+    "g:4124$",
+    "g:^lp",
+    "g:^lp-",
+    "g:^lp-1",
+    "g:lp-",
+    "g:lp-1",
+    "g:lp-10",
+    "g:p-1",
+    "g:p-10",
+    "g:p-100",
+    "hyp:1",
+    "len:13-16",
+    "tld:netlify.app"
+   ],
+   "p": 0.21267499077726643,
+   "topFeatures": [
+    {
+     "feature": "g:^lp",
+     "weight": 0.6222
+    },
+    {
+     "feature": "g:lp-",
+     "weight": 0.2175
+    }
+   ]
+  },
+  {
+   "sld": "taiwangupiao",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ta",
+    "g:^tai",
+    "g:^taiw",
+    "g:aiw",
+    "g:aiwa",
+    "g:aiwan",
+    "g:ang",
+    "g:angu",
+    "g:angup",
+    "g:ao$",
+    "g:gup",
+    "g:gupi",
+    "g:gupia",
+    "g:iao",
+    "g:iao$",
+    "g:iwa",
+    "g:iwan",
+    "g:iwang",
+    "g:ngu",
+    "g:ngup",
+    "g:ngupi",
+    "g:pia",
+    "g:piao",
+    "g:piao$",
+    "g:tai",
+    "g:taiw",
+    "g:taiwa",
+    "g:upi",
+    "g:upia",
+    "g:upiao",
+    "g:wan",
+    "g:wang",
+    "g:wangu",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.11541584536229803,
+   "topFeatures": [
+    {
+     "feature": "g:tai",
+     "weight": 0.3532
+    },
+    {
+     "feature": "g:iwan",
+     "weight": 0.2945
+    },
+    {
+     "feature": "g:taiw",
+     "weight": 0.2848
+    }
+   ]
+  },
+  {
+   "sld": "suydl",
+   "publicSuffix": "online",
+   "features": [
+    "dig:0",
+    "g:^su",
+    "g:^suy",
+    "g:^suyd",
+    "g:dl$",
+    "g:suy",
+    "g:suyd",
+    "g:suydl",
+    "g:uyd",
+    "g:uydl",
+    "g:uydl$",
+    "g:ydl",
+    "g:ydl$",
+    "hyp:0",
+    "len:5-8",
+    "tld:online"
+   ],
+   "p": 0.9211317254229038,
+   "topFeatures": [
+    {
+     "feature": "g:ydl",
+     "weight": 0.5291
+    },
+    {
+     "feature": "g:suy",
+     "weight": 0.4258
+    },
+    {
+     "feature": "g:ydl$",
+     "weight": 0.1957
+    }
+   ]
+  },
+  {
+   "sld": "sfkg",
+   "publicSuffix": "asia",
+   "features": [
+    "dig:0",
+    "g:^sf",
+    "g:^sfk",
+    "g:^sfkg",
+    "g:fkg",
+    "g:fkg$",
+    "g:kg$",
+    "g:sfk",
+    "g:sfkg",
+    "g:sfkg$",
+    "hyp:0",
+    "len:0-4",
+    "tld:asia"
+   ],
+   "p": 0.8988147540285866,
+   "topFeatures": [
+    {
+     "feature": "g:^sf",
+     "weight": 0.3803
+    },
+    {
+     "feature": "g:fkg",
+     "weight": 0.3529
+    },
+    {
+     "feature": "g:kg$",
+     "weight": 0.254
+    }
+   ]
+  },
+  {
+   "sld": "fuotobaa",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^fu",
+    "g:^fuo",
+    "g:^fuot",
+    "g:aa$",
+    "g:baa",
+    "g:baa$",
+    "g:fuo",
+    "g:fuot",
+    "g:fuoto",
+    "g:oba",
+    "g:obaa",
+    "g:obaa$",
+    "g:oto",
+    "g:otob",
+    "g:otoba",
+    "g:tob",
+    "g:toba",
+    "g:tobaa",
+    "g:uot",
+    "g:uoto",
+    "g:uotob",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9635268506618949,
+   "topFeatures": [
+    {
+     "feature": "g:uot",
+     "weight": 0.2504
+    }
+   ]
+  },
+  {
+   "sld": "drinkshops",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^dr",
+    "g:^dri",
+    "g:^drin",
+    "g:dri",
+    "g:drin",
+    "g:drink",
+    "g:hop",
+    "g:hops",
+    "g:hops$",
+    "g:ink",
+    "g:inks",
+    "g:inksh",
+    "g:ksh",
+    "g:ksho",
+    "g:kshop",
+    "g:nks",
+    "g:nksh",
+    "g:nksho",
+    "g:ops",
+    "g:ops$",
+    "g:ps$",
+    "g:rin",
+    "g:rink",
+    "g:rinks",
+    "g:sho",
+    "g:shop",
+    "g:shops",
+    "hyp:0",
+    "len:9-12",
+    "tld:shop"
+   ],
+   "p": 0.980052923841453,
+   "topFeatures": [
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    },
+    {
+     "feature": "g:sho",
+     "weight": 0.4113
+    }
+   ]
+  },
+  {
+   "sld": "meetxinyu",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^me",
+    "g:^mee",
+    "g:^meet",
+    "g:eet",
+    "g:eetx",
+    "g:eetxi",
+    "g:etx",
+    "g:etxi",
+    "g:etxin",
+    "g:iny",
+    "g:inyu",
+    "g:inyu$",
+    "g:mee",
+    "g:meet",
+    "g:meetx",
+    "g:nyu",
+    "g:nyu$",
+    "g:txi",
+    "g:txin",
+    "g:txiny",
+    "g:xin",
+    "g:xiny",
+    "g:xinyu",
+    "g:yu$",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.6373599911153888,
+   "topFeatures": [
+    {
+     "feature": "g:mee",
+     "weight": 0.6543
+    },
+    {
+     "feature": "g:xin",
+     "weight": 0.645
+    },
+    {
+     "feature": "g:meet",
+     "weight": 0.5071
+    }
+   ]
+  },
+  {
+   "sld": "fcxla",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^fc",
+    "g:^fcx",
+    "g:^fcxl",
+    "g:cxl",
+    "g:cxla",
+    "g:cxla$",
+    "g:fcx",
+    "g:fcxl",
+    "g:fcxla",
+    "g:la$",
+    "g:xla",
+    "g:xla$",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9713163238287031,
+   "topFeatures": [
+    {
+     "feature": "g:^fc",
+     "weight": 0.208
+    }
+   ]
+  },
+  {
+   "sld": "bitinah",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^bi",
+    "g:^bit",
+    "g:^biti",
+    "g:ah$",
+    "g:bit",
+    "g:biti",
+    "g:bitin",
+    "g:ina",
+    "g:inah",
+    "g:inah$",
+    "g:iti",
+    "g:itin",
+    "g:itina",
+    "g:nah",
+    "g:nah$",
+    "g:tin",
+    "g:tina",
+    "g:tinah",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.8757107138774977,
+   "topFeatures": [
+    {
+     "feature": "g:bit",
+     "weight": 1.9278
+    },
+    {
+     "feature": "g:^bit",
+     "weight": 0.4299
+    },
+    {
+     "feature": "g:inah",
+     "weight": 0.4148
+    }
+   ]
+  },
+  {
+   "sld": "adgeekzs",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ad",
+    "g:^adg",
+    "g:^adge",
+    "g:adg",
+    "g:adge",
+    "g:adgee",
+    "g:dge",
+    "g:dgee",
+    "g:dgeek",
+    "g:eek",
+    "g:eekz",
+    "g:eekzs",
+    "g:ekz",
+    "g:ekzs",
+    "g:ekzs$",
+    "g:gee",
+    "g:geek",
+    "g:geekz",
+    "g:kzs",
+    "g:kzs$",
+    "g:zs$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.0794768767361349,
+   "topFeatures": [
+    {
+     "feature": "g:zs$",
+     "weight": 0.6093
+    },
+    {
+     "feature": "g:dgee",
+     "weight": 0.4045
+    }
+   ]
+  },
+  {
+   "sld": "cxbvnd",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^cx",
+    "g:^cxb",
+    "g:^cxbv",
+    "g:bvn",
+    "g:bvnd",
+    "g:bvnd$",
+    "g:cxb",
+    "g:cxbv",
+    "g:cxbvn",
+    "g:nd$",
+    "g:vnd",
+    "g:vnd$",
+    "g:xbv",
+    "g:xbvn",
+    "g:xbvnd",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9826032838443253,
+   "topFeatures": [
+    {
+     "feature": "g:^cx",
+     "weight": 0.4123
+    },
+    {
+     "feature": "g:vnd",
+     "weight": 0.2649
+    },
+    {
+     "feature": "g:xbv",
+     "weight": 0.2434
+    }
+   ]
+  },
+  {
+   "sld": "sv2goe0o",
+   "publicSuffix": "cfd",
+   "features": [
+    "dig:1-2",
+    "g:0o$",
+    "g:2go",
+    "g:2goe",
+    "g:2goe0",
+    "g:^sv",
+    "g:^sv2",
+    "g:^sv2g",
+    "g:e0o",
+    "g:e0o$",
+    "g:goe",
+    "g:goe0",
+    "g:goe0o",
+    "g:oe0",
+    "g:oe0o",
+    "g:oe0o$",
+    "g:sv2",
+    "g:sv2g",
+    "g:sv2go",
+    "g:v2g",
+    "g:v2go",
+    "g:v2goe",
+    "hyp:0",
+    "len:5-8",
+    "tld:cfd"
+   ],
+   "p": 0.6155314381847671,
+   "topFeatures": [
+    {
+     "feature": "g:e0o",
+     "weight": 0.1935
+    }
+   ]
+  },
+  {
+   "sld": "buxvak",
+   "publicSuffix": "space",
+   "features": [
+    "dig:0",
+    "g:^bu",
+    "g:^bux",
+    "g:^buxv",
+    "g:ak$",
+    "g:bux",
+    "g:buxv",
+    "g:buxva",
+    "g:uxv",
+    "g:uxva",
+    "g:uxvak",
+    "g:vak",
+    "g:vak$",
+    "g:xva",
+    "g:xvak",
+    "g:xvak$",
+    "hyp:0",
+    "len:5-8",
+    "tld:space"
+   ],
+   "p": 0.7988342046299622,
+   "topFeatures": [
+    {
+     "feature": "g:xva",
+     "weight": 0.3956
+    },
+    {
+     "feature": "g:vak",
+     "weight": 0.3175
+    },
+    {
+     "feature": "g:^bux",
+     "weight": 0.2809
+    }
+   ]
+  },
+  {
+   "sld": "stock3352",
+   "publicSuffix": "netlify.app",
+   "features": [
+    "dig:3-4",
+    "g:335",
+    "g:3352",
+    "g:3352$",
+    "g:352",
+    "g:352$",
+    "g:52$",
+    "g:^st",
+    "g:^sto",
+    "g:^stoc",
+    "g:ck3",
+    "g:ck33",
+    "g:ck335",
+    "g:k33",
+    "g:k335",
+    "g:k3352",
+    "g:ock",
+    "g:ock3",
+    "g:ock33",
+    "g:sto",
+    "g:stoc",
+    "g:stock",
+    "g:toc",
+    "g:tock",
+    "g:tock3",
+    "hyp:0",
+    "len:9-12",
+    "tld:netlify.app"
+   ],
+   "p": 0.7634564954471961,
+   "topFeatures": [
+    {
+     "feature": "g:stoc",
+     "weight": 0.5012
+    },
+    {
+     "feature": "g:toc",
+     "weight": 0.3014
+    },
+    {
+     "feature": "g:stock",
+     "weight": 0.2884
+    }
+   ]
+  },
+  {
+   "sld": "stock781206",
+   "publicSuffix": "netlify.app",
+   "features": [
+    "dig:5+",
+    "g:06$",
+    "g:120",
+    "g:1206",
+    "g:1206$",
+    "g:206",
+    "g:206$",
+    "g:781",
+    "g:7812",
+    "g:78120",
+    "g:812",
+    "g:8120",
+    "g:81206",
+    "g:^st",
+    "g:^sto",
+    "g:^stoc",
+    "g:ck7",
+    "g:ck78",
+    "g:ck781",
+    "g:k78",
+    "g:k781",
+    "g:k7812",
+    "g:ock",
+    "g:ock7",
+    "g:ock78",
+    "g:sto",
+    "g:stoc",
+    "g:stock",
+    "g:toc",
+    "g:tock",
+    "g:tock7",
+    "hyp:0",
+    "len:9-12",
+    "tld:netlify.app"
+   ],
+   "p": 0.3172202512162285,
+   "topFeatures": [
+    {
+     "feature": "g:stoc",
+     "weight": 0.5012
+    },
+    {
+     "feature": "g:06$",
+     "weight": 0.3862
+    },
+    {
+     "feature": "g:toc",
+     "weight": 0.3014
+    }
+   ]
+  },
+  {
+   "sld": "hwuijv",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^hw",
+    "g:^hwu",
+    "g:^hwui",
+    "g:hwu",
+    "g:hwui",
+    "g:hwuij",
+    "g:ijv",
+    "g:ijv$",
+    "g:jv$",
+    "g:uij",
+    "g:uijv",
+    "g:uijv$",
+    "g:wui",
+    "g:wuij",
+    "g:wuijv",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9981215423244566,
+   "topFeatures": [
+    {
+     "feature": "g:jv$",
+     "weight": 0.8526
+    },
+    {
+     "feature": "g:wui",
+     "weight": 0.3736
+    },
+    {
+     "feature": "g:^hw",
+     "weight": 0.3216
+    }
+   ]
+  },
+  {
+   "sld": "tw-ybb",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:-yb",
+    "g:-ybb",
+    "g:-ybb$",
+    "g:^tw",
+    "g:^tw-",
+    "g:^tw-y",
+    "g:bb$",
+    "g:tw-",
+    "g:tw-y",
+    "g:tw-yb",
+    "g:w-y",
+    "g:w-yb",
+    "g:w-ybb",
+    "g:ybb",
+    "g:ybb$",
+    "hyp:1",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9995693241197062,
+   "topFeatures": [
+    {
+     "feature": "g:^tw",
+     "weight": 1.9772
+    },
+    {
+     "feature": "g:tw-",
+     "weight": 1.1932
+    },
+    {
+     "feature": "g:^tw-",
+     "weight": 0.7414
+    }
+   ]
+  },
+  {
+   "sld": "stargo",
+   "publicSuffix": "lol",
+   "features": [
+    "dig:0",
+    "g:^st",
+    "g:^sta",
+    "g:^star",
+    "g:arg",
+    "g:argo",
+    "g:argo$",
+    "g:go$",
+    "g:rgo",
+    "g:rgo$",
+    "g:sta",
+    "g:star",
+    "g:starg",
+    "g:tar",
+    "g:targ",
+    "g:targo",
+    "hyp:0",
+    "len:5-8",
+    "tld:lol"
+   ],
+   "p": 0.49113193005374706,
+   "topFeatures": [
+    {
+     "feature": "g:^star",
+     "weight": 0.7481
+    },
+    {
+     "feature": "g:star",
+     "weight": 0.5754
+    },
+    {
+     "feature": "g:argo",
+     "weight": 0.289
+    }
+   ]
+  },
+  {
+   "sld": "largefz",
+   "publicSuffix": "top",
+   "features": [
+    "dig:0",
+    "g:^la",
+    "g:^lar",
+    "g:^larg",
+    "g:arg",
+    "g:arge",
+    "g:argef",
+    "g:efz",
+    "g:efz$",
+    "g:fz$",
+    "g:gef",
+    "g:gefz",
+    "g:gefz$",
+    "g:lar",
+    "g:larg",
+    "g:large",
+    "g:rge",
+    "g:rgef",
+    "g:rgefz",
+    "hyp:0",
+    "len:5-8",
+    "tld:top"
+   ],
+   "p": 0.9346322427396134,
+   "topFeatures": [
+    {
+     "feature": "g:fz$",
+     "weight": 0.4695
+    }
+   ]
+  },
+  {
+   "sld": "xolvxq",
+   "publicSuffix": "space",
+   "features": [
+    "dig:0",
+    "g:^xo",
+    "g:^xol",
+    "g:^xolv",
+    "g:lvx",
+    "g:lvxq",
+    "g:lvxq$",
+    "g:olv",
+    "g:olvx",
+    "g:olvxq",
+    "g:vxq",
+    "g:vxq$",
+    "g:xol",
+    "g:xolv",
+    "g:xolvx",
+    "g:xq$",
+    "hyp:0",
+    "len:5-8",
+    "tld:space"
+   ],
+   "p": 0.9232413074152777,
+   "topFeatures": [
+    {
+     "feature": "g:xq$",
+     "weight": 0.5023
+    },
+    {
+     "feature": "g:xol",
+     "weight": 0.3475
+    },
+    {
+     "feature": "g:^xol",
+     "weight": 0.2812
+    }
+   ]
+  },
+  {
+   "sld": "dzmqmx",
+   "publicSuffix": "icu",
+   "features": [
+    "dig:0",
+    "g:^dz",
+    "g:^dzm",
+    "g:^dzmq",
+    "g:dzm",
+    "g:dzmq",
+    "g:dzmqm",
+    "g:mqm",
+    "g:mqmx",
+    "g:mqmx$",
+    "g:mx$",
+    "g:qmx",
+    "g:qmx$",
+    "g:zmq",
+    "g:zmqm",
+    "g:zmqmx",
+    "hyp:0",
+    "len:5-8",
+    "tld:icu"
+   ],
+   "p": 0.9173234401753606,
+   "topFeatures": []
+  },
+  {
+   "sld": "vwxbi",
+   "publicSuffix": "online",
+   "features": [
+    "dig:0",
+    "g:^vw",
+    "g:^vwx",
+    "g:^vwxb",
+    "g:bi$",
+    "g:vwx",
+    "g:vwxb",
+    "g:vwxbi",
+    "g:wxb",
+    "g:wxbi",
+    "g:wxbi$",
+    "g:xbi",
+    "g:xbi$",
+    "hyp:0",
+    "len:5-8",
+    "tld:online"
+   ],
+   "p": 0.9387004547897796,
+   "topFeatures": [
+    {
+     "feature": "g:xbi",
+     "weight": 0.3483
+    },
+    {
+     "feature": "g:^vw",
+     "weight": 0.341
+    }
+   ]
+  },
+  {
+   "sld": "hxrbwu",
+   "publicSuffix": "icu",
+   "features": [
+    "dig:0",
+    "g:^hx",
+    "g:^hxr",
+    "g:^hxrb",
+    "g:bwu",
+    "g:bwu$",
+    "g:hxr",
+    "g:hxrb",
+    "g:hxrbw",
+    "g:rbw",
+    "g:rbwu",
+    "g:rbwu$",
+    "g:wu$",
+    "g:xrb",
+    "g:xrbw",
+    "g:xrbwu",
+    "hyp:0",
+    "len:5-8",
+    "tld:icu"
+   ],
+   "p": 0.9711430804165465,
+   "topFeatures": [
+    {
+     "feature": "g:wu$",
+     "weight": 0.3146
+    },
+    {
+     "feature": "g:^hx",
+     "weight": 0.3117
+    },
+    {
+     "feature": "g:bwu",
+     "weight": 0.2042
+    }
+   ]
+  },
+  {
+   "sld": "ionmw",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^io",
+    "g:^ion",
+    "g:^ionm",
+    "g:ion",
+    "g:ionm",
+    "g:ionmw",
+    "g:mw$",
+    "g:nmw",
+    "g:nmw$",
+    "g:onm",
+    "g:onmw",
+    "g:onmw$",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9908727710179365,
+   "topFeatures": [
+    {
+     "feature": "g:^io",
+     "weight": 0.4981
+    },
+    {
+     "feature": "g:onm",
+     "weight": 0.2568
+    }
+   ]
+  },
+  {
+   "sld": "shopkuantokustatw",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^sh",
+    "g:^sho",
+    "g:^shop",
+    "g:ant",
+    "g:anto",
+    "g:antok",
+    "g:atw",
+    "g:atw$",
+    "g:hop",
+    "g:hopk",
+    "g:hopku",
+    "g:kua",
+    "g:kuan",
+    "g:kuant",
+    "g:kus",
+    "g:kust",
+    "g:kusta",
+    "g:nto",
+    "g:ntok",
+    "g:ntoku",
+    "g:oku",
+    "g:okus",
+    "g:okust",
+    "g:opk",
+    "g:opku",
+    "g:opkua",
+    "g:pku",
+    "g:pkua",
+    "g:pkuan",
+    "g:sho",
+    "g:shop",
+    "g:shopk",
+    "g:sta",
+    "g:stat",
+    "g:statw",
+    "g:tat",
+    "g:tatw",
+    "g:tatw$",
+    "g:tok",
+    "g:toku",
+    "g:tokus",
+    "g:tw$",
+    "g:uan",
+    "g:uant",
+    "g:uanto",
+    "g:ust",
+    "g:usta",
+    "g:ustat",
+    "hyp:0",
+    "len:17-24",
+    "tld:com"
+   ],
+   "p": 0.9564252174023574,
+   "topFeatures": [
+    {
+     "feature": "g:tw$",
+     "weight": 2.9026
+    },
+    {
+     "feature": "g:shop",
+     "weight": 1.3229
+    },
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    }
+   ]
+  },
+  {
+   "sld": "tw-jslke",
+   "publicSuffix": "cyou",
+   "features": [
+    "dig:0",
+    "g:-js",
+    "g:-jsl",
+    "g:-jslk",
+    "g:^tw",
+    "g:^tw-",
+    "g:^tw-j",
+    "g:jsl",
+    "g:jslk",
+    "g:jslke",
+    "g:ke$",
+    "g:lke",
+    "g:lke$",
+    "g:slk",
+    "g:slke",
+    "g:slke$",
+    "g:tw-",
+    "g:tw-j",
+    "g:tw-js",
+    "g:w-j",
+    "g:w-js",
+    "g:w-jsl",
+    "hyp:1",
+    "len:5-8",
+    "tld:cyou"
+   ],
+   "p": 0.9987959071514715,
+   "topFeatures": [
+    {
+     "feature": "g:^tw",
+     "weight": 1.9772
+    },
+    {
+     "feature": "g:tw-",
+     "weight": 1.1932
+    },
+    {
+     "feature": "g:^tw-",
+     "weight": 0.7414
+    }
+   ]
+  },
+  {
+   "sld": "tw-rxx",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:-rx",
+    "g:-rxx",
+    "g:-rxx$",
+    "g:^tw",
+    "g:^tw-",
+    "g:^tw-r",
+    "g:rxx",
+    "g:rxx$",
+    "g:tw-",
+    "g:tw-r",
+    "g:tw-rx",
+    "g:w-r",
+    "g:w-rx",
+    "g:w-rxx",
+    "g:xx$",
+    "hyp:1",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9996575779374319,
+   "topFeatures": [
+    {
+     "feature": "g:^tw",
+     "weight": 1.9772
+    },
+    {
+     "feature": "g:tw-",
+     "weight": 1.1932
+    },
+    {
+     "feature": "g:^tw-",
+     "weight": 0.7414
+    }
+   ]
+  },
+  {
+   "sld": "yl22829",
+   "publicSuffix": "com",
+   "features": [
+    "dig:5+",
+    "g:228",
+    "g:2282",
+    "g:22829",
+    "g:282",
+    "g:2829",
+    "g:2829$",
+    "g:29$",
+    "g:829",
+    "g:829$",
+    "g:^yl",
+    "g:^yl2",
+    "g:^yl22",
+    "g:l22",
+    "g:l228",
+    "g:l2282",
+    "g:yl2",
+    "g:yl22",
+    "g:yl228",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.3212624801384401,
+   "topFeatures": [
+    {
+     "feature": "g:^yl",
+     "weight": 0.952
+    }
+   ]
+  },
+  {
+   "sld": "pzumf",
+   "publicSuffix": "xyz",
+   "features": [
+    "dig:0",
+    "g:^pz",
+    "g:^pzu",
+    "g:^pzum",
+    "g:mf$",
+    "g:pzu",
+    "g:pzum",
+    "g:pzumf",
+    "g:umf",
+    "g:umf$",
+    "g:zum",
+    "g:zumf",
+    "g:zumf$",
+    "hyp:0",
+    "len:5-8",
+    "tld:xyz"
+   ],
+   "p": 0.9423629007078468,
+   "topFeatures": [
+    {
+     "feature": "g:^pz",
+     "weight": 0.3335
+    }
+   ]
+  },
+  {
+   "sld": "qwfdo",
+   "publicSuffix": "asia",
+   "features": [
+    "dig:0",
+    "g:^qw",
+    "g:^qwf",
+    "g:^qwfd",
+    "g:do$",
+    "g:fdo",
+    "g:fdo$",
+    "g:qwf",
+    "g:qwfd",
+    "g:qwfdo",
+    "g:wfd",
+    "g:wfdo",
+    "g:wfdo$",
+    "hyp:0",
+    "len:5-8",
+    "tld:asia"
+   ],
+   "p": 0.9626200384407737,
+   "topFeatures": [
+    {
+     "feature": "g:wfd",
+     "weight": 0.3641
+    },
+    {
+     "feature": "g:fdo$",
+     "weight": 0.2843
+    },
+    {
+     "feature": "g:fdo",
+     "weight": 0.2341
+    }
+   ]
+  },
+  {
+   "sld": "btccgex",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^bt",
+    "g:^btc",
+    "g:^btcc",
+    "g:btc",
+    "g:btcc",
+    "g:btccg",
+    "g:ccg",
+    "g:ccge",
+    "g:ccgex",
+    "g:cge",
+    "g:cgex",
+    "g:cgex$",
+    "g:ex$",
+    "g:gex",
+    "g:gex$",
+    "g:tcc",
+    "g:tccg",
+    "g:tccge",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.9734734388062375,
+   "topFeatures": [
+    {
+     "feature": "g:btc",
+     "weight": 1.1243
+    },
+    {
+     "feature": "g:^bt",
+     "weight": 0.574
+    },
+    {
+     "feature": "g:ex$",
+     "weight": 0.5418
+    }
+   ]
+  },
+  {
+   "sld": "qjtyc",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^qj",
+    "g:^qjt",
+    "g:^qjty",
+    "g:jty",
+    "g:jtyc",
+    "g:jtyc$",
+    "g:qjt",
+    "g:qjty",
+    "g:qjtyc",
+    "g:tyc",
+    "g:tyc$",
+    "g:yc$",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.996370137341683,
+   "topFeatures": [
+    {
+     "feature": "g:^qj",
+     "weight": 0.447
+    },
+    {
+     "feature": "g:yc$",
+     "weight": 0.4425
+    },
+    {
+     "feature": "g:tyc$",
+     "weight": 0.2952
+    }
+   ]
+  },
+  {
+   "sld": "qhesny",
+   "publicSuffix": "icu",
+   "features": [
+    "dig:0",
+    "g:^qh",
+    "g:^qhe",
+    "g:^qhes",
+    "g:esn",
+    "g:esny",
+    "g:esny$",
+    "g:hes",
+    "g:hesn",
+    "g:hesny",
+    "g:ny$",
+    "g:qhe",
+    "g:qhes",
+    "g:qhesn",
+    "g:sny",
+    "g:sny$",
+    "hyp:0",
+    "len:5-8",
+    "tld:icu"
+   ],
+   "p": 0.9645768518261332,
+   "topFeatures": [
+    {
+     "feature": "g:^qh",
+     "weight": 0.7609
+    },
+    {
+     "feature": "g:qhe",
+     "weight": 0.3643
+    },
+    {
+     "feature": "g:esn",
+     "weight": 0.1892
+    }
+   ]
+  },
+  {
+   "sld": "wt3qmx95",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:3-4",
+    "g:3qm",
+    "g:3qmx",
+    "g:3qmx9",
+    "g:95$",
+    "g:^wt",
+    "g:^wt3",
+    "g:^wt3q",
+    "g:mx9",
+    "g:mx95",
+    "g:mx95$",
+    "g:qmx",
+    "g:qmx9",
+    "g:qmx95",
+    "g:t3q",
+    "g:t3qm",
+    "g:t3qmx",
+    "g:wt3",
+    "g:wt3q",
+    "g:wt3qm",
+    "g:x95",
+    "g:x95$",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9800490136279819,
+   "topFeatures": [
+    {
+     "feature": "g:95$",
+     "weight": 0.2163
+    }
+   ]
+  },
+  {
+   "sld": "zgsfwe",
+   "publicSuffix": "asia",
+   "features": [
+    "dig:0",
+    "g:^zg",
+    "g:^zgs",
+    "g:^zgsf",
+    "g:fwe",
+    "g:fwe$",
+    "g:gsf",
+    "g:gsfw",
+    "g:gsfwe",
+    "g:sfw",
+    "g:sfwe",
+    "g:sfwe$",
+    "g:we$",
+    "g:zgs",
+    "g:zgsf",
+    "g:zgsfw",
+    "hyp:0",
+    "len:5-8",
+    "tld:asia"
+   ],
+   "p": 0.9727857730454882,
+   "topFeatures": [
+    {
+     "feature": "g:gsf",
+     "weight": 0.3368
+    }
+   ]
+  },
+  {
+   "sld": "emsaed",
+   "publicSuffix": "asia",
+   "features": [
+    "dig:0",
+    "g:^em",
+    "g:^ems",
+    "g:^emsa",
+    "g:aed",
+    "g:aed$",
+    "g:ed$",
+    "g:ems",
+    "g:emsa",
+    "g:emsae",
+    "g:msa",
+    "g:msae",
+    "g:msaed",
+    "g:sae",
+    "g:saed",
+    "g:saed$",
+    "hyp:0",
+    "len:5-8",
+    "tld:asia"
+   ],
+   "p": 0.909884378034181,
+   "topFeatures": [
+    {
+     "feature": "g:sae",
+     "weight": 0.6929
+    },
+    {
+     "feature": "g:aed",
+     "weight": 0.2975
+    }
+   ]
+  },
+  {
+   "sld": "ywhijw",
+   "publicSuffix": "website",
+   "features": [
+    "dig:0",
+    "g:^yw",
+    "g:^ywh",
+    "g:^ywhi",
+    "g:hij",
+    "g:hijw",
+    "g:hijw$",
+    "g:ijw",
+    "g:ijw$",
+    "g:jw$",
+    "g:whi",
+    "g:whij",
+    "g:whijw",
+    "g:ywh",
+    "g:ywhi",
+    "g:ywhij",
+    "hyp:0",
+    "len:5-8",
+    "tld:website"
+   ],
+   "p": 0.9860086245351958,
+   "topFeatures": [
+    {
+     "feature": "g:jw$",
+     "weight": 0.5372
+    },
+    {
+     "feature": "g:^yw",
+     "weight": 0.346
+    }
+   ]
+  },
+  {
+   "sld": "yvcwkwfa",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^yv",
+    "g:^yvc",
+    "g:^yvcw",
+    "g:cwk",
+    "g:cwkw",
+    "g:cwkwf",
+    "g:fa$",
+    "g:kwf",
+    "g:kwfa",
+    "g:kwfa$",
+    "g:vcw",
+    "g:vcwk",
+    "g:vcwkw",
+    "g:wfa",
+    "g:wfa$",
+    "g:wkw",
+    "g:wkwf",
+    "g:wkwfa",
+    "g:yvc",
+    "g:yvcw",
+    "g:yvcwk",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9921356815733778,
+   "topFeatures": [
+    {
+     "feature": "g:^yv",
+     "weight": 0.4073
+    }
+   ]
+  },
+  {
+   "sld": "aucnsk",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^au",
+    "g:^auc",
+    "g:^aucn",
+    "g:auc",
+    "g:aucn",
+    "g:aucns",
+    "g:cns",
+    "g:cnsk",
+    "g:cnsk$",
+    "g:nsk",
+    "g:nsk$",
+    "g:sk$",
+    "g:ucn",
+    "g:ucns",
+    "g:ucnsk",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.4146255267406036,
+   "topFeatures": [
+    {
+     "feature": "g:cns",
+     "weight": 0.2048
+    }
+   ]
+  },
+  {
+   "sld": "zjwgn",
+   "publicSuffix": "shop",
+   "features": [
+    "dig:0",
+    "g:^zj",
+    "g:^zjw",
+    "g:^zjwg",
+    "g:gn$",
+    "g:jwg",
+    "g:jwgn",
+    "g:jwgn$",
+    "g:wgn",
+    "g:wgn$",
+    "g:zjw",
+    "g:zjwg",
+    "g:zjwgn",
+    "hyp:0",
+    "len:5-8",
+    "tld:shop"
+   ],
+   "p": 0.9804535962539516,
+   "topFeatures": [
+    {
+     "feature": "g:jwg",
+     "weight": 0.2694
+    }
+   ]
+  },
+  {
+   "sld": "zalora22",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:1-2",
+    "g:22$",
+    "g:^za",
+    "g:^zal",
+    "g:^zalo",
+    "g:a22",
+    "g:a22$",
+    "g:alo",
+    "g:alor",
+    "g:alora",
+    "g:lor",
+    "g:lora",
+    "g:lora2",
+    "g:ora",
+    "g:ora2",
+    "g:ora22",
+    "g:ra2",
+    "g:ra22",
+    "g:ra22$",
+    "g:zal",
+    "g:zalo",
+    "g:zalor",
+    "hyp:0",
+    "len:5-8",
+    "tld:tw"
+   ],
+   "p": 0.6589287476274209,
+   "topFeatures": [
+    {
+     "feature": "g:alor",
+     "weight": 0.6019
+    },
+    {
+     "feature": "g:22$",
+     "weight": 0.3213
+    }
+   ]
+  },
+  {
+   "sld": "fetcgov-netj",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:-ne",
+    "g:-net",
+    "g:-netj",
+    "g:^fe",
+    "g:^fet",
+    "g:^fetc",
+    "g:cgo",
+    "g:cgov",
+    "g:cgov-",
+    "g:etc",
+    "g:etcg",
+    "g:etcgo",
+    "g:etj",
+    "g:etj$",
+    "g:fet",
+    "g:fetc",
+    "g:fetcg",
+    "g:gov",
+    "g:gov-",
+    "g:gov-n",
+    "g:net",
+    "g:netj",
+    "g:netj$",
+    "g:ov-",
+    "g:ov-n",
+    "g:ov-ne",
+    "g:tcg",
+    "g:tcgo",
+    "g:tcgov",
+    "g:tj$",
+    "g:v-n",
+    "g:v-ne",
+    "g:v-net",
+    "hyp:1",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.4437698685787501,
+   "topFeatures": [
+    {
+     "feature": "g:^fetc",
+     "weight": 0.4303
+    },
+    {
+     "feature": "g:fetc",
+     "weight": 0.4207
+    },
+    {
+     "feature": "g:-ne",
+     "weight": 0.3665
+    }
+   ]
+  },
+  {
+   "sld": "smilewanted",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^sm",
+    "g:^smi",
+    "g:^smil",
+    "g:ant",
+    "g:ante",
+    "g:anted",
+    "g:ed$",
+    "g:ewa",
+    "g:ewan",
+    "g:ewant",
+    "g:ile",
+    "g:ilew",
+    "g:ilewa",
+    "g:lew",
+    "g:lewa",
+    "g:lewan",
+    "g:mil",
+    "g:mile",
+    "g:milew",
+    "g:nte",
+    "g:nted",
+    "g:nted$",
+    "g:smi",
+    "g:smil",
+    "g:smile",
+    "g:ted",
+    "g:ted$",
+    "g:wan",
+    "g:want",
+    "g:wante",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.004924107344141861,
+   "topFeatures": []
+  },
+  {
+   "sld": "elpais",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^el",
+    "g:^elp",
+    "g:^elpa",
+    "g:ais",
+    "g:ais$",
+    "g:elp",
+    "g:elpa",
+    "g:elpai",
+    "g:is$",
+    "g:lpa",
+    "g:lpai",
+    "g:lpais",
+    "g:pai",
+    "g:pais",
+    "g:pais$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.13383404058201592,
+   "topFeatures": []
+  },
+  {
+   "sld": "ovscdns",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ov",
+    "g:^ovs",
+    "g:^ovsc",
+    "g:cdn",
+    "g:cdns",
+    "g:cdns$",
+    "g:dns",
+    "g:dns$",
+    "g:ns$",
+    "g:ovs",
+    "g:ovsc",
+    "g:ovscd",
+    "g:scd",
+    "g:scdn",
+    "g:scdns",
+    "g:vsc",
+    "g:vscd",
+    "g:vscdn",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.0015433181921003423,
+   "topFeatures": [
+    {
+     "feature": "g:ovsc",
+     "weight": 0.202
+    }
+   ]
+  },
+  {
+   "sld": "google",
+   "publicSuffix": "de",
+   "features": [
+    "dig:0",
+    "g:^go",
+    "g:^goo",
+    "g:^goog",
+    "g:gle",
+    "g:gle$",
+    "g:goo",
+    "g:goog",
+    "g:googl",
+    "g:le$",
+    "g:ogl",
+    "g:ogle",
+    "g:ogle$",
+    "g:oog",
+    "g:oogl",
+    "g:oogle",
+    "hyp:0",
+    "len:5-8",
+    "tld:de"
+   ],
+   "p": 0.0007399586641605815,
+   "topFeatures": [
+    {
+     "feature": "g:ogle",
+     "weight": 0.3742
+    },
+    {
+     "feature": "g:oogle",
+     "weight": 0.3355
+    },
+    {
+     "feature": "g:oog",
+     "weight": 0.3027
+    }
+   ]
+  },
+  {
+   "sld": "sendgrid",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:^se",
+    "g:^sen",
+    "g:^send",
+    "g:dgr",
+    "g:dgri",
+    "g:dgrid",
+    "g:end",
+    "g:endg",
+    "g:endgr",
+    "g:gri",
+    "g:grid",
+    "g:grid$",
+    "g:id$",
+    "g:ndg",
+    "g:ndgr",
+    "g:ndgri",
+    "g:rid",
+    "g:rid$",
+    "g:sen",
+    "g:send",
+    "g:sendg",
+    "hyp:0",
+    "len:5-8",
+    "tld:net"
+   ],
+   "p": 0.015514012760752597,
+   "topFeatures": [
+    {
+     "feature": "g:dgr",
+     "weight": 0.4174
+    },
+    {
+     "feature": "g:rid",
+     "weight": 0.1891
+    }
+   ]
+  },
+  {
+   "sld": "yccdn",
+   "publicSuffix": "ru",
+   "features": [
+    "dig:0",
+    "g:^yc",
+    "g:^ycc",
+    "g:^yccd",
+    "g:ccd",
+    "g:ccdn",
+    "g:ccdn$",
+    "g:cdn",
+    "g:cdn$",
+    "g:dn$",
+    "g:ycc",
+    "g:yccd",
+    "g:yccdn",
+    "hyp:0",
+    "len:5-8",
+    "tld:ru"
+   ],
+   "p": 0.00022683155661242592,
+   "topFeatures": [
+    {
+     "feature": "g:^yc",
+     "weight": 0.3124
+    }
+   ]
+  },
+  {
+   "sld": "azure-devices",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:-de",
+    "g:-dev",
+    "g:-devi",
+    "g:^az",
+    "g:^azu",
+    "g:^azur",
+    "g:azu",
+    "g:azur",
+    "g:azure",
+    "g:ces",
+    "g:ces$",
+    "g:dev",
+    "g:devi",
+    "g:devic",
+    "g:e-d",
+    "g:e-de",
+    "g:e-dev",
+    "g:es$",
+    "g:evi",
+    "g:evic",
+    "g:evice",
+    "g:ice",
+    "g:ices",
+    "g:ices$",
+    "g:re-",
+    "g:re-d",
+    "g:re-de",
+    "g:ure",
+    "g:ure-",
+    "g:ure-d",
+    "g:vic",
+    "g:vice",
+    "g:vices",
+    "g:zur",
+    "g:zure",
+    "g:zure-",
+    "hyp:1",
+    "len:13-16",
+    "tld:net"
+   ],
+   "p": 0.0082580373894038,
+   "topFeatures": [
+    {
+     "feature": "g:ure",
+     "weight": 0.2677
+    },
+    {
+     "feature": "g:-de",
+     "weight": 0.2405
+    }
+   ]
+  },
+  {
+   "sld": "nflximg",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^nf",
+    "g:^nfl",
+    "g:^nflx",
+    "g:flx",
+    "g:flxi",
+    "g:flxim",
+    "g:img",
+    "g:img$",
+    "g:lxi",
+    "g:lxim",
+    "g:lximg",
+    "g:mg$",
+    "g:nfl",
+    "g:nflx",
+    "g:nflxi",
+    "g:xim",
+    "g:ximg",
+    "g:ximg$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.08341122752456098,
+   "topFeatures": [
+    {
+     "feature": "g:lxi",
+     "weight": 0.2277
+    },
+    {
+     "feature": "g:^nf",
+     "weight": 0.2223
+    }
+   ]
+  },
+  {
+   "sld": "rakuten",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ra",
+    "g:^rak",
+    "g:^raku",
+    "g:aku",
+    "g:akut",
+    "g:akute",
+    "g:en$",
+    "g:kut",
+    "g:kute",
+    "g:kuten",
+    "g:rak",
+    "g:raku",
+    "g:rakut",
+    "g:ten",
+    "g:ten$",
+    "g:ute",
+    "g:uten",
+    "g:uten$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.6647253720305558,
+   "topFeatures": [
+    {
+     "feature": "g:uten",
+     "weight": 0.6317
+    },
+    {
+     "feature": "g:akut",
+     "weight": 0.5947
+    },
+    {
+     "feature": "g:rakut",
+     "weight": 0.5801
+    }
+   ]
+  },
+  {
+   "sld": "h264",
+   "publicSuffix": "io",
+   "features": [
+    "dig:3-4",
+    "g:264",
+    "g:264$",
+    "g:64$",
+    "g:^h2",
+    "g:^h26",
+    "g:^h264",
+    "g:h26",
+    "g:h264",
+    "g:h264$",
+    "hyp:0",
+    "len:0-4",
+    "tld:io"
+   ],
+   "p": 0.004978795765905164,
+   "topFeatures": [
+    {
+     "feature": "g:264$",
+     "weight": 0.3242
+    },
+    {
+     "feature": "g:264",
+     "weight": 0.2932
+    }
+   ]
+  },
+  {
+   "sld": "npr",
+   "publicSuffix": "org",
+   "features": [
+    "dig:0",
+    "g:^np",
+    "g:^npr",
+    "g:^npr$",
+    "g:npr",
+    "g:npr$",
+    "g:pr$",
+    "hyp:0",
+    "len:0-4",
+    "tld:org"
+   ],
+   "p": 0.017322478798307485,
+   "topFeatures": []
+  },
+  {
+   "sld": "easebar",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ea",
+    "g:^eas",
+    "g:^ease",
+    "g:ar$",
+    "g:ase",
+    "g:aseb",
+    "g:aseba",
+    "g:bar",
+    "g:bar$",
+    "g:eas",
+    "g:ease",
+    "g:easeb",
+    "g:eba",
+    "g:ebar",
+    "g:ebar$",
+    "g:seb",
+    "g:seba",
+    "g:sebar",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.03359921291775288,
+   "topFeatures": [
+    {
+     "feature": "g:seb",
+     "weight": 0.4749
+    }
+   ]
+  },
+  {
+   "sld": "alicdn",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^al",
+    "g:^ali",
+    "g:^alic",
+    "g:ali",
+    "g:alic",
+    "g:alicd",
+    "g:cdn",
+    "g:cdn$",
+    "g:dn$",
+    "g:icd",
+    "g:icdn",
+    "g:icdn$",
+    "g:lic",
+    "g:licd",
+    "g:licdn",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.005518716296771583,
+   "topFeatures": []
+  },
+  {
+   "sld": "jetbrains",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^je",
+    "g:^jet",
+    "g:^jetb",
+    "g:ain",
+    "g:ains",
+    "g:ains$",
+    "g:bra",
+    "g:brai",
+    "g:brain",
+    "g:etb",
+    "g:etbr",
+    "g:etbra",
+    "g:ins",
+    "g:ins$",
+    "g:jet",
+    "g:jetb",
+    "g:jetbr",
+    "g:ns$",
+    "g:rai",
+    "g:rain",
+    "g:rains",
+    "g:tbr",
+    "g:tbra",
+    "g:tbrai",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.08503086688588864,
+   "topFeatures": [
+    {
+     "feature": "g:tbr",
+     "weight": 0.566
+    }
+   ]
+  },
+  {
+   "sld": "wsj",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ws",
+    "g:^wsj",
+    "g:^wsj$",
+    "g:sj$",
+    "g:wsj",
+    "g:wsj$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.09101733836790445,
+   "topFeatures": []
+  },
+  {
+   "sld": "example",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ex",
+    "g:^exa",
+    "g:^exam",
+    "g:amp",
+    "g:ampl",
+    "g:ample",
+    "g:exa",
+    "g:exam",
+    "g:examp",
+    "g:le$",
+    "g:mpl",
+    "g:mple",
+    "g:mple$",
+    "g:ple",
+    "g:ple$",
+    "g:xam",
+    "g:xamp",
+    "g:xampl",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.011734988995385302,
+   "topFeatures": []
+  },
+  {
+   "sld": "nexusmods",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ne",
+    "g:^nex",
+    "g:^nexu",
+    "g:ds$",
+    "g:exu",
+    "g:exus",
+    "g:exusm",
+    "g:mod",
+    "g:mods",
+    "g:mods$",
+    "g:nex",
+    "g:nexu",
+    "g:nexus",
+    "g:ods",
+    "g:ods$",
+    "g:smo",
+    "g:smod",
+    "g:smods",
+    "g:usm",
+    "g:usmo",
+    "g:usmod",
+    "g:xus",
+    "g:xusm",
+    "g:xusmo",
+    "hyp:0",
+    "len:9-12",
+    "tld:com"
+   ],
+   "p": 0.24000064021334575,
+   "topFeatures": [
+    {
+     "feature": "g:exu",
+     "weight": 1.0069
+    },
+    {
+     "feature": "g:nex",
+     "weight": 0.7567
+    },
+    {
+     "feature": "g:^nexu",
+     "weight": 0.3445
+    }
+   ]
+  },
+  {
+   "sld": "x",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^x$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.11728702038314158,
+   "topFeatures": []
+  },
+  {
+   "sld": "onetrust",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^on",
+    "g:^one",
+    "g:^onet",
+    "g:etr",
+    "g:etru",
+    "g:etrus",
+    "g:net",
+    "g:netr",
+    "g:netru",
+    "g:one",
+    "g:onet",
+    "g:onetr",
+    "g:rus",
+    "g:rust",
+    "g:rust$",
+    "g:st$",
+    "g:tru",
+    "g:trus",
+    "g:trust",
+    "g:ust",
+    "g:ust$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.11606060407928258,
+   "topFeatures": [
+    {
+     "feature": "g:^onet",
+     "weight": 0.3744
+    },
+    {
+     "feature": "g:netr",
+     "weight": 0.3543
+    },
+    {
+     "feature": "g:onet",
+     "weight": 0.3084
+    }
+   ]
+  },
+  {
+   "sld": "amemv",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^am",
+    "g:^ame",
+    "g:^amem",
+    "g:ame",
+    "g:amem",
+    "g:amemv",
+    "g:emv",
+    "g:emv$",
+    "g:mem",
+    "g:memv",
+    "g:memv$",
+    "g:mv$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com"
+   ],
+   "p": 0.7129641463583936,
+   "topFeatures": [
+    {
+     "feature": "g:^ame",
+     "weight": 0.3302
+    },
+    {
+     "feature": "g:mem",
+     "weight": 0.2791
+    },
+    {
+     "feature": "g:amem",
+     "weight": 0.2762
+    }
+   ]
+  },
+  {
+   "sld": "safebrowsing",
+   "publicSuffix": "apple",
+   "features": [
+    "dig:0",
+    "g:^sa",
+    "g:^saf",
+    "g:^safe",
+    "g:afe",
+    "g:afeb",
+    "g:afebr",
+    "g:bro",
+    "g:brow",
+    "g:brows",
+    "g:ebr",
+    "g:ebro",
+    "g:ebrow",
+    "g:feb",
+    "g:febr",
+    "g:febro",
+    "g:ing",
+    "g:ing$",
+    "g:ng$",
+    "g:ows",
+    "g:owsi",
+    "g:owsin",
+    "g:row",
+    "g:rows",
+    "g:rowsi",
+    "g:saf",
+    "g:safe",
+    "g:safeb",
+    "g:sin",
+    "g:sing",
+    "g:sing$",
+    "g:wsi",
+    "g:wsin",
+    "g:wsing",
+    "hyp:0",
+    "len:9-12",
+    "tld:apple"
+   ],
+   "p": 0.009046622532956608,
+   "topFeatures": [
+    {
+     "feature": "g:^saf",
+     "weight": 0.589
+    },
+    {
+     "feature": "g:^safe",
+     "weight": 0.4599
+    }
+   ]
+  },
+  {
+   "sld": "ibm",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ib",
+    "g:^ibm",
+    "g:^ibm$",
+    "g:bm$",
+    "g:ibm",
+    "g:ibm$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.14323512646853692,
+   "topFeatures": [
+    {
+     "feature": "g:bm$",
+     "weight": 0.2297
+    }
+   ]
+  },
+  {
+   "sld": "tencent-cloud",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:-cl",
+    "g:-clo",
+    "g:-clou",
+    "g:^te",
+    "g:^ten",
+    "g:^tenc",
+    "g:cen",
+    "g:cent",
+    "g:cent-",
+    "g:clo",
+    "g:clou",
+    "g:cloud",
+    "g:enc",
+    "g:ence",
+    "g:encen",
+    "g:ent",
+    "g:ent-",
+    "g:ent-c",
+    "g:lou",
+    "g:loud",
+    "g:loud$",
+    "g:nce",
+    "g:ncen",
+    "g:ncent",
+    "g:nt-",
+    "g:nt-c",
+    "g:nt-cl",
+    "g:oud",
+    "g:oud$",
+    "g:t-c",
+    "g:t-cl",
+    "g:t-clo",
+    "g:ten",
+    "g:tenc",
+    "g:tence",
+    "g:ud$",
+    "hyp:1",
+    "len:13-16",
+    "tld:net"
+   ],
+   "p": 0.004518816943059531,
+   "topFeatures": [
+    {
+     "feature": "g:t-c",
+     "weight": 0.3706
+    },
+    {
+     "feature": "g:ent-",
+     "weight": 0.2933
+    },
+    {
+     "feature": "g:-clo",
+     "weight": 0.2442
+    }
+   ]
+  },
+  {
+   "sld": "adsafeprotected",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ad",
+    "g:^ads",
+    "g:^adsa",
+    "g:ads",
+    "g:adsa",
+    "g:adsaf",
+    "g:afe",
+    "g:afep",
+    "g:afepr",
+    "g:cte",
+    "g:cted",
+    "g:cted$",
+    "g:dsa",
+    "g:dsaf",
+    "g:dsafe",
+    "g:ect",
+    "g:ecte",
+    "g:ected",
+    "g:ed$",
+    "g:epr",
+    "g:epro",
+    "g:eprot",
+    "g:fep",
+    "g:fepr",
+    "g:fepro",
+    "g:ote",
+    "g:otec",
+    "g:otect",
+    "g:pro",
+    "g:prot",
+    "g:prote",
+    "g:rot",
+    "g:rote",
+    "g:rotec",
+    "g:saf",
+    "g:safe",
+    "g:safep",
+    "g:tec",
+    "g:tect",
+    "g:tecte",
+    "g:ted",
+    "g:ted$",
+    "hyp:0",
+    "len:13-16",
+    "tld:com"
+   ],
+   "p": 0.0506289579613606,
+   "topFeatures": [
+    {
+     "feature": "g:dsa",
+     "weight": 0.4804
+    },
+    {
+     "feature": "g:cte",
+     "weight": 0.3921
+    },
+    {
+     "feature": "g:fep",
+     "weight": 0.3186
+    }
+   ]
+  },
+  {
+   "sld": "mynetname",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:^my",
+    "g:^myn",
+    "g:^myne",
+    "g:ame",
+    "g:ame$",
+    "g:etn",
+    "g:etna",
+    "g:etnam",
+    "g:me$",
+    "g:myn",
+    "g:myne",
+    "g:mynet",
+    "g:nam",
+    "g:name",
+    "g:name$",
+    "g:net",
+    "g:netn",
+    "g:netna",
+    "g:tna",
+    "g:tnam",
+    "g:tname",
+    "g:yne",
+    "g:ynet",
+    "g:ynetn",
+    "hyp:0",
+    "len:9-12",
+    "tld:net"
+   ],
+   "p": 0.007260093465445871,
+   "topFeatures": [
+    {
+     "feature": "g:etnam",
+     "weight": 0.2134
+    },
+    {
+     "feature": "g:etn",
+     "weight": 0.2067
+    }
+   ]
+  },
+  {
+   "sld": "focus",
+   "publicSuffix": "de",
+   "features": [
+    "dig:0",
+    "g:^fo",
+    "g:^foc",
+    "g:^focu",
+    "g:cus",
+    "g:cus$",
+    "g:foc",
+    "g:focu",
+    "g:focus",
+    "g:ocu",
+    "g:ocus",
+    "g:ocus$",
+    "g:us$",
+    "hyp:0",
+    "len:5-8",
+    "tld:de"
+   ],
+   "p": 0.002301302631843167,
+   "topFeatures": [
+    {
+     "feature": "g:^focu",
+     "weight": 0.3386
+    }
+   ]
+  },
+  {
+   "sld": "yandex",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:^ya",
+    "g:^yan",
+    "g:^yand",
+    "g:and",
+    "g:ande",
+    "g:andex",
+    "g:dex",
+    "g:dex$",
+    "g:ex$",
+    "g:nde",
+    "g:ndex",
+    "g:ndex$",
+    "g:yan",
+    "g:yand",
+    "g:yande",
+    "hyp:0",
+    "len:5-8",
+    "tld:net"
+   ],
+   "p": 0.07319771862228834,
+   "topFeatures": [
+    {
+     "feature": "g:dex",
+     "weight": 1.4221
+    },
+    {
+     "feature": "g:ex$",
+     "weight": 0.5418
+    },
+    {
+     "feature": "g:ande",
+     "weight": 0.4543
+    }
+   ]
+  },
+  {
+   "sld": "yelp",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ye",
+    "g:^yel",
+    "g:^yelp",
+    "g:elp",
+    "g:elp$",
+    "g:lp$",
+    "g:yel",
+    "g:yelp",
+    "g:yelp$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.10482039616240822,
+   "topFeatures": [
+    {
+     "feature": "g:^ye",
+     "weight": 0.4412
+    }
+   ]
+  },
+  {
+   "sld": "mail",
+   "publicSuffix": "ru",
+   "features": [
+    "dig:0",
+    "g:^ma",
+    "g:^mai",
+    "g:^mail",
+    "g:ail",
+    "g:ail$",
+    "g:il$",
+    "g:mai",
+    "g:mail",
+    "g:mail$",
+    "hyp:0",
+    "len:0-4",
+    "tld:ru"
+   ],
+   "p": 5.684212648063685e-05,
+   "topFeatures": []
+  },
+  {
+   "sld": "bidswitch",
+   "publicSuffix": "net",
+   "features": [
+    "dig:0",
+    "g:^bi",
+    "g:^bid",
+    "g:^bids",
+    "g:bid",
+    "g:bids",
+    "g:bidsw",
+    "g:ch$",
+    "g:dsw",
+    "g:dswi",
+    "g:dswit",
+    "g:ids",
+    "g:idsw",
+    "g:idswi",
+    "g:itc",
+    "g:itch",
+    "g:itch$",
+    "g:swi",
+    "g:swit",
+    "g:switc",
+    "g:tch",
+    "g:tch$",
+    "g:wit",
+    "g:witc",
+    "g:witch",
+    "hyp:0",
+    "len:9-12",
+    "tld:net"
+   ],
+   "p": 0.0020324556769923696,
+   "topFeatures": [
+    {
+     "feature": "g:swi",
+     "weight": 0.2002
+    },
+    {
+     "feature": "g:^bi",
+     "weight": 0.1995
+    }
+   ]
+  },
+  {
+   "sld": "icook",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^ic",
+    "g:^ico",
+    "g:^icoo",
+    "g:coo",
+    "g:cook",
+    "g:cook$",
+    "g:ico",
+    "g:icoo",
+    "g:icook",
+    "g:ok$",
+    "g:ook",
+    "g:ook$",
+    "hyp:0",
+    "len:5-8",
+    "tld:tw"
+   ],
+   "p": 0.332238941350041,
+   "topFeatures": []
+  },
+  {
+   "sld": "cycc",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^cy",
+    "g:^cyc",
+    "g:^cycc",
+    "g:cc$",
+    "g:cyc",
+    "g:cycc",
+    "g:cycc$",
+    "g:ycc",
+    "g:ycc$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.010661725896785728,
+   "topFeatures": []
+  },
+  {
+   "sld": "kpprc",
+   "publicSuffix": "edu.tw",
+   "features": [
+    "dig:0",
+    "g:^kp",
+    "g:^kpp",
+    "g:^kppr",
+    "g:kpp",
+    "g:kppr",
+    "g:kpprc",
+    "g:ppr",
+    "g:pprc",
+    "g:pprc$",
+    "g:prc",
+    "g:prc$",
+    "g:rc$",
+    "hyp:0",
+    "len:5-8",
+    "tld:edu.tw"
+   ],
+   "p": 0.146605577584939,
+   "topFeatures": [
+    {
+     "feature": "g:^kp",
+     "weight": 0.2097
+    }
+   ]
+  },
+  {
+   "sld": "post",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^po",
+    "g:^pos",
+    "g:^post",
+    "g:ost",
+    "g:ost$",
+    "g:pos",
+    "g:post",
+    "g:post$",
+    "g:st$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.0007954744800920872,
+   "topFeatures": []
+  },
+  {
+   "sld": "nccu",
+   "publicSuffix": "edu.tw",
+   "features": [
+    "dig:0",
+    "g:^nc",
+    "g:^ncc",
+    "g:^nccu",
+    "g:ccu",
+    "g:ccu$",
+    "g:cu$",
+    "g:ncc",
+    "g:nccu",
+    "g:nccu$",
+    "hyp:0",
+    "len:0-4",
+    "tld:edu.tw"
+   ],
+   "p": 0.010980685444917178,
+   "topFeatures": []
+  },
+  {
+   "sld": "cmoney",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^cm",
+    "g:^cmo",
+    "g:^cmon",
+    "g:cmo",
+    "g:cmon",
+    "g:cmone",
+    "g:ey$",
+    "g:mon",
+    "g:mone",
+    "g:money",
+    "g:ney",
+    "g:ney$",
+    "g:one",
+    "g:oney",
+    "g:oney$",
+    "hyp:0",
+    "len:5-8",
+    "tld:tw"
+   ],
+   "p": 0.8668655073071639,
+   "topFeatures": [
+    {
+     "feature": "g:^cm",
+     "weight": 0.6424
+    },
+    {
+     "feature": "g:mone",
+     "weight": 0.5408
+    },
+    {
+     "feature": "g:oney",
+     "weight": 0.3318
+    }
+   ]
+  },
+  {
+   "sld": "tmu",
+   "publicSuffix": "edu.tw",
+   "features": [
+    "dig:0",
+    "g:^tm",
+    "g:^tmu",
+    "g:^tmu$",
+    "g:mu$",
+    "g:tmu",
+    "g:tmu$",
+    "hyp:0",
+    "len:0-4",
+    "tld:edu.tw"
+   ],
+   "p": 0.012766576054028714,
+   "topFeatures": []
+  },
+  {
+   "sld": "ibfc",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^ib",
+    "g:^ibf",
+    "g:^ibfc",
+    "g:bfc",
+    "g:bfc$",
+    "g:fc$",
+    "g:ibf",
+    "g:ibfc",
+    "g:ibfc$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com.tw"
+   ],
+   "p": 0.10209358090333565,
+   "topFeatures": []
+  },
+  {
+   "sld": "exam",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^ex",
+    "g:^exa",
+    "g:^exam",
+    "g:am$",
+    "g:exa",
+    "g:exam",
+    "g:exam$",
+    "g:xam",
+    "g:xam$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.0008172270774155259,
+   "topFeatures": []
+  },
+  {
+   "sld": "feebee",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^fe",
+    "g:^fee",
+    "g:^feeb",
+    "g:bee",
+    "g:bee$",
+    "g:ebe",
+    "g:ebee",
+    "g:ebee$",
+    "g:ee$",
+    "g:eeb",
+    "g:eebe",
+    "g:eebee",
+    "g:fee",
+    "g:feeb",
+    "g:feebe",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.03928722803857599,
+   "topFeatures": []
+  },
+  {
+   "sld": "mlc",
+   "publicSuffix": "edu.tw",
+   "features": [
+    "dig:0",
+    "g:^ml",
+    "g:^mlc",
+    "g:^mlc$",
+    "g:lc$",
+    "g:mlc",
+    "g:mlc$",
+    "hyp:0",
+    "len:0-4",
+    "tld:edu.tw"
+   ],
+   "p": 0.013577429697948257,
+   "topFeatures": []
+  },
+  {
+   "sld": "pscnet",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^ps",
+    "g:^psc",
+    "g:^pscn",
+    "g:cne",
+    "g:cnet",
+    "g:cnet$",
+    "g:et$",
+    "g:net",
+    "g:net$",
+    "g:psc",
+    "g:pscn",
+    "g:pscne",
+    "g:scn",
+    "g:scne",
+    "g:scnet",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.07530092091488688,
+   "topFeatures": [
+    {
+     "feature": "g:^psc",
+     "weight": 0.446
+    }
+   ]
+  },
+  {
+   "sld": "ubs",
+   "publicSuffix": "com",
+   "features": [
+    "dig:0",
+    "g:^ub",
+    "g:^ubs",
+    "g:^ubs$",
+    "g:bs$",
+    "g:ubs",
+    "g:ubs$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com"
+   ],
+   "p": 0.43306029253360956,
+   "topFeatures": [
+    {
+     "feature": "g:^ubs",
+     "weight": 0.7881
+    },
+    {
+     "feature": "g:^ub",
+     "weight": 0.5737
+    },
+    {
+     "feature": "g:ubs",
+     "weight": 0.4158
+    }
+   ]
+  },
+  {
+   "sld": "twnic",
+   "publicSuffix": "net.tw",
+   "features": [
+    "dig:0",
+    "g:^tw",
+    "g:^twn",
+    "g:^twni",
+    "g:ic$",
+    "g:nic",
+    "g:nic$",
+    "g:twn",
+    "g:twni",
+    "g:twnic",
+    "g:wni",
+    "g:wnic",
+    "g:wnic$",
+    "hyp:0",
+    "len:5-8",
+    "tld:net.tw"
+   ],
+   "p": 0.277243538647781,
+   "topFeatures": [
+    {
+     "feature": "g:^tw",
+     "weight": 1.9772
+    },
+    {
+     "feature": "g:twn",
+     "weight": 0.3817
+    }
+   ]
+  },
+  {
+   "sld": "500",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:3-4",
+    "g:00$",
+    "g:500",
+    "g:500$",
+    "g:^50",
+    "g:^500",
+    "g:^500$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.007770838627745406,
+   "topFeatures": []
+  },
+  {
+   "sld": "hkbea",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^hk",
+    "g:^hkb",
+    "g:^hkbe",
+    "g:bea",
+    "g:bea$",
+    "g:ea$",
+    "g:hkb",
+    "g:hkbe",
+    "g:hkbea",
+    "g:kbe",
+    "g:kbea",
+    "g:kbea$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.32678198196423097,
+   "topFeatures": [
+    {
+     "feature": "g:^hk",
+     "weight": 0.8085
+    }
+   ]
+  },
+  {
+   "sld": "matsu",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^ma",
+    "g:^mat",
+    "g:^mats",
+    "g:ats",
+    "g:atsu",
+    "g:atsu$",
+    "g:mat",
+    "g:mats",
+    "g:matsu",
+    "g:su$",
+    "g:tsu",
+    "g:tsu$",
+    "hyp:0",
+    "len:5-8",
+    "tld:gov.tw"
+   ],
+   "p": 0.025432249644769696,
+   "topFeatures": [
+    {
+     "feature": "g:su$",
+     "weight": 0.2581
+    },
+    {
+     "feature": "g:tsu",
+     "weight": 0.2124
+    }
+   ]
+  },
+  {
+   "sld": "hcfcbank",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^hc",
+    "g:^hcf",
+    "g:^hcfc",
+    "g:ank",
+    "g:ank$",
+    "g:ban",
+    "g:bank",
+    "g:bank$",
+    "g:cba",
+    "g:cban",
+    "g:cbank",
+    "g:cfc",
+    "g:cfcb",
+    "g:cfcba",
+    "g:fcb",
+    "g:fcba",
+    "g:fcban",
+    "g:hcf",
+    "g:hcfc",
+    "g:hcfcb",
+    "g:nk$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.20707033577341794,
+   "topFeatures": [
+    {
+     "feature": "g:bank",
+     "weight": 0.9024
+    },
+    {
+     "feature": "g:^hc",
+     "weight": 0.3958
+    },
+    {
+     "feature": "g:cfc",
+     "weight": 0.2996
+    }
+   ]
+  },
+  {
+   "sld": "topigeon",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^to",
+    "g:^top",
+    "g:^topi",
+    "g:eon",
+    "g:eon$",
+    "g:geo",
+    "g:geon",
+    "g:geon$",
+    "g:ige",
+    "g:igeo",
+    "g:igeon",
+    "g:on$",
+    "g:opi",
+    "g:opig",
+    "g:opige",
+    "g:pig",
+    "g:pige",
+    "g:pigeo",
+    "g:top",
+    "g:topi",
+    "g:topig",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.02572385521025049,
+   "topFeatures": [
+    {
+     "feature": "g:opi",
+     "weight": 0.2902
+    },
+    {
+     "feature": "g:pig",
+     "weight": 0.2646
+    }
+   ]
+  },
+  {
+   "sld": "tfccbank",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^tf",
+    "g:^tfc",
+    "g:^tfcc",
+    "g:ank",
+    "g:ank$",
+    "g:ban",
+    "g:bank",
+    "g:bank$",
+    "g:cba",
+    "g:cban",
+    "g:cbank",
+    "g:ccb",
+    "g:ccba",
+    "g:ccban",
+    "g:fcc",
+    "g:fccb",
+    "g:fccba",
+    "g:nk$",
+    "g:tfc",
+    "g:tfcc",
+    "g:tfccb",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.13837222800830587,
+   "topFeatures": [
+    {
+     "feature": "g:bank",
+     "weight": 0.9024
+    },
+    {
+     "feature": "g:^tf",
+     "weight": 0.2839
+    },
+    {
+     "feature": "g:cba",
+     "weight": 0.249
+    }
+   ]
+  },
+  {
+   "sld": "ithome",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^it",
+    "g:^ith",
+    "g:^itho",
+    "g:hom",
+    "g:home",
+    "g:home$",
+    "g:ith",
+    "g:itho",
+    "g:ithom",
+    "g:me$",
+    "g:ome",
+    "g:ome$",
+    "g:tho",
+    "g:thom",
+    "g:thome",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.04488723312035845,
+   "topFeatures": [
+    {
+     "feature": "g:^ith",
+     "weight": 0.1962
+    }
+   ]
+  },
+  {
+   "sld": "cts",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^ct",
+    "g:^cts",
+    "g:^cts$",
+    "g:cts",
+    "g:cts$",
+    "g:ts$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com.tw"
+   ],
+   "p": 0.031597310380978245,
+   "topFeatures": []
+  },
+  {
+   "sld": "dbs",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^db",
+    "g:^dbs",
+    "g:^dbs$",
+    "g:bs$",
+    "g:dbs",
+    "g:dbs$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com.tw"
+   ],
+   "p": 0.1384676358885482,
+   "topFeatures": [
+    {
+     "feature": "g:^db",
+     "weight": 0.3686
+    },
+    {
+     "feature": "g:dbs",
+     "weight": 0.2036
+    }
+   ]
+  },
+  {
+   "sld": "gvm",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^gv",
+    "g:^gvm",
+    "g:^gvm$",
+    "g:gvm",
+    "g:gvm$",
+    "g:vm$",
+    "hyp:0",
+    "len:0-4",
+    "tld:com.tw"
+   ],
+   "p": 0.10209358090333565,
+   "topFeatures": []
+  },
+  {
+   "sld": "mnd",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^mn",
+    "g:^mnd",
+    "g:^mnd$",
+    "g:mnd",
+    "g:mnd$",
+    "g:nd$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.00680630714272283,
+   "topFeatures": []
+  },
+  {
+   "sld": "moex",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^mo",
+    "g:^moe",
+    "g:^moex",
+    "g:ex$",
+    "g:moe",
+    "g:moex",
+    "g:moex$",
+    "g:oex",
+    "g:oex$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.21220652382028463,
+   "topFeatures": [
+    {
+     "feature": "g:oex",
+     "weight": 1.1088
+    },
+    {
+     "feature": "g:oex$",
+     "weight": 0.7147
+    },
+    {
+     "feature": "g:ex$",
+     "weight": 0.5418
+    }
+   ]
+  },
+  {
+   "sld": "taishinbank",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^ta",
+    "g:^tai",
+    "g:^tais",
+    "g:ais",
+    "g:aish",
+    "g:aishi",
+    "g:ank",
+    "g:ank$",
+    "g:ban",
+    "g:bank",
+    "g:bank$",
+    "g:hin",
+    "g:hinb",
+    "g:hinba",
+    "g:inb",
+    "g:inba",
+    "g:inban",
+    "g:ish",
+    "g:ishi",
+    "g:ishin",
+    "g:nba",
+    "g:nban",
+    "g:nbank",
+    "g:nk$",
+    "g:shi",
+    "g:shin",
+    "g:shinb",
+    "g:tai",
+    "g:tais",
+    "g:taish",
+    "hyp:0",
+    "len:9-12",
+    "tld:com.tw"
+   ],
+   "p": 0.24832307322529856,
+   "topFeatures": [
+    {
+     "feature": "g:bank",
+     "weight": 0.9024
+    },
+    {
+     "feature": "g:nbank",
+     "weight": 0.5299
+    },
+    {
+     "feature": "g:tai",
+     "weight": 0.3532
+    }
+   ]
+  },
+  {
+   "sld": "megatime",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^me",
+    "g:^meg",
+    "g:^mega",
+    "g:ati",
+    "g:atim",
+    "g:atime",
+    "g:ega",
+    "g:egat",
+    "g:egati",
+    "g:gat",
+    "g:gati",
+    "g:gatim",
+    "g:ime",
+    "g:ime$",
+    "g:me$",
+    "g:meg",
+    "g:mega",
+    "g:megat",
+    "g:tim",
+    "g:time",
+    "g:time$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.01971089509091935,
+   "topFeatures": [
+    {
+     "feature": "g:gat",
+     "weight": 0.3159
+    }
+   ]
+  },
+  {
+   "sld": "twnic",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^tw",
+    "g:^twn",
+    "g:^twni",
+    "g:ic$",
+    "g:nic",
+    "g:nic$",
+    "g:twn",
+    "g:twni",
+    "g:twnic",
+    "g:wni",
+    "g:wnic",
+    "g:wnic$",
+    "hyp:0",
+    "len:5-8",
+    "tld:tw"
+   ],
+   "p": 0.8427487465280058,
+   "topFeatures": [
+    {
+     "feature": "g:^tw",
+     "weight": 1.9772
+    },
+    {
+     "feature": "g:twn",
+     "weight": 0.3817
+    }
+   ]
+  },
+  {
+   "sld": "tp",
+   "publicSuffix": "edu.tw",
+   "features": [
+    "dig:0",
+    "g:^tp",
+    "g:^tp$",
+    "g:tp$",
+    "hyp:0",
+    "len:0-4",
+    "tld:edu.tw"
+   ],
+   "p": 0.017742754490237708,
+   "topFeatures": []
+  },
+  {
+   "sld": "alicesw",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^al",
+    "g:^ali",
+    "g:^alic",
+    "g:ali",
+    "g:alic",
+    "g:alice",
+    "g:ces",
+    "g:cesw",
+    "g:cesw$",
+    "g:esw",
+    "g:esw$",
+    "g:ice",
+    "g:ices",
+    "g:icesw",
+    "g:lic",
+    "g:lice",
+    "g:lices",
+    "g:sw$",
+    "hyp:0",
+    "len:5-8",
+    "tld:tw"
+   ],
+   "p": 0.7429625794941476,
+   "topFeatures": [
+    {
+     "feature": "g:sw$",
+     "weight": 0.3619
+    },
+    {
+     "feature": "g:esw",
+     "weight": 0.2641
+    }
+   ]
+  },
+  {
+   "sld": "bmwcct",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^bm",
+    "g:^bmw",
+    "g:^bmwc",
+    "g:bmw",
+    "g:bmwc",
+    "g:bmwcc",
+    "g:cct",
+    "g:cct$",
+    "g:ct$",
+    "g:mwc",
+    "g:mwcc",
+    "g:mwcct",
+    "g:wcc",
+    "g:wcct",
+    "g:wcct$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.21830422719391585,
+   "topFeatures": [
+    {
+     "feature": "g:^bm",
+     "weight": 0.3615
+    }
+   ]
+  },
+  {
+   "sld": "ftc",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^ft",
+    "g:^ftc",
+    "g:^ftc$",
+    "g:ftc",
+    "g:ftc$",
+    "g:tc$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.02176224832401261,
+   "topFeatures": [
+    {
+     "feature": "g:^ft",
+     "weight": 0.5981
+    },
+    {
+     "feature": "g:ftc",
+     "weight": 0.1912
+    }
+   ]
+  },
+  {
+   "sld": "taitungcc",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^ta",
+    "g:^tai",
+    "g:^tait",
+    "g:ait",
+    "g:aitu",
+    "g:aitun",
+    "g:cc$",
+    "g:gcc",
+    "g:gcc$",
+    "g:itu",
+    "g:itun",
+    "g:itung",
+    "g:ngc",
+    "g:ngcc",
+    "g:ngcc$",
+    "g:tai",
+    "g:tait",
+    "g:taitu",
+    "g:tun",
+    "g:tung",
+    "g:tungc",
+    "g:ung",
+    "g:ungc",
+    "g:ungcc",
+    "hyp:0",
+    "len:9-12",
+    "tld:gov.tw"
+   ],
+   "p": 0.04791726772084429,
+   "topFeatures": [
+    {
+     "feature": "g:tai",
+     "weight": 0.3532
+    },
+    {
+     "feature": "g:ait",
+     "weight": 0.3055
+    },
+    {
+     "feature": "g:^tai",
+     "weight": 0.2475
+    }
+   ]
+  },
+  {
+   "sld": "fund",
+   "publicSuffix": "gov.tw",
+   "features": [
+    "dig:0",
+    "g:^fu",
+    "g:^fun",
+    "g:^fund",
+    "g:fun",
+    "g:fund",
+    "g:fund$",
+    "g:nd$",
+    "g:und",
+    "g:und$",
+    "hyp:0",
+    "len:0-4",
+    "tld:gov.tw"
+   ],
+   "p": 0.010371417482155212,
+   "topFeatures": [
+    {
+     "feature": "g:fund",
+     "weight": 0.5144
+    }
+   ]
+  },
+  {
+   "sld": "itri",
+   "publicSuffix": "org.tw",
+   "features": [
+    "dig:0",
+    "g:^it",
+    "g:^itr",
+    "g:^itri",
+    "g:itr",
+    "g:itri",
+    "g:itri$",
+    "g:ri$",
+    "g:tri",
+    "g:tri$",
+    "hyp:0",
+    "len:0-4",
+    "tld:org.tw"
+   ],
+   "p": 0.002173857100991353,
+   "topFeatures": []
+  },
+  {
+   "sld": "taipower",
+   "publicSuffix": "com.tw",
+   "features": [
+    "dig:0",
+    "g:^ta",
+    "g:^tai",
+    "g:^taip",
+    "g:aip",
+    "g:aipo",
+    "g:aipow",
+    "g:er$",
+    "g:ipo",
+    "g:ipow",
+    "g:ipowe",
+    "g:owe",
+    "g:ower",
+    "g:ower$",
+    "g:pow",
+    "g:powe",
+    "g:power",
+    "g:tai",
+    "g:taip",
+    "g:taipo",
+    "g:wer",
+    "g:wer$",
+    "hyp:0",
+    "len:5-8",
+    "tld:com.tw"
+   ],
+   "p": 0.5327092193326978,
+   "topFeatures": [
+    {
+     "feature": "g:taip",
+     "weight": 0.5983
+    },
+    {
+     "feature": "g:tai",
+     "weight": 0.3532
+    },
+    {
+     "feature": "g:aipo",
+     "weight": 0.3429
+    }
+   ]
+  },
+  {
+   "sld": "whop",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^wh",
+    "g:^who",
+    "g:^whop",
+    "g:hop",
+    "g:hop$",
+    "g:op$",
+    "g:who",
+    "g:whop",
+    "g:whop$",
+    "hyp:0",
+    "len:0-4",
+    "tld:tw"
+   ],
+   "p": 0.11249793322150914,
+   "topFeatures": [
+    {
+     "feature": "g:hop",
+     "weight": 0.7314
+    }
+   ]
+  },
+  {
+   "sld": "tfn",
+   "publicSuffix": "net.tw",
+   "features": [
+    "dig:0",
+    "g:^tf",
+    "g:^tfn",
+    "g:^tfn$",
+    "g:fn$",
+    "g:tfn",
+    "g:tfn$",
+    "hyp:0",
+    "len:0-4",
+    "tld:net.tw"
+   ],
+   "p": 0.06453258641466214,
+   "topFeatures": [
+    {
+     "feature": "g:^tf",
+     "weight": 0.2839
+    },
+    {
+     "feature": "g:tfn",
+     "weight": 0.2155
+    }
+   ]
+  },
+  {
+   "sld": "iopenmall",
+   "publicSuffix": "tw",
+   "features": [
+    "dig:0",
+    "g:^io",
+    "g:^iop",
+    "g:^iope",
+    "g:all",
+    "g:all$",
+    "g:enm",
+    "g:enma",
+    "g:enmal",
+    "g:iop",
+    "g:iope",
+    "g:iopen",
+    "g:ll$",
+    "g:mal",
+    "g:mall",
+    "g:mall$",
+    "g:nma",
+    "g:nmal",
+    "g:nmall",
+    "g:ope",
+    "g:open",
+    "g:openm",
+    "g:pen",
+    "g:penm",
+    "g:penma",
+    "hyp:0",
+    "len:9-12",
+    "tld:tw"
+   ],
+   "p": 0.8519936631773992,
+   "topFeatures": [
+    {
+     "feature": "g:mall",
+     "weight": 1.9241
+    },
+    {
+     "feature": "g:^io",
+     "weight": 0.4981
+    },
+    {
+     "feature": "g:iop",
+     "weight": 0.461
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+/* Page K: one-page shopping scam whose domain is on the (stub) 165 blocklist. */
+.topbar {
+  background: #e65100;
+}
+
+.page {
+  max-width: 820px;
+  margin: 24px auto;
+  padding: 0 24px;
+}
+
+.hero {
+  padding: 28px;
+  border-radius: 12px;
+  background: #fff3e0;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  color: #d84315;
+}
+
+.price strong {
+  font-size: 28px;
+  color: #d50000;
+}
+
+.timer,
+.limited {
+  font-weight: 700;
+  color: #bf360c;
+}
+
+.order {
+  margin-top: 24px;
+}
+
+.form button[type="submit"] {
+  background: #d50000;
+}

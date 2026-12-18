@@ -1,0 +1,90 @@
+{
+  "_comment": "Generated with Python hashlib (independent of the JS code under test): prefix = first 4 bytes of SHA-256(utf8(domain)), big-endian uint32. 'blocklist' is a /api/v1/blocklist response (design spec 6.1) listing exactly the 'listed' domains.",
+  "listed": [
+    "cathaybk-login.com",
+    "fake-165-refund.top",
+    "invest-taiwan-vip.shop",
+    "esun-bank-verify.xyz",
+    "post-gov-tw.cc",
+    "xn--80ak6aa92e.com"
+  ],
+  "notListed": [
+    "example.com",
+    "cathaybk.com.tw",
+    "gov.tw",
+    "google.com",
+    "line.me"
+  ],
+  "vectors": [
+    {
+      "domain": "cathaybk-login.com",
+      "sha256": "b8ec93f0d37766c752ee7d9e28e8daae548f6a8cfc09dede475c03ed9d48f0c7",
+      "prefix": 3102512112
+    },
+    {
+      "domain": "fake-165-refund.top",
+      "sha256": "413d133eca6fd7c18ded925082b6de959c6348362c89040b211fd2c00f77218a",
+      "prefix": 1094521662
+    },
+    {
+      "domain": "invest-taiwan-vip.shop",
+      "sha256": "09faff4720ebe3ec2ff23a53bbf71ab786d294cb0cef82594d36b9fe7d11c50b",
+      "prefix": 167444295
+    },
+    {
+      "domain": "esun-bank-verify.xyz",
+      "sha256": "87247e3668bc5551857f718c6d2229f070f5bc958a773912634f27e2a2f2a843",
+      "prefix": 2267315766
+    },
+    {
+      "domain": "post-gov-tw.cc",
+      "sha256": "f1415d7d6e48f5c08ab40ef2b62fba4513a2de1f5fb461280fbbf51ead0c971a",
+      "prefix": 4047592829
+    },
+    {
+      "domain": "xn--80ak6aa92e.com",
+      "sha256": "dc7b4e6ffcc676f053589c2b8f8922f7740bfd93a33686013ce0140a567fb0fa",
+      "prefix": 3699068527
+    },
+    {
+      "domain": "example.com",
+      "sha256": "a379a6f6eeafb9a55e378c118034e2751e682fab9f2d30ab13d2125586ce1947",
+      "prefix": 2742658806
+    },
+    {
+      "domain": "cathaybk.com.tw",
+      "sha256": "c286f63c915b0743cc8d8d7adc67eb2cecd4f5e9587bba1b1044a38cdce04b51",
+      "prefix": 3263624764
+    },
+    {
+      "domain": "gov.tw",
+      "sha256": "165c4fe5e0609af4af603cc7a9739db9f318142ac8667ef8b751dbf11f60eded",
+      "prefix": 375148517
+    },
+    {
+      "domain": "google.com",
+      "sha256": "d4c9d9027326271a89ce51fcaf328ed673f17be33469ff979e8ab8dd501e664f",
+      "prefix": 3569998082
+    },
+    {
+      "domain": "line.me",
+      "sha256": "7426c278aa8e172aa97634d6b0efcb472550c8af74e5b4f7e93c879f016cf1dd",
+      "prefix": 1948697208
+    }
+  ],
+  "blocklist": {
+    "version": "343a03e3ba8f1060",
+    "updated_at": "2026-12-18T00:00:00Z",
+    "format": "sha256-prefix32-sorted-base64",
+    "count": 6,
+    "window_months": 12,
+    "sources": [
+      {
+        "key": "165_dns_suspended",
+        "name": "165 遭停止解析涉詐網站",
+        "count": 6
+      }
+    ],
+    "prefixes": "Cfr/R0E9Ez6HJH42uOyT8Nx7Tm/xQV19"
+  }
+}

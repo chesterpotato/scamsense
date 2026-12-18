@@ -1,0 +1,1051 @@
+{
+  "format": "scamsense-eval",
+  "formatVersion": 1,
+  "config": {
+    "id": "C3",
+    "key": "+domain age",
+    "file": "eval-C3-domain-age.json",
+    "label": "C3 ＋網域年齡（模擬）",
+    "description": "C2 加上網域年齡：僅 MODA 列，年齡 = 接獲通報日 − 創建日（由資料集模擬，非即時 RDAP）",
+    "model": true,
+    "blocklist": true,
+    "age": true
+  },
+  "engineVersion": "1.0.0",
+  "dataVersions": {
+    "brands": "2026-12-18",
+    "lexicon": "2026-12-18",
+    "tlds": "2026-12-18",
+    "domainModel": "2026-12-18"
+  },
+  "environment": {
+    "node": "v26.15.1",
+    "platform": "darwin-arm64"
+  },
+  "evalClock": "2026-12-18T00:00:00.000Z",
+  "temporal": {
+    "trainEnd": "2026-06-30",
+    "cutoff": "2026-07-01",
+    "valStart": "2026-07-01",
+    "valEnd": "2026-08-31",
+    "testStart": "2026-09-01",
+    "testEnd": "2026-11-30",
+    "periods": {
+      "train": "2021-12..2026-06",
+      "val": "2026-07..2026-08",
+      "test": "2026-09..2026-11"
+    },
+    "thresholds": {
+      "high": 0.973649,
+      "medium": 0.884232,
+      "low": 0.637846
+    }
+  },
+  "datasetInfo": {
+    "165_dns_suspended": {
+      "label": "165 遭停止解析涉詐網站（176455）",
+      "file": "evaluation/data/datasets/165_dns_suspended.csv",
+      "sha256": "7932179ffc0d99b8c10b9812b71c11ead09183e833d6c405d7c9ed48c2477fc3",
+      "rows": 55174,
+      "missing": false
+    },
+    "165_fake_investment": {
+      "label": "165 假投資（博弈）網站（160055）",
+      "file": "evaluation/data/datasets/165_fake_investment.csv",
+      "sha256": "46836693de18999f611b927aeedf910b4fcc604558dedf746576c9d17a89468e",
+      "rows": 28688,
+      "missing": false
+    },
+    "moda_fraud_urls": {
+      "label": "數位產業署詐騙網址（165027）",
+      "file": "evaluation/data/datasets/moda_fraud_urls.csv",
+      "sha256": "237cbe84f8b77eb472b1039f4198f45a45aa04478a95c50c45b95b32d463bebd",
+      "rows": 1632,
+      "missing": false
+    },
+    "openphish": {
+      "label": "OpenPhish 社群版",
+      "file": "evaluation/data/datasets/openphish.csv",
+      "sha256": "0bb5e1159de1efa1c0fdf9af8d741646669260df2bd9c5ebfbd5e6ef85be243f",
+      "rows": 280,
+      "missing": false
+    },
+    "phishtank": {
+      "label": "PhishTank 已驗證",
+      "file": "evaluation/data/datasets/phishtank.csv",
+      "sha256": "1ddbc2b73944199efb002bf82787d5be2effb14aed9da20211325606bac3ab0e",
+      "rows": 12234,
+      "missing": false
+    },
+    "tranco_top1000": {
+      "label": "Tranco 前 1,000",
+      "file": "evaluation/data/datasets/tranco_top1000.csv",
+      "sha256": "b90499b2262cd2d8baa2a628eaa76eb018ac4a667b44cda3b80528451ded7278",
+      "rows": 950,
+      "missing": false
+    },
+    "tw_sites": {
+      "label": "台灣網站（Tranco .tw 前 300、金管會金融機構、政府機關）",
+      "file": "evaluation/data/datasets/tw_sites.csv",
+      "sha256": "9592995ae0b5aa7de448a53f112de9ad388e72c8544674e581041af29f1efec6",
+      "rows": 484,
+      "missing": false,
+      "note": "網域模型在看過第一次 tw_sites 結果後加入台灣長尾 Tranco 負例（見 evaluation/README.md），此集合的模型相關數字並非完全獨立。"
+    },
+    "tranco_longtail_test": {
+      "label": "Tranco 1,001–200,000 測試切分（另含排名 200,001 以後的 .tw；模型未訓練）",
+      "file": "evaluation/data/datasets/tranco_train_negatives.csv",
+      "sha256": "d76cc410a9e41c4eab6a40e0d0b5ba960857ef7889a4413e8a5a067bfae27ca8",
+      "rows": 20215,
+      "missing": false,
+      "note": "模型門檻以同分布的驗證切分決定；仿冒停用字取自 Tranco 1,001–100,000（約占此切分一半），所以仿冒規則在此集合的誤報已被刻意壓低。"
+    }
+  },
+  "missingDatasets": [],
+  "datasets": {
+    "moda_fraud_urls": {
+      "slices": {
+        "all": {
+          "n": 1632,
+          "flagged": {
+            "low": {
+              "k": 1617,
+              "n": 1632,
+              "rate": 0.990809,
+              "ci95": [
+                0.98489,
+                0.994422
+              ]
+            },
+            "medium": {
+              "k": 1601,
+              "n": 1632,
+              "rate": 0.981005,
+              "ci95": [
+                0.973165,
+                0.986586
+              ]
+            },
+            "high": {
+              "k": 1583,
+              "n": 1632,
+              "rate": 0.969975,
+              "ci95": [
+                0.960529,
+                0.977215
+              ]
+            }
+          },
+          "levels": {
+            "safe": 15,
+            "low": 16,
+            "medium": 18,
+            "high": 1583
+          },
+          "ruleHits": {
+            "blocklist_165": 1465,
+            "young_domain": 1450,
+            "domain_pattern_model": 1354,
+            "suspicious_tld": 849,
+            "lookalike_combo": 255,
+            "lookalike_typo": 47,
+            "free_hosting": 43,
+            "lookalike_tld_swap": 32,
+            "lookalike_subdomain": 27,
+            "brand_in_path": 26,
+            "digit_heavy": 6,
+            "lookalike_combo_typo": 6,
+            "many_hyphens": 6,
+            "userinfo_in_url": 3,
+            "punycode_domain": 2
+          },
+          "positiveHits": {
+            "old_domain": 47
+          }
+        },
+        "eval_dev": {
+          "n": 848,
+          "flagged": {
+            "low": {
+              "k": 837,
+              "n": 848,
+              "rate": 0.987028,
+              "ci95": [
+                0.976922,
+                0.992742
+              ]
+            },
+            "medium": {
+              "k": 830,
+              "n": 848,
+              "rate": 0.978774,
+              "ci95": [
+                0.966697,
+                0.986532
+              ]
+            },
+            "high": {
+              "k": 823,
+              "n": 848,
+              "rate": 0.970519,
+              "ci95": [
+                0.956841,
+                0.979953
+              ]
+            }
+          },
+          "levels": {
+            "safe": 11,
+            "low": 7,
+            "medium": 7,
+            "high": 823
+          },
+          "ruleHits": {
+            "blocklist_165": 762,
+            "young_domain": 746,
+            "domain_pattern_model": 693,
+            "suspicious_tld": 446,
+            "lookalike_combo": 121,
+            "free_hosting": 23,
+            "lookalike_typo": 21,
+            "lookalike_tld_swap": 20,
+            "brand_in_path": 19,
+            "lookalike_subdomain": 13,
+            "many_hyphens": 5,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 3,
+            "punycode_domain": 2,
+            "userinfo_in_url": 2
+          },
+          "positiveHits": {
+            "old_domain": 27
+          }
+        },
+        "before_test": {
+          "n": 1527,
+          "flagged": {
+            "low": {
+              "k": 1522,
+              "n": 1527,
+              "rate": 0.996726,
+              "ci95": [
+                0.992358,
+                0.998601
+              ]
+            },
+            "medium": {
+              "k": 1513,
+              "n": 1527,
+              "rate": 0.990832,
+              "ci95": [
+                0.984669,
+                0.994531
+              ]
+            },
+            "high": {
+              "k": 1506,
+              "n": 1527,
+              "rate": 0.986248,
+              "ci95": [
+                0.979067,
+                0.990988
+              ]
+            }
+          },
+          "levels": {
+            "safe": 5,
+            "low": 9,
+            "medium": 7,
+            "high": 1506
+          },
+          "ruleHits": {
+            "blocklist_165": 1465,
+            "young_domain": 1380,
+            "domain_pattern_model": 1262,
+            "suspicious_tld": 809,
+            "lookalike_combo": 204,
+            "lookalike_typo": 43,
+            "lookalike_tld_swap": 19,
+            "brand_in_path": 10,
+            "free_hosting": 9,
+            "lookalike_subdomain": 9,
+            "lookalike_combo_typo": 6,
+            "many_hyphens": 6,
+            "digit_heavy": 5,
+            "userinfo_in_url": 3,
+            "punycode_domain": 2
+          },
+          "positiveHits": {
+            "old_domain": 46
+          }
+        },
+        "eval_test": {
+          "n": 784,
+          "flagged": {
+            "low": {
+              "k": 780,
+              "n": 784,
+              "rate": 0.994898,
+              "ci95": [
+                0.986956,
+                0.998014
+              ]
+            },
+            "medium": {
+              "k": 771,
+              "n": 784,
+              "rate": 0.983418,
+              "ci95": [
+                0.971838,
+                0.990284
+              ]
+            },
+            "high": {
+              "k": 760,
+              "n": 784,
+              "rate": 0.969388,
+              "ci95": [
+                0.954854,
+                0.979344
+              ]
+            }
+          },
+          "levels": {
+            "safe": 4,
+            "low": 9,
+            "medium": 11,
+            "high": 760
+          },
+          "ruleHits": {
+            "young_domain": 704,
+            "blocklist_165": 703,
+            "domain_pattern_model": 661,
+            "suspicious_tld": 403,
+            "lookalike_combo": 134,
+            "lookalike_typo": 26,
+            "free_hosting": 20,
+            "lookalike_subdomain": 14,
+            "lookalike_tld_swap": 12,
+            "brand_in_path": 7,
+            "digit_heavy": 3,
+            "lookalike_combo_typo": 3,
+            "many_hyphens": 1,
+            "userinfo_in_url": 1
+          },
+          "positiveHits": {
+            "old_domain": 20
+          }
+        },
+        "test_period": {
+          "n": 105,
+          "flagged": {
+            "low": {
+              "k": 95,
+              "n": 105,
+              "rate": 0.904762,
+              "ci95": [
+                0.833509,
+                0.947444
+              ]
+            },
+            "medium": {
+              "k": 88,
+              "n": 105,
+              "rate": 0.838095,
+              "ci95": [
+                0.755938,
+                0.896387
+              ]
+            },
+            "high": {
+              "k": 77,
+              "n": 105,
+              "rate": 0.733333,
+              "ci95": [
+                0.641613,
+                0.808583
+              ]
+            }
+          },
+          "levels": {
+            "safe": 10,
+            "low": 7,
+            "medium": 11,
+            "high": 77
+          },
+          "ruleHits": {
+            "domain_pattern_model": 92,
+            "young_domain": 70,
+            "lookalike_combo": 51,
+            "suspicious_tld": 40,
+            "free_hosting": 34,
+            "lookalike_subdomain": 18,
+            "brand_in_path": 16,
+            "lookalike_tld_swap": 13,
+            "lookalike_typo": 4,
+            "digit_heavy": 1
+          },
+          "positiveHits": {
+            "old_domain": 1
+          }
+        },
+        "test_new": {
+          "n": 105,
+          "flagged": {
+            "low": {
+              "k": 95,
+              "n": 105,
+              "rate": 0.904762,
+              "ci95": [
+                0.833509,
+                0.947444
+              ]
+            },
+            "medium": {
+              "k": 88,
+              "n": 105,
+              "rate": 0.838095,
+              "ci95": [
+                0.755938,
+                0.896387
+              ]
+            },
+            "high": {
+              "k": 77,
+              "n": 105,
+              "rate": 0.733333,
+              "ci95": [
+                0.641613,
+                0.808583
+              ]
+            }
+          },
+          "levels": {
+            "safe": 10,
+            "low": 7,
+            "medium": 11,
+            "high": 77
+          },
+          "ruleHits": {
+            "domain_pattern_model": 92,
+            "young_domain": 70,
+            "lookalike_combo": 51,
+            "suspicious_tld": 40,
+            "free_hosting": 34,
+            "lookalike_subdomain": 18,
+            "brand_in_path": 16,
+            "lookalike_tld_swap": 13,
+            "lookalike_typo": 4,
+            "digit_heavy": 1
+          },
+          "positiveHits": {
+            "old_domain": 1
+          }
+        },
+        "test_new_dev": {
+          "n": 53,
+          "flagged": {
+            "low": {
+              "k": 47,
+              "n": 53,
+              "rate": 0.886792,
+              "ci95": [
+                0.774235,
+                0.94707
+              ]
+            },
+            "medium": {
+              "k": 45,
+              "n": 53,
+              "rate": 0.849057,
+              "ci95": [
+                0.729458,
+                0.921476
+              ]
+            },
+            "high": {
+              "k": 41,
+              "n": 53,
+              "rate": 0.773585,
+              "ci95": [
+                0.644737,
+                0.865454
+              ]
+            }
+          },
+          "levels": {
+            "safe": 6,
+            "low": 2,
+            "medium": 4,
+            "high": 41
+          },
+          "ruleHits": {
+            "domain_pattern_model": 46,
+            "young_domain": 37,
+            "lookalike_combo": 26,
+            "suspicious_tld": 22,
+            "free_hosting": 16,
+            "brand_in_path": 12,
+            "lookalike_tld_swap": 10,
+            "lookalike_subdomain": 7,
+            "digit_heavy": 1,
+            "lookalike_typo": 1
+          },
+          "positiveHits": {}
+        },
+        "headline": {
+          "n": 52,
+          "flagged": {
+            "low": {
+              "k": 48,
+              "n": 52,
+              "rate": 0.923077,
+              "ci95": [
+                0.818264,
+                0.969681
+              ]
+            },
+            "medium": {
+              "k": 43,
+              "n": 52,
+              "rate": 0.826923,
+              "ci95": [
+                0.702691,
+                0.906175
+              ]
+            },
+            "high": {
+              "k": 36,
+              "n": 52,
+              "rate": 0.692308,
+              "ci95": [
+                0.557304,
+                0.800853
+              ]
+            }
+          },
+          "levels": {
+            "safe": 4,
+            "low": 5,
+            "medium": 7,
+            "high": 36
+          },
+          "ruleHits": {
+            "domain_pattern_model": 46,
+            "young_domain": 33,
+            "lookalike_combo": 25,
+            "free_hosting": 18,
+            "suspicious_tld": 18,
+            "lookalike_subdomain": 11,
+            "brand_in_path": 4,
+            "lookalike_tld_swap": 3,
+            "lookalike_typo": 3
+          },
+          "positiveHits": {
+            "old_domain": 1
+          }
+        },
+        "headline_month:2026-09": {
+          "n": 47,
+          "flagged": {
+            "low": {
+              "k": 43,
+              "n": 47,
+              "rate": 0.914894,
+              "ci95": [
+                0.800685,
+                0.966406
+              ]
+            },
+            "medium": {
+              "k": 39,
+              "n": 47,
+              "rate": 0.829787,
+              "ci95": [
+                0.698602,
+                0.911136
+              ]
+            },
+            "high": {
+              "k": 32,
+              "n": 47,
+              "rate": 0.680851,
+              "ci95": [
+                0.538327,
+                0.796046
+              ]
+            }
+          },
+          "levels": {
+            "safe": 4,
+            "low": 4,
+            "medium": 7,
+            "high": 32
+          },
+          "ruleHits": {
+            "domain_pattern_model": 41,
+            "young_domain": 29,
+            "lookalike_combo": 23,
+            "free_hosting": 17,
+            "suspicious_tld": 16,
+            "lookalike_subdomain": 9,
+            "brand_in_path": 4,
+            "lookalike_tld_swap": 3,
+            "lookalike_typo": 3
+          },
+          "positiveHits": {
+            "old_domain": 1
+          }
+        },
+        "headline_cat:疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司": {
+          "n": 18,
+          "flagged": {
+            "low": {
+              "k": 15,
+              "n": 18,
+              "rate": 0.833333,
+              "ci95": [
+                0.60778,
+                0.941634
+              ]
+            },
+            "medium": {
+              "k": 10,
+              "n": 18,
+              "rate": 0.555556,
+              "ci95": [
+                0.337164,
+                0.754405
+              ]
+            },
+            "high": {
+              "k": 5,
+              "n": 18,
+              "rate": 0.277778,
+              "ci95": [
+                0.124998,
+                0.508727
+              ]
+            }
+          },
+          "levels": {
+            "safe": 3,
+            "low": 5,
+            "medium": 5,
+            "high": 5
+          },
+          "ruleHits": {
+            "free_hosting": 18,
+            "domain_pattern_model": 14,
+            "lookalike_combo": 10,
+            "brand_in_path": 4
+          },
+          "positiveHits": {}
+        },
+        "headline_month:2026-10": {
+          "n": 5,
+          "flagged": {
+            "low": {
+              "k": 5,
+              "n": 5,
+              "rate": 1,
+              "ci95": [
+                0.565518,
+                1
+              ]
+            },
+            "medium": {
+              "k": 4,
+              "n": 5,
+              "rate": 0.8,
+              "ci95": [
+                0.375535,
+                0.963776
+              ]
+            },
+            "high": {
+              "k": 4,
+              "n": 5,
+              "rate": 0.8,
+              "ci95": [
+                0.375535,
+                0.963776
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 1,
+            "medium": 0,
+            "high": 4
+          },
+          "ruleHits": {
+            "domain_pattern_model": 5,
+            "young_domain": 4,
+            "lookalike_combo": 2,
+            "lookalike_subdomain": 2,
+            "suspicious_tld": 2,
+            "free_hosting": 1
+          },
+          "positiveHits": {}
+        },
+        "headline_cat:疑似假冒藍新科技股份有限公司": {
+          "n": 33,
+          "flagged": {
+            "low": {
+              "k": 32,
+              "n": 33,
+              "rate": 0.969697,
+              "ci95": [
+                0.846813,
+                0.994631
+              ]
+            },
+            "medium": {
+              "k": 32,
+              "n": 33,
+              "rate": 0.969697,
+              "ci95": [
+                0.846813,
+                0.994631
+              ]
+            },
+            "high": {
+              "k": 30,
+              "n": 33,
+              "rate": 0.909091,
+              "ci95": [
+                0.764274,
+                0.968596
+              ]
+            }
+          },
+          "levels": {
+            "safe": 1,
+            "low": 0,
+            "medium": 2,
+            "high": 30
+          },
+          "ruleHits": {
+            "domain_pattern_model": 32,
+            "young_domain": 32,
+            "suspicious_tld": 18,
+            "lookalike_combo": 15,
+            "lookalike_subdomain": 11,
+            "lookalike_tld_swap": 3,
+            "lookalike_typo": 2
+          },
+          "positiveHits": {
+            "old_domain": 1
+          }
+        },
+        "headline_cat:疑似假冒智冠科技股份有限公司": {
+          "n": 1,
+          "flagged": {
+            "low": {
+              "k": 1,
+              "n": 1,
+              "rate": 1,
+              "ci95": [
+                0.206549,
+                1
+              ]
+            },
+            "medium": {
+              "k": 1,
+              "n": 1,
+              "rate": 1,
+              "ci95": [
+                0.206549,
+                1
+              ]
+            },
+            "high": {
+              "k": 1,
+              "n": 1,
+              "rate": 1,
+              "ci95": [
+                0.206549,
+                1
+              ]
+            }
+          },
+          "levels": {
+            "safe": 0,
+            "low": 0,
+            "medium": 0,
+            "high": 1
+          },
+          "ruleHits": {
+            "lookalike_typo": 1,
+            "young_domain": 1
+          },
+          "positiveHits": {}
+        }
+      },
+      "skipped": {},
+      "latencyMs": {
+        "n": 1632,
+        "mean": 0.0725,
+        "p50": 0.0709,
+        "p95": 0.0941,
+        "p99": 0.1074,
+        "max": 0.4158
+      },
+      "missedSample": [
+        {
+          "key": "ghkf194.github.io",
+          "url": "https://ghkf194.github.io/FLQBZ-H/",
+          "registrableDomain": "ghkf194.github.io",
+          "score": 20,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「github.io」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「ghkf194.github.io」的命名特徵（例如「ghk」、「gh」、「ghk」）與 165 公布的詐騙網域高度相似（模型評分 70%）。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-10-02",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "dfgdfgfdrgfdg.carrd.co",
+          "url": "https://dfgdfgfdrgfdg.carrd.co/",
+          "registrableDomain": "dfgdfgfdrgfdg.carrd.co",
+          "score": 30,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「dfgdfgfdrgfdg.carrd.co」的命名特徵（例如「dfg」、「fdg」、「df」）與 165 公布的詐騙網域高度相似（模型評分 94%）。"
+            },
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「carrd.co」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-09-07",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "dfgfdgdfgdfjhyjk.carrd.co",
+          "url": "https://dfgfdgdfgdfjhyjk.carrd.co/",
+          "registrableDomain": "dfgfdgdfgdfjhyjk.carrd.co",
+          "score": 30,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「dfgfdgdfgdfjhyjk.carrd.co」的命名特徵（例如「dfg」、「dfj」、「fdg」）與 165 公布的詐騙網域高度相似（模型評分 91%）。"
+            },
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「carrd.co」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-09-09",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "youhui-33.github.io",
+          "url": "https://youhui-33.github.io/LJ/?utm_source=threads&utm_medium=social&utm_content=link_in_bio",
+          "registrableDomain": "youhui-33.github.io",
+          "score": 10,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「github.io」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-09-08",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "sxfdggfdsfdsg.carrd.co",
+          "url": "https://sxfdggfdsfdsg.carrd.co/",
+          "registrableDomain": "sxfdggfdsfdsg.carrd.co",
+          "score": 20,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「carrd.co」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            },
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「sxfdggfdsfdsg.carrd.co」的命名特徵（例如「fds」、「fdg」、「dsf」）與 165 公布的詐騙網域高度相似（模型評分 86%）。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-09-10",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "fgdh.carrd.co",
+          "url": "https://fgdh.carrd.co/",
+          "registrableDomain": "fgdh.carrd.co",
+          "score": 10,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「carrd.co」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-09-07",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "hongshengqiti.com",
+          "url": "https://pay2.hongshengqiti.com/",
+          "registrableDomain": "hongshengqiti.com",
+          "score": 0,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 10,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「hongshengqiti.com」的命名特徵（例如「heng」、「ngq」、「hong」）與 165 公布的詐騙網域高度相似（模型評分 76%）。"
+            }
+          ],
+          "category": "疑似假冒藍新科技股份有限公司",
+          "listedDate": "2026-09-01",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "heartfelt-longma-d7b9a6.netlify.app",
+          "url": "https://heartfelt-longma-d7b9a6.netlify.app/",
+          "registrableDomain": "heartfelt-longma-d7b9a6.netlify.app",
+          "score": 10,
+          "level": "safe",
+          "reasons": [
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「netlify.app」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-09-18",
+          "source": "moda_fraud_urls"
+        },
+        {
+          "key": "fdgfdgfdgsdfds.carrd.co",
+          "url": "https://fdgfdgfdgsdfds.carrd.co/",
+          "registrableDomain": "fdgfdgfdgsdfds.carrd.co",
+          "score": 30,
+          "level": "low",
+          "reasons": [
+            {
+              "id": "domain_pattern_model",
+              "points": 20,
+              "title": "網域命名方式與已知詐騙網站相似",
+              "detail": "「fdgfdgfdgsdfds.carrd.co」的命名特徵（例如「fd」、「fds」、「fdg」）與 165 公布的詐騙網域高度相似（模型評分 95%）。"
+            },
+            {
+              "id": "free_hosting",
+              "points": 10,
+              "title": "架設在免費網站空間",
+              "detail": "網站位於免費架站服務「carrd.co」底下，任何人都能快速免費建立，常被用來架設短期詐騙頁面。"
+            }
+          ],
+          "category": "疑似假冒新加坡商蝦皮娛樂電商有限公司台灣分公司",
+          "listedDate": "2026-09-08",
+          "source": "moda_fraud_urls"
+        }
+      ],
+      "missedSampleSlice": "headline",
+      "ageSimulation": {
+        "rows": 1632,
+        "withAge": 1632,
+        "rejected": 0,
+        "ageBuckets": {
+          "30-89d": 349,
+          "180-364d": 193,
+          ">=2y": 94,
+          "1-2y": 88,
+          "<30d": 702,
+          "90-179d": 206
+        }
+      }
+    }
+  },
+  "blocklist": {
+    "cutoffExclusive": "2026-07-01",
+    "testStart": "2026-09-01",
+    "domainsAtCutoff": 53914,
+    "domainsAtCutoffBySource": {
+      "165_dns_suspended": 24647,
+      "165_fake_investment": 28688,
+      "moda_fraud_urls": 1465
+    },
+    "domainsFullList": 84481,
+    "testPeriodRowsAlreadyListed": {
+      "165_dns_suspended": {
+        "testPeriodRows": 20401,
+        "inListAtCutoff": 8,
+        "inListAtTestStart": 9,
+        "headlineInListAtCutoff": 0
+      },
+      "165_fake_investment": {
+        "testPeriodRows": 0,
+        "inListAtCutoff": 0,
+        "inListAtTestStart": 0,
+        "headlineInListAtCutoff": 0
+      },
+      "moda_fraud_urls": {
+        "testPeriodRows": 105,
+        "inListAtCutoff": 0,
+        "inListAtTestStart": 0,
+        "headlineInListAtCutoff": 0
+      }
+    },
+    "benignOverlap": {
+      "tranco_top1000": {
+        "listedAtCutoff": 0,
+        "prefixCollisions": 0
+      },
+      "tw_sites": {
+        "listedAtCutoff": 0,
+        "prefixCollisions": 0
+      },
+      "tranco_longtail_test": {
+        "listedAtCutoff": 0,
+        "prefixCollisions": 1
+      }
+    },
+    "note": "只用截止日（不含）前列管的 165／數位部網域；測試期才首次列管的網域依定義不在清單內。後端實際只同步最近 12 個月的列管資料，模擬未套用此視窗。"
+  }
+}

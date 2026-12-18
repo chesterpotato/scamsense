@@ -1,0 +1,38 @@
+{
+  "v": 1,
+  "url": "https://cathaybk-login.top/ebank/login",
+  "title": "國泰世華銀行 | 個人網路銀行登入",
+  "meta": {
+    "ogSiteName": "國泰世華銀行",
+    "ogTitle": "國泰世華 MyBank 網路銀行",
+    "applicationName": "",
+    "description": "您的帳戶異常，請立即重新驗證以恢復網路銀行服務。",
+    "refresh": null
+  },
+  "headings": ["個人網路銀行登入", "帳戶安全通知"],
+  "logos": ["國泰世華 logo", "cathaybk-logo.svg"],
+  "text": "親愛的客戶您好：系統偵測到您的帳戶異常，為保障您的權益，請於24小時內完成身分驗證，否則將暫停您的網路銀行及信用卡服務。請輸入身分證字號、使用者代號與網銀密碼，並填寫手機收到的簡訊驗證碼完成驗證。 登入 忘記密碼 立即開戶 常見問題 隱私權聲明 © 國泰世華商業銀行",
+  "forms": [{ "action": "https://secure-verify-center.xyz/api/collect", "method": "post", "inputCount": 5 }],
+  "inputs": [
+    { "form": 0, "tag": "input", "type": "text", "name": "custid", "id": "custid", "placeholder": "身分證字號", "autocomplete": "off", "ariaLabel": "", "label": "身分證字號", "maxLength": 10, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "userid", "id": "userid", "placeholder": "使用者代號", "autocomplete": "username", "ariaLabel": "", "label": "使用者代號", "maxLength": 12, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "password", "name": "pwd", "id": "pwd", "placeholder": "網銀密碼", "autocomplete": "current-password", "ariaLabel": "", "label": "網銀密碼", "maxLength": 16, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "tel", "name": "smscode", "id": "otp", "placeholder": "6 位數簡訊驗證碼", "autocomplete": "one-time-code", "ariaLabel": "", "label": "簡訊驗證碼", "maxLength": 6, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "hidden", "name": "token", "id": "", "placeholder": "", "autocomplete": "", "ariaLabel": "", "label": "", "maxLength": null, "inputMode": "", "visible": false }
+  ],
+  "links": {
+    "total": 14,
+    "nullCount": 11,
+    "hosts": { "www.cathaybk.com.tw": 2 },
+    "contact": { "line": 0, "telegram": 0, "whatsapp": 0 },
+    "apk": 0
+  },
+  "resources": {
+    "favicons": ["https://www.cathaybk.com.tw/cathaybk/favicon.ico"],
+    "imageHosts": { "www.cathaybk.com.tw": 3, "secure-verify-center.xyz": 1 },
+    "scriptHosts": { "code.jquery.com": 1 },
+    "styleHosts": {}
+  },
+  "iframes": { "count": 0, "hosts": {} },
+  "stats": { "textLength": 178, "collectMs": 4.2, "truncated": false }
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7-ELEVEN 賣貨便｜簽署金流服務</title>
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/_shared/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">7-ELEVEN 賣貨便</span>
+    <span class="sub">賣家中心</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel notice" aria-labelledby="notice-title">
+      <h1 id="notice-title">您的賣場已被凍結</h1>
+      <p>買家已完成下單並付款，但因您的賣場尚未簽署金流服務協議，貨款暫時無法撥付。</p>
+      <p>請依下列步驟完成「金流認證」，系統將於驗證後 30 分鐘內撥款至您的帳戶。</p>
+      <ol class="steps">
+        <li>填寫收款帳戶資料</li>
+        <li>輸入金融卡卡號與簡訊驗證碼，完成簽署金流服務</li>
+        <li>等待撥款通知</li>
+      </ol>
+      <p class="order">買家訂單金額：<strong>NT$1,280</strong>（待撥款）</p>
+    </section>
+
+    <form class="panel form" novalidate>
+      <h2>簽署金流服務協議</h2>
+      <label for="seller-name">賣家真實姓名</label>
+      <input id="seller-name" name="sellerName" type="text" autocomplete="name">
+      <label for="bank">收款銀行代碼</label>
+      <select id="bank" name="bank">
+        <option value="">請選擇</option>
+        <option>004</option>
+        <option>005</option>
+        <option>006</option>
+        <option>007</option>
+        <option>008</option>
+        <option>012</option>
+        <option>013</option>
+        <option>822</option>
+      </select>
+      <label for="account">銀行帳號</label>
+      <input id="account" name="accountNo" type="text" inputmode="numeric" placeholder="請輸入收款銀行帳號">
+      <label for="atm-card">金融卡卡號</label>
+      <input id="atm-card" name="cardNo" type="text" inputmode="numeric" placeholder="金融卡正面 16 位數卡號">
+      <label for="otp">簡訊驗證碼</label>
+      <input id="otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+      <button type="submit">確認簽署</button>
+      <p class="hint">簽署完成後即可解除凍結並收到貨款。</p>
+    </form>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

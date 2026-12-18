@@ -1,0 +1,39 @@
+# Node
+node_modules/
+.cache/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets: never commit real keys (see backend/.env.example)
+.env
+.env.*
+!.env.example
+
+# Evaluation raw downloads (re-create with `python evaluation/prepare_datasets.py`)
+evaluation/data/raw/
+evaluation/data/cache/
+# OpenPhish terms forbid redistribution: re-create locally with prepare_datasets.py
+evaluation/data/datasets/openphish.csv
+
+# One-week user study exports contain participants' visited (suspicious) domains: never commit
+evaluation/user-study/
+
+# Build output
+dist/
+*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# PhishTank URLs can contain e-mail addresses; re-download with npm run eval:fetch
+evaluation/data/datasets/phishtank.csv

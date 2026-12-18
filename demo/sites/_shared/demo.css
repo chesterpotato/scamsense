@@ -1,0 +1,145 @@
+/* Shared base styles of the ScamSense demo pages (served at /_shared/demo.css). */
+:root {
+  color-scheme: light;
+  --demo-footer-height: 44px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-bottom: calc(var(--demo-footer-height) + 16px);
+  font-family: system-ui, -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #202124;
+  background: #f5f5f5;
+}
+
+a {
+  color: inherit;
+}
+
+/* The fixed footer that marks every page as a classroom simulation. */
+.demo-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  height: var(--demo-footer-height);
+  padding: 10px 16px;
+  background: #202124;
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 24px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.demo-notice {
+  margin: 12px 0 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #e8f0fe;
+  color: #174ea6;
+  font-weight: 600;
+}
+
+/* Common building blocks. */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 32px;
+  color: #ffffff;
+}
+
+.topbar .brand {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.topbar .sub {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 1fr);
+  gap: 24px;
+  max-width: 1040px;
+  margin: 28px auto;
+  padding: 0 24px;
+}
+
+.panel {
+  padding: 24px 28px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.panel h1 {
+  margin: 0 0 12px;
+  font-size: 24px;
+}
+
+.panel h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.form label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.form input[type="text"],
+.form input[type="password"],
+.form input[type="tel"],
+.form input[type="email"],
+.form select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #c4c7c5;
+  border-radius: 6px;
+  font: inherit;
+  background: #ffffff;
+}
+
+.form .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form button[type="submit"] {
+  width: 100%;
+  margin-top: 20px;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.hint {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #5f6368;
+}
+
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

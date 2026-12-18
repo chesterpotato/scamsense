@@ -1,0 +1,7 @@
+# Runtime dependencies (top level). Pinned, hashed lock: requirements.txt
+# Regenerate: uv pip compile requirements.in --universal --python-version 3.11 --generate-hashes -o requirements.txt
+fastapi
+uvicorn[standard]
+httpx
+idna
+pydantic>=2

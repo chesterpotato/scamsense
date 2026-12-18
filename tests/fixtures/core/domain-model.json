@@ -1,0 +1,29 @@
+{
+  "version": "2026-12-18-fixture",
+  "kind": "logreg-binary-features",
+  "intercept": -4.0,
+  "weights": {
+    "g:888": 2.2,
+    "g:88$": 1.4,
+    "g:^tg": 0.9,
+    "g:913": 0.8,
+    "g:134": 0.9,
+    "g:344": 0.7,
+    "g:shop": 0.4,
+    "g:tea": -0.6,
+    "tld:vip": 2.1,
+    "tld:top": 1.6,
+    "tld:cyou": 1.8,
+    "tld:com.tw": -1.5,
+    "tld:gov.tw": -3.0,
+    "len:13-16": 0.3,
+    "dig:0": -0.4,
+    "dig:3-4": 1.1,
+    "dig:5+": 1.8,
+    "hyp:1": 0.2,
+    "hyp:2": 0.6
+  },
+  "thresholds": { "high": 0.95, "medium": 0.85, "low": 0.7 },
+  "training": { "positives": 0, "negatives": 0, "cutoff": "2026-08", "notes": "Hand-written fixture for unit tests; not a trained model." },
+  "metrics": {}
+}

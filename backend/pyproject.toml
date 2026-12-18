@@ -1,0 +1,10 @@
+# Tool configuration only; dependencies are pinned in requirements*.txt.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+filterwarnings = [
+    "error",
+    # Starlette 1.10 prefers the httpx2 package for its TestClient; httpx works the same.
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated:UserWarning",
+]

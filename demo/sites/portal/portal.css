@@ -1,0 +1,65 @@
+/* Demo portal (http://demo.localhost:8787/). */
+.portal {
+  max-width: 1040px;
+  margin: 24px auto;
+  padding: 0 24px;
+}
+
+.portal h1 {
+  margin-bottom: 8px;
+}
+
+code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: #e8eaed;
+  font-size: 0.92em;
+}
+
+.setup {
+  padding-left: 22px;
+}
+
+.sites {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.sites caption {
+  padding: 8px 0;
+  text-align: left;
+  font-weight: 700;
+}
+
+.sites th,
+.sites td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.sites a {
+  color: #1a0dab;
+  word-break: break-all;
+}
+
+.high {
+  color: #b3261e;
+  font-weight: 700;
+}
+
+.medium {
+  color: #a05a00;
+  font-weight: 700;
+}
+
+.low {
+  color: #7a5c00;
+}
+
+.safe {
+  color: #137333;
+}

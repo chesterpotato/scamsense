@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- Synthetic test page for tests/unit/collector.test.mjs: a fake parcel-fee payment form. Not a real site. -->
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <title>包裹地址不完整 - 補繳運費 NT$25</title>
+  <base href="https://pay.parcel-fee.example/checkout/">
+</head>
+<body>
+  <h1>您的包裹因地址不完整無法投遞</h1>
+  <p>請於今日內補繳運費 NT$25，逾期包裹將退回寄件人。</p>
+  <form action="submit" method="post">
+    <fieldset>
+      <legend>信用卡資料</legend>
+      <label>持卡人姓名 <input name="holder" autocomplete="cc-name"></label>
+      <label>信用卡卡號 <input name="cardNo" autocomplete="cc-number" inputmode="numeric" maxlength="19"></label>
+      <div>有效期限</div>
+      <input name="exp" autocomplete="cc-exp" placeholder="MM/YY">
+      <label for="cvv">背面末三碼</label>
+      <input id="cvv" name="cvv" type="password" maxlength="3" inputmode="numeric">
+    </fieldset>
+    <select name="installments"><option>一次付清</option></select>
+    <textarea name="note" placeholder="備註"></textarea>
+    <input name="otp" autocomplete="one-time-code" placeholder="請輸入簡訊動態密碼" maxlength="6">
+  </form>
+  <form action="javascript:void(0)"><input name="search" type="search" aria-label="搜尋"></form>
+  <input name="orphan" placeholder="表單外的欄位">
+  <img src="data:image/png;base64,iVBORw0KGgo=" class="site-logo" title="宅配通 標誌">
+  <a href="https://pay.parcel-fee.example/help">說明</a>
+  <a href="/terms">條款</a>
+  <iframe src="https://tracker.ads.example/pixel"></iframe>
+</body>
+</html>

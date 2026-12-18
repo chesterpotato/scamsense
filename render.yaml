@@ -1,0 +1,22 @@
+# Render Blueprint: the ScamSense backend as a free web service (see backend/README.md).
+# Secrets are never stored here: SAFE_BROWSING_API_KEY is entered in the Render dashboard.
+services:
+  - type: web
+    name: scamsense-backend
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --no-server-header
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.14
+      - key: SAFE_BROWSING_API_KEY
+        sync: false
+      # Render's proxy appends the client address to X-Forwarded-For.
+      - key: TRUSTED_PROXY_HOPS
+        value: "1"
+      - key: LOG_LEVEL
+        value: INFO

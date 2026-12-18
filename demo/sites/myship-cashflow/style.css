@@ -1,0 +1,23 @@
+/* Page C: simulated "sign the cash-flow service" page (convenience-store shipping). */
+.topbar {
+  background: linear-gradient(90deg, #008163 0%, #008163 60%, #f58220 60%, #f58220 75%, #e11b22 75%);
+}
+
+.notice h1 {
+  color: #c5221f;
+}
+
+.steps {
+  margin: 12px 0;
+  padding-left: 22px;
+}
+
+.order {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fff4e5;
+}
+
+.form button[type="submit"] {
+  background: #008163;
+}

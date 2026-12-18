@@ -1,0 +1,22 @@
+/* Page A: simulated bank login (look-alike domain). Colours only; no logos. */
+.topbar {
+  background: #00704a;
+}
+
+.alert {
+  border-top: 6px solid #d93025;
+}
+
+.alert h1 {
+  color: #b3261e;
+}
+
+.steps {
+  margin: 16px 0 0;
+  padding-left: 22px;
+  color: #3c4043;
+}
+
+.form button[type="submit"] {
+  background: #00704a;
+}

@@ -1,0 +1,29 @@
+{
+  "$comment": "Fixed data of the E2E stub backend (tests/e2e/stub-backend.mjs). lucky-outlet.cc is the demo page K (demo/sites/hosts.json, blocklisted: true); the *.example names are decoys that can never be real domains. Reputation ages are relative to the time of the request, so the answers do not drift with the calendar.",
+  "version": "e2e-stub-1.0.0",
+  "updatedAt": "2026-12-18T00:00:00Z",
+  "windowMonths": 12,
+  "blocklist": [
+    {
+      "key": "moda_fraud_urls",
+      "name": "數位發展部聲請停止解析之詐騙網址（測試資料）",
+      "domains": ["lucky-outlet.cc"]
+    },
+    {
+      "key": "165_dns_suspended",
+      "name": "165 遭停止解析涉詐網站（測試資料）",
+      "domains": ["e2e-decoy-one.example", "e2e-decoy-two.example", "e2e-decoy-three.example"]
+    }
+  ],
+  "reputation": {
+    "cathaybk-login.com": {
+      "rdap": { "status": "ok", "ageDays": 3, "registrar": "E2E Test Registrar", "statuses": ["client transfer prohibited"], "source": "https://rdap.example.invalid/com/v1/" }
+    },
+    "lucky-outlet.cc": {
+      "rdap": { "status": "ok", "ageDays": 12, "registrar": "E2E Test Registrar", "statuses": ["client hold"], "source": "https://rdap.example.invalid/cc/v1/" }
+    },
+    "cathaybk.com.tw": {
+      "rdap": { "status": "ok", "ageDays": 8635, "registrar": "E2E Test Registrar", "statuses": ["client transfer prohibited"], "source": "https://rdap.example.invalid/tw/" }
+    }
+  }
+}

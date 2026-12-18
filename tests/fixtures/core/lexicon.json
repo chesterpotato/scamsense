@@ -1,0 +1,56 @@
+{
+  "version": "2026-12-18-fixture",
+  "categories": {
+    "investment": {
+      "label": "投資詐騙",
+      "weight": { "first": 12, "each": 8, "cap": 30 },
+      "phrases": ["保證獲利", "穩賺不賠", "老師帶單", "飆股", "內線消息", "投資群組", "保本保息", "每月穩定獲利", "零風險", "高報酬"]
+    },
+    "shopping": {
+      "label": "購物詐騙",
+      "weight": { "first": 8, "each": 5, "cap": 20 },
+      "phrases": ["倒閉清倉", "清倉大拍賣", "全館1折", "限時搶購", "庫存有限", "最後一天", "一折起"]
+    },
+    "bank_phishing": {
+      "label": "假冒銀行",
+      "weight": { "first": 12, "each": 8, "cap": 30 },
+      "phrases": ["帳戶異常", "帳戶已凍結", "重新驗證", "身分驗證", "解除分期", "取消分期", "誤設分期", "重複扣款", "驗證您的帳戶"]
+    },
+    "government": {
+      "label": "假冒政府機關",
+      "weight": { "first": 12, "each": 8, "cap": 30 },
+      "phrases": ["交通違規", "罰鍰", "逾期未繳", "電子罰單", "繳費期限", "停駕處分", "地檢署", "監管帳戶", "ETC欠費", "通行費"]
+    },
+    "logistics": {
+      "label": "假冒物流",
+      "weight": { "first": 10, "each": 6, "cap": 25 },
+      "phrases": ["包裹無法投遞", "地址不完整", "重新投遞", "配送失敗", "補繳運費", "海關關稅", "包裹已暫停"]
+    },
+    "gambling_crypto": {
+      "label": "博弈與虛擬貨幣",
+      "weight": { "first": 12, "each": 8, "cap": 30 },
+      "phrases": ["線上娛樂城", "百家樂", "儲值送", "USDT", "泰達幣", "首儲", "出金"]
+    },
+    "urgency": {
+      "label": "催促恐嚇",
+      "weight": { "first": 5, "each": 3, "cap": 12 },
+      "phrases": ["立即處理", "24小時內", "否則將", "逾期將", "最後通知", "請盡快"]
+    },
+    "contact_push": {
+      "label": "引導私下聯絡",
+      "weight": { "first": 8, "each": 5, "cap": 18 },
+      "phrases": ["加LINE", "加入LINE", "加賴", "私訊客服", "Telegram客服", "LINE ID"]
+    },
+    "job_task": {
+      "label": "求職與刷單",
+      "weight": { "first": 12, "each": 8, "cap": 30 },
+      "phrases": ["在家工作", "日領", "輕鬆兼職", "刷單", "按讚賺錢", "任務佣金", "高薪兼差"]
+    },
+    "romance_prize": {
+      "label": "交友與中獎",
+      "weight": { "first": 10, "each": 6, "cap": 25 },
+      "phrases": ["恭喜您中獎", "幸運得主", "領取獎品", "中獎通知", "填寫資料領獎"]
+    }
+  },
+  "awarenessTerms": ["警方", "165反詐騙", "165專線", "記者", "報導", "提醒民眾", "詐騙手法", "刑事警察局", "詐騙集團", "呼籲"]
+}

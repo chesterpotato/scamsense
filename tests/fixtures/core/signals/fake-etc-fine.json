@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "url": "https://fetc-pay.top/notice",
+  "title": "遠通電收 eTag 通行費補繳",
+  "meta": { "ogSiteName": "", "ogTitle": "eTag 通行費逾期未繳通知", "applicationName": "", "description": "", "refresh": null },
+  "headings": ["通行費逾期未繳通知", "線上補繳"],
+  "logos": ["fetc logo"],
+  "text": "您的車輛有一筆國道通行費逾期未繳，金額 NT$ 132。依規定逾期將加收罰鍰，請於繳費期限前完成線上補繳，否則將移送處理並停駕處分。請輸入信用卡資料完成付款。",
+  "forms": [{ "action": "/pay/submit", "method": "post", "inputCount": 4 }],
+  "inputs": [
+    { "form": 0, "tag": "input", "type": "text", "name": "plate", "id": "plate", "placeholder": "車牌號碼", "autocomplete": "", "ariaLabel": "", "label": "車牌號碼", "maxLength": 8, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "card_number", "id": "card_number", "placeholder": "卡號", "autocomplete": "", "ariaLabel": "", "label": "信用卡號", "maxLength": 19, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "expiry_date", "id": "expiry_date", "placeholder": "MM/YY", "autocomplete": "", "ariaLabel": "", "label": "有效期限", "maxLength": 5, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "cvv", "id": "cvv", "placeholder": "CVV", "autocomplete": "", "ariaLabel": "", "label": "安全碼", "maxLength": 3, "inputMode": "numeric", "visible": true }
+  ],
+  "links": { "total": 5, "nullCount": 3, "hosts": {}, "contact": { "line": 0, "telegram": 0, "whatsapp": 0 }, "apk": 0 },
+  "resources": { "favicons": [], "imageHosts": {}, "scriptHosts": {}, "styleHosts": {} },
+  "iframes": { "count": 0, "hosts": {} },
+  "stats": { "textLength": 92, "collectMs": 1.7, "truncated": false }
+}

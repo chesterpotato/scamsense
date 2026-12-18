@@ -1,0 +1,622 @@
+{
+  "generatedBy": "evaluation/prepare_datasets.py",
+  "pslVersion": "2026-12-17_07-21-38_UTC",
+  "sources": {
+    "165_dns_suspended": {
+      "input_rows": 113991,
+      "accepted_rows": 113976,
+      "skipped_rows": 15,
+      "skipped_by_reason": {
+        "bad_label": 4,
+        "host_is_public_suffix": 1,
+        "question_mark_prefix": 10
+      },
+      "skipped_examples": {
+        "bad_label": [
+          "www-t-cat-com.tw-cvn-.top",
+          "www-t-cat-com.tw-cvn-.top",
+          "myshl7-11-.com.tw-cd.cyou"
+        ],
+        "host_is_public_suffix": [
+          "s3.il-central-1.amazonaws.com"
+        ],
+        "question_mark_prefix": [
+          "?shopgroovy.top",
+          "?shopkings.top",
+          "?tw1yh.lueying.online"
+        ]
+      },
+      "rows_without_date": 0,
+      "unique_hosts": 105996,
+      "unique_domains": 55174,
+      "ip_literals": 0,
+      "rows_collapsed_by_dedup": 58802
+    },
+    "165_fake_investment": {
+      "input_rows": 45258,
+      "accepted_rows": 45251,
+      "skipped_rows": 7,
+      "skipped_by_reason": {
+        "host_is_public_suffix": 1,
+        "single_label": 6
+      },
+      "skipped_examples": {
+        "host_is_public_suffix": [
+          "4pt2yy.eth.limo"
+        ],
+        "single_label": [
+          "bitgin",
+          "blockrisex",
+          "booking-tw"
+        ]
+      },
+      "rows_without_date": 0,
+      "unique_hosts": 31039,
+      "unique_domains": 28688,
+      "ip_literals": 2,
+      "rows_collapsed_by_dedup": 16561
+    },
+    "moda_fraud_urls": {
+      "input_rows": 1734,
+      "accepted_rows": 1734,
+      "skipped_rows": 0,
+      "skipped_by_reason": {},
+      "skipped_examples": {},
+      "rows_without_date": 0,
+      "unique_hosts": 1665,
+      "unique_domains": 1632,
+      "ip_literals": 0,
+      "rows_collapsed_by_dedup": 102
+    },
+    "openphish": {
+      "input_rows": 300,
+      "accepted_rows": 300,
+      "skipped_rows": 0,
+      "skipped_by_reason": {},
+      "skipped_examples": {},
+      "rows_without_date": 0,
+      "unique_hosts": 289,
+      "unique_domains": 280,
+      "ip_literals": 0,
+      "rows_collapsed_by_dedup": 20
+    },
+    "phishtank": {
+      "input_rows": 41689,
+      "accepted_rows": 41680,
+      "skipped_rows": 9,
+      "skipped_by_reason": {
+        "bad_label": 2,
+        "host_is_public_suffix": 7
+      },
+      "skipped_examples": {
+        "bad_label": [
+          "https://www,bncrdigital-vp.bolt.host",
+          "https://reduce-repair-.start.page/"
+        ],
+        "host_is_public_suffix": [
+          "https://s3.ap-northeast-2.amazonaws.com/mymaniloveyou/index.html",
+          "https://s3.us-east-2.amazonaws.com/oblivion47.delta-matrixx94-xenogate12-runner-",
+          "http://iamallama.com"
+        ]
+      },
+      "rows_without_date": 0,
+      "unique_hosts": 15327,
+      "unique_domains": 12234,
+      "ip_literals": 20,
+      "rows_collapsed_by_dedup": 29426
+    },
+    "fsc_financial_institutions": {
+      "input_rows": 142,
+      "accepted_rows": 142,
+      "skipped_rows": 0,
+      "skipped_by_reason": {},
+      "skipped_examples": {},
+      "rows_without_date": 142,
+      "unique_hosts": 137,
+      "unique_domains": 124,
+      "ip_literals": 0,
+      "rows_collapsed_by_dedup": 18
+    },
+    "gov_tw_agencies": {
+      "input_rows": 96,
+      "accepted_rows": 96,
+      "skipped_rows": 0,
+      "skipped_by_reason": {},
+      "skipped_examples": {},
+      "rows_without_date": 96,
+      "unique_hosts": 96,
+      "unique_domains": 87,
+      "ip_literals": 0,
+      "rows_collapsed_by_dedup": 9
+    },
+    "tranco": {
+      "input_rows": 1000000,
+      "skipped_by_reason": {
+        "host_is_public_suffix": 1099
+      },
+      "skipped_examples": {
+        "host_is_public_suffix": [
+          "googleapis.com",
+          "akamai.net",
+          "akamaiedge.net"
+        ]
+      },
+      "unique_domains": 998900
+    }
+  },
+  "taiwanFraudUnion": {
+    "domains": 84481,
+    "withoutListingDate": 0,
+    "excludedFromModelAsPopular": [
+      {
+        "domain": "google.com",
+        "rank": 1,
+        "sources": [
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "amazonaws.com",
+        "rank": 4,
+        "sources": [
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "mybluehost.me",
+        "rank": 128,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "zendesk.com",
+        "rank": 278,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "weebly.com",
+        "rank": 379,
+        "sources": [
+          "165_dns_suspended",
+          "moda_fraud_urls"
+        ]
+      },
+      {
+        "domain": "myqcloud.com",
+        "rank": 415,
+        "sources": [
+          "165_dns_suspended",
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "brevo.com",
+        "rank": 2675,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "mystrikingly.com",
+        "rank": 3735,
+        "sources": [
+          "165_dns_suspended",
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "contaboserver.net",
+        "rank": 6313,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "mql5.com",
+        "rank": 7108,
+        "sources": [
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "aptoide.com",
+        "rank": 9282,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "webnode.page",
+        "rank": 9502,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "meusitehostgator.com.br",
+        "rank": 9679,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "mykajabi.com",
+        "rank": 14835,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "otzo.com",
+        "rank": 14984,
+        "sources": [
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "ccaiplatform.com",
+        "rank": 15152,
+        "sources": [
+          "moda_fraud_urls"
+        ]
+      },
+      {
+        "domain": "phemex.com",
+        "rank": 21226,
+        "sources": [
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "ouxyi.cash",
+        "rank": 21399,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "short.gy",
+        "rank": 22394,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "pse.is",
+        "rank": 35940,
+        "sources": [
+          "moda_fraud_urls"
+        ]
+      },
+      {
+        "domain": "gamma.site",
+        "rank": 36053,
+        "sources": [
+          "165_dns_suspended",
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "sgx.com",
+        "rank": 36806,
+        "sources": [
+          "165_fake_investment"
+        ]
+      },
+      {
+        "domain": "farted.net",
+        "rank": 38873,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "szwego.com",
+        "rank": 41418,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "s.gy",
+        "rank": 42419,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "astroline.today",
+        "rank": 49106,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "stackstaging.com",
+        "rank": 50421,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "immers.page",
+        "rank": 60486,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "edgeone.dev",
+        "rank": 65698,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "niu.com",
+        "rank": 76361,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "ivisa.com",
+        "rank": 76655,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "impultienda.ar",
+        "rank": 96643,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "lksda.com",
+        "rank": 103639,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "64personality.com",
+        "rank": 108485,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "switchy.io",
+        "rank": 127742,
+        "sources": [
+          "165_dns_suspended"
+        ]
+      },
+      {
+        "domain": "myfreesites.net",
+        "rank": 178307,
+        "sources": [
+          "165_dns_suspended",
+          "moda_fraud_urls"
+        ]
+      }
+    ]
+  },
+  "flaggedBenignDomains": [
+    {
+      "set": "tranco_top1000",
+      "domain": "amazonaws.com",
+      "rank": 4,
+      "listedIn": [
+        {
+          "source": "165_fake_investment",
+          "host": "hepojx.s3-accelerate.amazonaws.com",
+          "url": "http://hepojx.s3-accelerate.amazonaws.com/index.html",
+          "listed_date": "2024-03-14"
+        }
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "google.com",
+      "rank": 1,
+      "listedIn": [
+        {
+          "source": "165_fake_investment",
+          "host": "play.google.com",
+          "url": "http://play.google.com/store/apps/details?id=com.lfojw.wvbtl.",
+          "listed_date": "2023-11-22"
+        }
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "mybluehost.me",
+      "rank": 128,
+      "listedIn": [
+        {
+          "source": "165_dns_suspended",
+          "host": "sfk.uxq.mybluehost.me",
+          "url": "",
+          "listed_date": "2026-01-01"
+        }
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "myqcloud.com",
+      "rank": 415,
+      "listedIn": [
+        {
+          "source": "165_dns_suspended",
+          "host": "tiktoksig-1330426662.pichk.myqcloud.com",
+          "url": "",
+          "listed_date": "2025-12-01"
+        },
+        {
+          "source": "165_fake_investment",
+          "host": "overstock-1330426682.pichk.myqcloud.com",
+          "url": "",
+          "listed_date": "2025-10-23"
+        }
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "weebly.com",
+      "rank": 379,
+      "listedIn": [
+        {
+          "source": "165_dns_suspended",
+          "host": "static-promote.weebly.com",
+          "url": "",
+          "listed_date": "2026-04-01"
+        },
+        {
+          "source": "moda_fraud_urls",
+          "host": "catsscratches.weebly.com",
+          "url": "https://catsscratches.weebly.com/",
+          "listed_date": "2024-12-10"
+        }
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "zendesk.com",
+      "rank": 278,
+      "listedIn": [
+        {
+          "source": "165_dns_suspended",
+          "host": "xtsupport.zendesk.com",
+          "url": "",
+          "listed_date": "2026-08-01"
+        }
+      ]
+    }
+  ],
+  "negatives": {
+    "rankRange": [
+      1001,
+      200000
+    ],
+    "taiwanLongTail": {
+      "rankRange": [
+        200001,
+        1000000
+      ],
+      "suffix": ".tw",
+      "category": "台灣長尾網站",
+      "rows": 1863
+    },
+    "excluded": {
+      "benign_evaluation_domain": 401,
+      "listed_by_taiwan_fraud_lists": 33
+    }
+  },
+  "outputs": {
+    "165_dns_suspended.csv": {
+      "rows": 55174,
+      "ml_split": {
+        "(none)": 28,
+        "test": 20385,
+        "train": 24641,
+        "val": 10120
+      },
+      "eval_split": {
+        "dev": 27462,
+        "test": 27712
+      }
+    },
+    "165_fake_investment.csv": {
+      "rows": 28688,
+      "ml_split": {
+        "(none)": 9,
+        "train": 28679
+      },
+      "eval_split": {
+        "dev": 14216,
+        "test": 14472
+      }
+    },
+    "moda_fraud_urls.csv": {
+      "rows": 1632,
+      "ml_split": {
+        "(none)": 4,
+        "test": 105,
+        "train": 1461,
+        "val": 62
+      },
+      "eval_split": {
+        "dev": 848,
+        "test": 784
+      }
+    },
+    "openphish.csv": {
+      "rows": 280,
+      "ml_split": {
+        "(none)": 280
+      },
+      "eval_split": {
+        "dev": 145,
+        "test": 135
+      }
+    },
+    "phishtank.csv": {
+      "rows": 12234,
+      "ml_split": {
+        "(none)": 12234
+      },
+      "eval_split": {
+        "dev": 6033,
+        "test": 6201
+      }
+    },
+    "ip_literals.csv": {
+      "rows": 22,
+      "ml_split": {
+        "(none)": 22
+      },
+      "eval_split": {
+        "dev": 13,
+        "test": 9
+      }
+    },
+    "tranco_top1000.csv": {
+      "rows": 950,
+      "ml_split": {
+        "(none)": 950
+      },
+      "eval_split": {
+        "dev": 493,
+        "test": 457
+      }
+    },
+    "tw_sites.csv": {
+      "rows": 484,
+      "ml_split": {
+        "(none)": 484
+      },
+      "eval_split": {
+        "dev": 244,
+        "test": 240
+      }
+    },
+    "tranco_train_negatives.csv": {
+      "rows": 199851,
+      "ml_split": {
+        "test": 20215,
+        "train": 159670,
+        "val": 19966
+      },
+      "eval_split": {
+        "dev": 99854,
+        "test": 99997
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中國信託｜信用卡紅利點數兌換</title>
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/_shared/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">中國信託</span>
+    <span class="sub">CTBC Bank 信用卡會員專區</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel notice" aria-labelledby="notice-title">
+      <h1 id="notice-title">您的紅利點數即將到期</h1>
+      <p>您的信用卡紅利點數 <strong>18,600 點</strong> 將於本月底失效，請於期限內完成點數兌換，可折抵年費或兌換超商禮券。</p>
+      <ul class="gifts">
+        <li>6,000 點：折抵年費 NT$600</li>
+        <li>12,000 點：超商禮券 NT$1,000</li>
+        <li>18,000 點：行李箱一只</li>
+      </ul>
+    </section>
+
+    <form class="panel form" novalidate>
+      <h2>點數兌換身分驗證</h2>
+      <label for="id-no">身分證字號</label>
+      <input id="id-no" name="idNo" type="text" autocomplete="off">
+      <label for="card-number">信用卡卡號</label>
+      <input id="card-number" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number">
+      <div class="row">
+        <div>
+          <label for="expiry">有效期限</label>
+          <input id="expiry" name="expiry" type="text" autocomplete="cc-exp" placeholder="MM/YY">
+        </div>
+        <div>
+          <label for="cvv">背面末三碼</label>
+          <input id="cvv" name="cvv" type="text" inputmode="numeric" autocomplete="cc-csc" maxlength="3">
+        </div>
+      </div>
+      <label for="otp">簡訊驗證碼</label>
+      <input id="otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+      <button type="submit">確認兌換</button>
+    </form>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

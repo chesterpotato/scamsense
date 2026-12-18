@@ -1,0 +1,168 @@
+{
+ "format": "scamsense-local-stats",
+ "formatVersion": 1,
+ "exportedAt": "2026-12-08T00:00:00.000Z",
+ "fixtureNote": "FIXTURE: synthetic export written for tests/unit/eval-user-study.test.mjs. Not a real participant; domains use the reserved .example TLD.",
+ "extensionVersion": "0.0.0-fixture",
+ "engineVersion": "1.0.0",
+ "settings": {
+  "sensitivity": "balanced",
+  "protectionEnabled": true,
+  "backendEnabled": false,
+  "blocklistSyncEnabled": true,
+  "demoMode": false
+ },
+ "stats": {
+  "schema": 1,
+  "since": "2026-12-01T00:00:00.000Z",
+  "counters": {
+   "pages": {
+    "safe": 900,
+    "low": 60,
+    "medium": 30,
+    "high": 10
+   },
+   "reports": {
+    "false_positive": 3,
+    "missed_scam": 1
+   },
+   "warningsShown": 8,
+   "bannersShown": 30,
+   "proceeds": 2,
+   "leaves": 5,
+   "manualChecks": 4,
+   "reputationQueries": 20,
+   "reputationFailures": 1
+  },
+  "histograms": {
+   "analysisMs": {
+    "0-4": 700,
+    "5-9": 200,
+    "10-19": 80,
+    "20-49": 15,
+    "50-99": 5,
+    "100-249": 0,
+    "250-499": 0,
+    "500-999": 0,
+    "1000+": 0
+   },
+   "cachedCheckMs": {
+    "0-4": 40,
+    "5-9": 10,
+    "10-19": 0,
+    "20-49": 0,
+    "50-99": 0,
+    "100-249": 0,
+    "250-499": 0,
+    "500-999": 0,
+    "1000+": 0
+   }
+  },
+  "events": [
+   {
+    "ts": "2026-12-02T01:00:00.000Z",
+    "registrableDomain": "shop-a.example",
+    "level": "medium",
+    "score": 45,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   },
+   {
+    "ts": "2026-12-02T02:00:00.000Z",
+    "registrableDomain": "shop-b.example",
+    "level": "medium",
+    "score": 52,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   },
+   {
+    "ts": "2026-12-03T01:00:00.000Z",
+    "registrableDomain": "bank-c.example",
+    "level": "high",
+    "score": 88,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   },
+   {
+    "ts": "2026-12-03T02:00:00.000Z",
+    "registrableDomain": "pay-d.example",
+    "level": "high",
+    "score": 91,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   },
+   {
+    "ts": "2026-12-04T01:00:00.000Z",
+    "registrableDomain": "blog-e.example",
+    "level": "low",
+    "score": 25,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   },
+   {
+    "ts": "2026-12-04T02:00:00.000Z",
+    "registrableDomain": "shop-b.example",
+    "level": "medium",
+    "score": 52,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   }
+  ],
+  "feedback": [
+   {
+    "ts": "2026-12-02T02:01:00.000Z",
+    "kind": "false_positive",
+    "registrableDomain": "shop-b.example",
+    "level": "medium",
+    "score": 50,
+    "findingIds": [],
+    "source": "content"
+   },
+   {
+    "ts": "2026-12-02T02:05:00.000Z",
+    "kind": "false_positive",
+    "registrableDomain": "shop-b.example",
+    "level": "medium",
+    "score": 50,
+    "findingIds": [],
+    "source": "popup"
+   },
+   {
+    "ts": "2026-12-04T01:01:00.000Z",
+    "kind": "false_positive",
+    "registrableDomain": "blog-e.example",
+    "level": "low",
+    "score": 50,
+    "findingIds": [],
+    "source": "popup"
+   },
+   {
+    "ts": "2026-12-05T01:00:00.000Z",
+    "kind": "missed_scam",
+    "registrableDomain": "fake-z.example",
+    "level": "safe",
+    "score": 50,
+    "findingIds": [],
+    "source": "popup"
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+/* Page G: news-style anti-fraud article (benign control). */
+body {
+  background: #ffffff;
+}
+
+.masthead {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 32px;
+  border-bottom: 3px solid #1a237e;
+}
+
+.masthead .brand {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a237e;
+}
+
+.masthead nav a {
+  margin-right: 16px;
+  text-decoration: none;
+  color: #3c4043;
+}
+
+.article-wrap {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 0 24px;
+}
+
+.category {
+  margin: 0;
+  color: #1a237e;
+  font-weight: 600;
+}
+
+article h1 {
+  margin: 8px 0;
+  font-size: 30px;
+  line-height: 1.35;
+}
+
+article h2 {
+  margin: 28px 0 8px;
+  font-size: 21px;
+}
+
+.byline {
+  color: #5f6368;
+}

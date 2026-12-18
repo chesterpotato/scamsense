@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小茅茶舖｜結帳</title>
+  <meta property="og:site_name" content="小茅茶舖">
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/_shared/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">小茅茶舖</span>
+    <span class="sub">台灣茶葉・產地直送</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel cart" aria-labelledby="cart-title">
+      <h1 id="cart-title">購物車明細</h1>
+      <table class="items">
+        <thead>
+          <tr><th scope="col">商品</th><th scope="col">數量</th><th scope="col">小計</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>阿里山高山烏龍茶 150g</td><td>2</td><td>NT$1,160</td></tr>
+          <tr><td>東方美人茶 75g</td><td>1</td><td>NT$680</td></tr>
+          <tr><td>運費</td><td></td><td>NT$60</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row">合計</th><td></td><td>NT$1,900</td></tr>
+        </tfoot>
+      </table>
+      <p class="hint">滿 NT$2,000 免運費。七天鑑賞期內可申請退貨。</p>
+    </section>
+
+    <!-- Same-site form target on purpose: it exercises the cross-domain-form rule.
+         demo.js cancels the submit and the server's CSP (form-action 'none') blocks it. -->
+    <form class="panel form" action="/checkout/" method="post" novalidate>
+      <h2>收件與付款資訊</h2>
+      <label for="name">收件人姓名</label>
+      <input id="name" name="name" type="text" autocomplete="name">
+      <label for="phone">手機號碼</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel">
+
+      <fieldset>
+        <legend>運送方式</legend>
+        <label class="choice"><input type="radio" name="shipping" value="seven" checked> 7-ELEVEN 取貨</label>
+        <label class="choice"><input type="radio" name="shipping" value="family"> 全家取貨</label>
+        <label class="choice"><input type="radio" name="shipping" value="tcat"> 黑貓宅急便</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>付款方式</legend>
+        <label class="choice"><input type="radio" name="payment" value="card" checked> 信用卡</label>
+        <label class="choice"><input type="radio" name="payment" value="linepay"> LINE Pay</label>
+        <label class="choice"><input type="radio" name="payment" value="jkopay"> 街口支付</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>信用卡資料</legend>
+        <label for="cc-name">持卡人姓名</label>
+        <input id="cc-name" name="ccName" type="text" autocomplete="cc-name">
+        <label for="cc-number">卡號</label>
+        <input id="cc-number" name="ccNumber" type="text" inputmode="numeric" autocomplete="cc-number">
+        <div class="row">
+          <div>
+            <label for="cc-exp">有效期限</label>
+            <input id="cc-exp" name="ccExp" type="text" autocomplete="cc-exp" placeholder="MM/YY">
+          </div>
+          <div>
+            <label for="cc-csc">安全碼</label>
+            <input id="cc-csc" name="ccCsc" type="text" inputmode="numeric" autocomplete="cc-csc" maxlength="3">
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">確認付款 NT$1,900</button>
+    </form>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

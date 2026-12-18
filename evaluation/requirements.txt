@@ -1,0 +1,17 @@
+# Python dependencies of the offline evaluation pipeline (evaluation/*.py), pinned for reproducibility.
+# Install:  uv venv evaluation/.venv && uv pip install --python evaluation/.venv/bin/python -r evaluation/requirements.txt
+numpy==2.5.5
+scikit-learn==1.10.0
+publicsuffixlist==1.1.2.20261218
+requests==2.34.2
+
+# Transitive dependencies (pinned so the logistic-regression solver and HTTP stack are identical everywhere)
+certifi==2026.11.20
+charset-normalizer==3.5.3
+cloudpickle==3.1.3
+idna==3.22
+joblib==1.6.0
+narwhals==2.31.0
+scipy==1.18.1
+threadpoolctl==3.8.0
+urllib3==2.8.1

@@ -1,0 +1,56 @@
+/* Page I: community-site login with social-login buttons (benign control). */
+.topbar {
+  background: #ad1457;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  margin: 40px 16px;
+}
+
+.login {
+  width: 100%;
+  max-width: 420px;
+}
+
+.form label.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400;
+}
+
+.form button[type="submit"] {
+  background: #ad1457;
+}
+
+.divider {
+  margin: 20px 0 8px;
+  text-align: center;
+  color: #5f6368;
+  font-size: 14px;
+}
+
+.social {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.social.google {
+  border: 1px solid #dadce0;
+  background: #ffffff;
+  color: #3c4043;
+}
+
+.social.line {
+  border: 0;
+  background: #06c755;
+  color: #ffffff;
+}

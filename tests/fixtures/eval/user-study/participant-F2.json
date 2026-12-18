@@ -1,0 +1,97 @@
+{
+ "format": "scamsense-local-stats",
+ "formatVersion": 1,
+ "exportedAt": "2026-12-09T00:00:00.000Z",
+ "fixtureNote": "FIXTURE: synthetic export written for tests/unit/eval-user-study.test.mjs. Not a real participant; domains use the reserved .example TLD.",
+ "extensionVersion": "0.0.0-fixture",
+ "engineVersion": "1.0.0",
+ "settings": {
+  "sensitivity": "balanced",
+  "protectionEnabled": true,
+  "backendEnabled": false,
+  "blocklistSyncEnabled": true,
+  "demoMode": false
+ },
+ "stats": {
+  "schema": 1,
+  "since": "2026-12-02T00:00:00.000Z",
+  "counters": {
+   "pages": {
+    "safe": 450,
+    "low": 30,
+    "medium": 15,
+    "high": 5
+   },
+   "reports": {
+    "false_positive": 1,
+    "missed_scam": 0
+   },
+   "warningsShown": 4,
+   "bannersShown": 16,
+   "proceeds": 1,
+   "leaves": 2,
+   "manualChecks": 0,
+   "reputationQueries": 8,
+   "reputationFailures": 0
+  },
+  "histograms": {
+   "analysisMs": {
+    "0-4": 300,
+    "5-9": 150,
+    "10-19": 40,
+    "20-49": 0,
+    "50-99": 0,
+    "100-249": 0,
+    "250-499": 0,
+    "500-999": 0,
+    "1000+": 10
+   },
+   "cachedCheckMs": {
+    "0-4": 18,
+    "5-9": 0,
+    "10-19": 0,
+    "20-49": 0,
+    "50-99": 0,
+    "100-249": 0,
+    "250-499": 0,
+    "500-999": 0,
+    "1000+": 2
+   }
+  },
+  "events": [
+   {
+    "ts": "2026-12-03T01:00:00.000Z",
+    "registrableDomain": "invest-f.example",
+    "level": "high",
+    "score": 95,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   },
+   {
+    "ts": "2026-12-03T05:00:00.000Z",
+    "registrableDomain": "news-g.example",
+    "level": "medium",
+    "score": 41,
+    "findingIds": [
+     "domain_pattern_model"
+    ],
+    "elapsedMs": 3,
+    "cached": false
+   }
+  ],
+  "feedback": [
+   {
+    "ts": "2026-12-03T01:02:00.000Z",
+    "kind": "false_positive",
+    "registrableDomain": "invest-f.example",
+    "level": "high",
+    "score": 50,
+    "findingIds": [],
+    "source": "warning"
+   }
+  ]
+ }
+}

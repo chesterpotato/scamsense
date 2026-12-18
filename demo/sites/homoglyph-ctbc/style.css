@@ -1,0 +1,17 @@
+/* Page F: simulated credit-card reward page on a homoglyph (punycode) domain. */
+.topbar {
+  background: #00754a;
+}
+
+.notice h1 {
+  color: #b3261e;
+}
+
+.gifts {
+  margin: 12px 0 0;
+  padding-left: 22px;
+}
+
+.form button[type="submit"] {
+  background: #c8102e;
+}

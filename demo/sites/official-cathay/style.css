@@ -1,0 +1,14 @@
+/* Page J: login page served on a host that demo mode maps to an official brand domain. */
+.topbar {
+  background: #00704a;
+}
+
+.tips {
+  margin: 12px 0 0;
+  padding-left: 22px;
+  color: #3c4043;
+}
+
+.form button[type="submit"] {
+  background: #00704a;
+}

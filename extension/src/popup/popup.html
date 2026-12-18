@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ScamSense 防詐偵測</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <header class="top">
+    <img src="../../icons/icon32.png" alt="" width="24" height="24">
+    <h1>ScamSense 防詐偵測</h1>
+    <label class="switch" title="即時防護開關">
+      <input type="checkbox" id="pp-protection" role="switch">
+      <span>即時防護</span>
+    </label>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="pp-current-heading">
+      <h2 id="pp-current-heading">目前網站</h2>
+      <div id="pp-verdict" aria-live="polite">
+        <p class="muted">正在檢查…</p>
+      </div>
+      <div class="report">
+        <button type="button" id="pp-report-scam">回報此網站為詐騙</button>
+        <button type="button" id="pp-report-fp">回報誤判</button>
+      </div>
+      <p class="status" id="pp-report-status" role="status"></p>
+    </section>
+
+    <section class="card" aria-labelledby="pp-check-heading">
+      <h2 id="pp-check-heading">手動檢查網址</h2>
+      <form id="pp-check-form" class="check-form" novalidate>
+        <label for="pp-check-input" class="visually-hidden">要檢查的網址或網域</label>
+        <input id="pp-check-input" type="text" inputmode="url" maxlength="2048" autocomplete="off" spellcheck="false" placeholder="例如 example.com 或完整網址">
+        <button type="submit" id="pp-check-button">檢查</button>
+      </form>
+      <div id="pp-check-result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <button type="button" class="link" id="pp-options">設定與統計</button>
+    <span class="muted">頁面內容只在本機分析</span>
+  </footer>
+</body>
+</html>

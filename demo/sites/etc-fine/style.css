@@ -1,0 +1,30 @@
+/* Page E: simulated electronic toll (ETC) arrears payment page. */
+.topbar {
+  background: #0052a5;
+}
+
+.notice h1 {
+  color: #b3261e;
+}
+
+.bill {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+}
+
+.bill th,
+.bill td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+.bill th {
+  width: 7em;
+  color: #5f6368;
+}
+
+.form button[type="submit"] {
+  background: #0052a5;
+}

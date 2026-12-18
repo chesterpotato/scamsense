@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "url": "https://esun-service.cc/cancel-installment",
+  "title": "玉山銀行 線上客服 - 解除分期付款設定",
+  "meta": { "ogSiteName": "", "ogTitle": "", "applicationName": "", "description": "誤設分期付款？線上即可取消分期，避免重複扣款。", "refresh": null },
+  "headings": ["解除分期付款設定", "請依指示完成驗證"],
+  "logos": [],
+  "text": "您好，您在本行合作商店的訂單因系統錯誤被誤設分期（12 期），每月將重複扣款。請依下列步驟操作以取消分期：一、輸入信用卡卡號、有效期限與卡片背面末三碼；二、輸入退款入帳的銀行帳號；三、輸入手機收到的簡訊驗證碼。請盡快完成，逾期將無法退款。玉山銀行客服中心",
+  "forms": [{ "action": "", "method": "post", "inputCount": 6 }],
+  "inputs": [
+    { "form": 0, "tag": "input", "type": "text", "name": "cardno", "id": "card-number", "placeholder": "信用卡卡號", "autocomplete": "cc-number", "ariaLabel": "", "label": "信用卡卡號", "maxLength": 19, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "select", "type": "select-one", "name": "exp_month", "id": "exp-month", "placeholder": "", "autocomplete": "cc-exp-month", "ariaLabel": "到期月份", "label": "有效期限", "maxLength": null, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "select", "type": "select-one", "name": "exp_year", "id": "exp-year", "placeholder": "", "autocomplete": "cc-exp-year", "ariaLabel": "到期年份", "label": "有效期限", "maxLength": null, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "tel", "name": "cvc", "id": "cvc", "placeholder": "末三碼", "autocomplete": "cc-csc", "ariaLabel": "", "label": "卡片背面末三碼", "maxLength": 3, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "acct", "id": "acct", "placeholder": "退款銀行帳號", "autocomplete": "", "ariaLabel": "", "label": "銀行帳號", "maxLength": 16, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "tel", "name": "sms", "id": "sms", "placeholder": "簡訊驗證碼", "autocomplete": "one-time-code", "ariaLabel": "", "label": "簡訊驗證碼", "maxLength": 6, "inputMode": "numeric", "visible": true }
+  ],
+  "links": { "total": 6, "nullCount": 2, "hosts": {}, "contact": { "line": 1, "telegram": 0, "whatsapp": 0 }, "apk": 0 },
+  "resources": { "favicons": [], "imageHosts": {}, "scriptHosts": {}, "styleHosts": {} },
+  "iframes": { "count": 0, "hosts": {} },
+  "stats": { "textLength": 186, "collectMs": 2.9, "truncated": false }
+}

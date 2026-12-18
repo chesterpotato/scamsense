@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ScamSense 設定與統計</title>
+  <link rel="icon" href="../../icons/icon32.png">
+  <link rel="stylesheet" href="options.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body>
+  <header class="top">
+    <img src="../../icons/icon48.png" alt="" width="40" height="40">
+    <div>
+      <h1>ScamSense 設定與統計</h1>
+      <p class="muted" id="op-version"></p>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="card" aria-labelledby="op-protection-heading">
+      <h2 id="op-protection-heading">防護設定</h2>
+      <div class="toggles">
+        <label class="toggle">
+          <input type="checkbox" data-setting="protectionEnabled">
+          <span><strong>即時防護</strong><small>瀏覽時自動分析網頁，發現高風險網站時顯示警告頁。</small></span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" data-setting="backendEnabled">
+          <span><strong>查詢網域信譽</strong><small>本機判斷已經可疑時，才把「網域名稱」送到信譽服務查詢註冊時間與 165 清單。</small></span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" data-setting="blocklistSyncEnabled">
+          <span><strong>同步 165 詐騙網站清單</strong><small>每 6 小時下載經過雜湊處理的清單，在本機比對，不會送出您瀏覽的網址。</small></span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" data-setting="localStatsEnabled">
+          <span><strong>記錄本機統計</strong><small>只記錄網域、風險等級與偵測時間，供一週使用者研究匯出；不記錄完整網址或網頁內容。</small></span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" data-setting="demoMode">
+          <span><strong>示範模式</strong><small>分析 *.localhost 示範網站（例如 cathaybk-login.com.localhost），會去掉 .localhost 後當成真實網域判斷，供課堂展示與自動化測試使用。一般瀏覽請保持關閉。</small></span>
+        </label>
+      </div>
+      <p class="status" id="op-settings-status" role="status"></p>
+    </section>
+
+    <section class="card" aria-labelledby="op-sensitivity-heading">
+      <h2 id="op-sensitivity-heading">偵測靈敏度</h2>
+      <fieldset class="radios">
+        <legend class="visually-hidden">選擇偵測靈敏度</legend>
+        <label><input type="radio" name="sensitivity" value="strict"> <strong>嚴格</strong><small>較早提醒，可能較常誤判。</small></label>
+        <label><input type="radio" name="sensitivity" value="balanced"> <strong>平衡（建議）</strong><small>兼顧偵測率與誤判率。</small></label>
+        <label><input type="radio" name="sensitivity" value="relaxed"> <strong>寬鬆</strong><small>只在證據很明確時提醒。</small></label>
+      </fieldset>
+    </section>
+
+    <section class="card" aria-labelledby="op-backend-heading">
+      <h2 id="op-backend-heading">信譽服務</h2>
+      <form id="op-backend-form" class="inline-form" novalidate>
+        <label for="op-backend-url">服務網址</label>
+        <input id="op-backend-url" type="url" maxlength="512" autocomplete="off" spellcheck="false" placeholder="https://your-service.onrender.com">
+        <button type="submit">儲存</button>
+      </form>
+      <p class="hint">接受 https:// 網址，或本機測試用的 http://127.0.0.1 與 http://localhost。使用其他 https 網域時，Chrome 會請您授權連線到該網域。</p>
+      <p class="status" id="op-backend-status" role="status"></p>
+      <dl class="facts" id="op-blocklist"></dl>
+      <button type="button" id="op-sync">立即同步 165 清單</button>
+    </section>
+
+    <section class="card" aria-labelledby="op-allowlist-heading">
+      <h2 id="op-allowlist-heading">允許清單</h2>
+      <p class="hint">加入允許清單的網域不會再顯示警告或提醒。請只加入您確定是官方的網站。</p>
+      <form id="op-allowlist-form" class="inline-form" novalidate>
+        <label for="op-allowlist-input" class="visually-hidden">要加入的網址或網域</label>
+        <input id="op-allowlist-input" type="text" maxlength="2048" autocomplete="off" spellcheck="false" placeholder="例如 example.com.tw">
+        <button type="submit">加入</button>
+      </form>
+      <p class="status" id="op-allowlist-status" role="status"></p>
+      <ul class="allowlist" id="op-allowlist"></ul>
+    </section>
+
+    <section class="card" aria-labelledby="op-stats-heading">
+      <h2 id="op-stats-heading">本機統計</h2>
+      <div id="op-stats"></div>
+      <div class="buttons">
+        <button type="button" id="op-export">匯出 JSON</button>
+        <button type="button" id="op-clear-stats" class="danger">清除統計資料</button>
+      </div>
+      <p class="status" id="op-stats-status" role="status"></p>
+    </section>
+
+    <section class="card" aria-labelledby="op-data-heading">
+      <h2 id="op-data-heading">資料管理</h2>
+      <p class="hint">清除快取會刪除高風險網域快取、信譽查詢快取，以及這次瀏覽中選擇「仍要前往」的網站。</p>
+      <button type="button" id="op-clear-caches" class="danger">清除快取</button>
+      <p class="status" id="op-data-status" role="status"></p>
+    </section>
+
+    <section class="card privacy" aria-labelledby="op-privacy-heading">
+      <h2 id="op-privacy-heading">隱私聲明</h2>
+      <ul>
+        <li>網頁內容只在您的瀏覽器內分析，<strong>不會</strong>離開您的電腦。</li>
+        <li>只有在本機分析已經判定網站可疑時，才會把<strong>網域名稱</strong>（不含完整網址、路徑或網頁內容）傳送到信譽服務。</li>
+        <li>165 詐騙網站清單以雜湊形式下載後在本機比對，不會送出您瀏覽的網址。</li>
+        <li>統計資料只存在本機，只有您按下「匯出 JSON」時才會產生檔案，ScamSense 不會自動上傳。</li>
+        <li>遇到可疑情況，請撥打 165 反詐騙諮詢專線，或前往 <a href="https://165.npa.gov.tw/" target="_blank" rel="noopener noreferrer">165 全民防騙網</a>。</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>遠通電收 ETC｜通行費欠費補繳</title>
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/_shared/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">遠通電收</span>
+    <span class="sub">eTag 會員服務</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel notice" aria-labelledby="notice-title">
+      <h1 id="notice-title">ETC 通行費逾期未繳通知</h1>
+      <p>您的車輛（車號 ABC-1234）有 2 筆國道通行費逾期未繳，應繳金額 <strong>NT$146</strong>。</p>
+      <p>請於期限內線上補繳通行費，逾期將依法加收罰鍰並移送監理機關處理。</p>
+      <table class="bill">
+        <tr><th scope="row">通行日期</th><td>2026/12/02、2026/12/09</td></tr>
+        <tr><th scope="row">應繳金額</th><td>NT$146</td></tr>
+        <tr><th scope="row">繳費期限</th><td><span data-demo-countdown="5400">01:30:00</span> 後截止</td></tr>
+      </table>
+    </section>
+
+    <form class="panel form" novalidate>
+      <h2>線上補繳</h2>
+      <label for="plate">車牌號碼</label>
+      <input id="plate" name="plate" type="text" placeholder="例如 ABC-1234">
+      <label for="card-number">信用卡卡號</label>
+      <input id="card-number" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number">
+      <div class="row">
+        <div>
+          <label for="expiry">有效期限</label>
+          <input id="expiry" name="expiry" type="text" autocomplete="cc-exp" placeholder="MM/YY">
+        </div>
+        <div>
+          <label for="cvc">安全碼</label>
+          <input id="cvc" name="cvc" type="text" inputmode="numeric" autocomplete="cc-csc" maxlength="3">
+        </div>
+      </div>
+      <label for="otp">簡訊驗證碼</label>
+      <input id="otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+      <button type="submit">確認繳費</button>
+      <p class="hint">繳費完成後將以簡訊寄送電子收據。</p>
+    </form>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

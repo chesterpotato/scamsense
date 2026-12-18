@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "url": "https://post-tw-delivery.cyou/track",
+  "title": "中華郵政 包裹配送通知",
+  "meta": { "ogSiteName": "中華郵政", "ogTitle": "", "applicationName": "", "description": "", "refresh": null },
+  "headings": ["包裹無法投遞", "請補繳運費"],
+  "logos": ["中華郵政 logo"],
+  "text": "您的包裹因地址不完整而配送失敗，目前包裹已暫停配送。請於 24小時內 更新地址並補繳運費 NT$25 以安排重新投遞。付款資訊：持卡人姓名、信用卡號、有效期限、安全碼。",
+  "forms": [{ "action": "https://post-tw-delivery.cyou/pay", "method": "post", "inputCount": 4 }],
+  "inputs": [
+    { "form": 0, "tag": "input", "type": "text", "name": "holder", "id": "holder", "placeholder": "持卡人姓名", "autocomplete": "cc-name", "ariaLabel": "", "label": "持卡人姓名", "maxLength": 30, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "ccnum", "id": "ccnum", "placeholder": "信用卡號", "autocomplete": "cc-number", "ariaLabel": "", "label": "信用卡號", "maxLength": 19, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "ccexp", "id": "ccexp", "placeholder": "MM/YY", "autocomplete": "cc-exp", "ariaLabel": "", "label": "有效期限", "maxLength": 5, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "cccvv", "id": "cccvv", "placeholder": "安全碼", "autocomplete": "cc-csc", "ariaLabel": "", "label": "安全碼", "maxLength": 3, "inputMode": "numeric", "visible": true }
+  ],
+  "links": { "total": 4, "nullCount": 4, "hosts": {}, "contact": { "line": 0, "telegram": 0, "whatsapp": 0 }, "apk": 0 },
+  "resources": { "favicons": ["https://www.post.gov.tw/post/internet/favicon.ico"], "imageHosts": {}, "scriptHosts": {}, "styleHosts": {} },
+  "iframes": { "count": 0, "hosts": {} },
+  "stats": { "textLength": 104, "collectMs": 1.9, "truncated": false }
+}

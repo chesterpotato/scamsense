@@ -1,0 +1,26 @@
+/* Page B: simulated "cancel the installment plan" page (e-commerce impersonation). */
+.topbar {
+  background: #ee4d2d;
+}
+
+.notice h1 {
+  color: #d0011b;
+}
+
+.order {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border: 1px dashed #ee4d2d;
+  border-radius: 8px;
+  background: #fff6f4;
+}
+
+.order p {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+}
+
+.form button[type="submit"] {
+  background: #ee4d2d;
+}

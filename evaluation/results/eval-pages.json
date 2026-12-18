@@ -1,0 +1,1670 @@
+{
+  "format": "scamsense-eval",
+  "formatVersion": 1,
+  "config": {
+    "id": "C1",
+    "key": "rules+model",
+    "file": "eval-C1-rules-model.json",
+    "label": "C1 規則＋模型",
+    "description": "C0 加上網域模式模型",
+    "model": true,
+    "blocklist": false,
+    "age": false
+  },
+  "engineVersion": "1.0.0",
+  "dataVersions": {
+    "brands": "2026-12-18",
+    "lexicon": "2026-12-18",
+    "tlds": "2026-12-18",
+    "domainModel": "2026-12-18"
+  },
+  "environment": {
+    "node": "v26.15.1",
+    "platform": "darwin-arm64"
+  },
+  "crawl": {
+    "attempted": 1373,
+    "collected": 1005,
+    "failures": {
+      "dns": 199,
+      "tls": 30,
+      "listed_host": 25,
+      "non_html": 13,
+      "timeout": 79,
+      "aborted": 8,
+      "connection": 7,
+      "blocked": 7
+    },
+    "byDataset": {
+      "tranco_top1000": {
+        "attempted": 891,
+        "collected": 608
+      },
+      "tw_sites": {
+        "attempted": 482,
+        "collected": 397
+      }
+    },
+    "redirectedToOtherSite": 100,
+    "timedOutButCollected": 21,
+    "excludedAsListed": 61,
+    "blockedListedRequests": 5054,
+    "sitesWithBlockedRequests": 704,
+    "localNetworkFailures": 0,
+    "recrawledSites": 232,
+    "finished": true
+  },
+  "page": {
+    "slices": {
+      "all": {
+        "n": 1005,
+        "flagged": {
+          "low": {
+            "k": 33,
+            "n": 1005,
+            "rate": 0.032836,
+            "ci95": [
+              0.023475,
+              0.045754
+            ]
+          },
+          "medium": {
+            "k": 6,
+            "n": 1005,
+            "rate": 0.00597,
+            "ci95": [
+              0.002739,
+              0.012964
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 1005,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.003808
+            ]
+          }
+        },
+        "levels": {
+          "safe": 972,
+          "low": 27,
+          "medium": 6,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 175,
+          "scam_phrases_gambling_crypto": 145,
+          "domain_pattern_model": 24,
+          "sensitive_password": 21,
+          "brand_claim_unofficial": 20,
+          "scam_phrases_government": 13,
+          "contact_push": 12,
+          "scam_phrases_investment": 12,
+          "scam_phrases_bank_phishing": 5,
+          "scam_phrases_urgency": 5,
+          "scam_phrases_job_task": 4,
+          "scam_phrases_romance_prize": 4,
+          "lookalike_combo": 3,
+          "scam_phrases_shopping": 2,
+          "brand_impersonation_form": 1,
+          "brand_resource_hotlink": 1,
+          "digit_heavy": 1,
+          "lookalike_and_claim": 1,
+          "many_hyphens": 1
+        },
+        "positiveHits": {
+          "official_domain": 139,
+          "awareness_context": 43
+        }
+      },
+      "dataset:tranco_top1000": {
+        "n": 608,
+        "flagged": {
+          "low": {
+            "k": 13,
+            "n": 608,
+            "rate": 0.021382,
+            "ci95": [
+              0.012537,
+              0.036236
+            ]
+          },
+          "medium": {
+            "k": 1,
+            "n": 608,
+            "rate": 0.001645,
+            "ci95": [
+              0.00029,
+              0.009257
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 608,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.006279
+            ]
+          }
+        },
+        "levels": {
+          "safe": 595,
+          "low": 12,
+          "medium": 1,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_gambling_crypto": 133,
+          "scam_phrases_contact_push": 90,
+          "brand_claim_unofficial": 11,
+          "sensitive_password": 8,
+          "domain_pattern_model": 7,
+          "contact_push": 3,
+          "lookalike_combo": 3,
+          "lookalike_and_claim": 1,
+          "many_hyphens": 1,
+          "scam_phrases_bank_phishing": 1,
+          "scam_phrases_investment": 1,
+          "scam_phrases_job_task": 1,
+          "scam_phrases_romance_prize": 1
+        },
+        "positiveHits": {
+          "official_domain": 58,
+          "awareness_context": 1
+        }
+      },
+      "status_other": {
+        "n": 93,
+        "flagged": {
+          "low": {
+            "k": 5,
+            "n": 93,
+            "rate": 0.053763,
+            "ci95": [
+              0.023181,
+              0.119748
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 93,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.039668
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 93,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.039668
+            ]
+          }
+        },
+        "levels": {
+          "safe": 88,
+          "low": 5,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 20,
+          "scam_phrases_gambling_crypto": 5,
+          "sensitive_password": 3,
+          "domain_pattern_model": 2,
+          "lookalike_combo": 2,
+          "brand_claim_unofficial": 1,
+          "contact_push": 1,
+          "digit_heavy": 1,
+          "many_hyphens": 1
+        },
+        "positiveHits": {
+          "official_domain": 7
+        }
+      },
+      "timed_out": {
+        "n": 21,
+        "flagged": {
+          "low": {
+            "k": 2,
+            "n": 21,
+            "rate": 0.095238,
+            "ci95": [
+              0.026519,
+              0.289141
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 21,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.154639
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 21,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.154639
+            ]
+          }
+        },
+        "levels": {
+          "safe": 19,
+          "low": 2,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 3,
+          "sensitive_password": 3,
+          "scam_phrases_gambling_crypto": 2,
+          "brand_claim_unofficial": 1,
+          "contact_push": 1
+        },
+        "positiveHits": {
+          "official_domain": 2
+        }
+      },
+      "status_2xx": {
+        "n": 912,
+        "flagged": {
+          "low": {
+            "k": 28,
+            "n": 912,
+            "rate": 0.030702,
+            "ci95": [
+              0.021326,
+              0.044015
+            ]
+          },
+          "medium": {
+            "k": 6,
+            "n": 912,
+            "rate": 0.006579,
+            "ci95": [
+              0.003019,
+              0.014279
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 912,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.004194
+            ]
+          }
+        },
+        "levels": {
+          "safe": 884,
+          "low": 22,
+          "medium": 6,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 155,
+          "scam_phrases_gambling_crypto": 140,
+          "domain_pattern_model": 22,
+          "brand_claim_unofficial": 19,
+          "sensitive_password": 18,
+          "scam_phrases_government": 13,
+          "scam_phrases_investment": 12,
+          "contact_push": 11,
+          "scam_phrases_bank_phishing": 5,
+          "scam_phrases_urgency": 5,
+          "scam_phrases_job_task": 4,
+          "scam_phrases_romance_prize": 4,
+          "scam_phrases_shopping": 2,
+          "brand_impersonation_form": 1,
+          "brand_resource_hotlink": 1,
+          "lookalike_and_claim": 1,
+          "lookalike_combo": 1
+        },
+        "positiveHits": {
+          "official_domain": 132,
+          "awareness_context": 43
+        }
+      },
+      "dataset:tw_sites": {
+        "n": 397,
+        "flagged": {
+          "low": {
+            "k": 20,
+            "n": 397,
+            "rate": 0.050378,
+            "ci95": [
+              0.032846,
+              0.076528
+            ]
+          },
+          "medium": {
+            "k": 5,
+            "n": 397,
+            "rate": 0.012594,
+            "ci95": [
+              0.005391,
+              0.02914
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 397,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.009583
+            ]
+          }
+        },
+        "levels": {
+          "safe": 377,
+          "low": 15,
+          "medium": 5,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 85,
+          "domain_pattern_model": 17,
+          "scam_phrases_government": 13,
+          "sensitive_password": 13,
+          "scam_phrases_gambling_crypto": 12,
+          "scam_phrases_investment": 11,
+          "brand_claim_unofficial": 9,
+          "contact_push": 9,
+          "scam_phrases_urgency": 5,
+          "scam_phrases_bank_phishing": 4,
+          "scam_phrases_job_task": 3,
+          "scam_phrases_romance_prize": 3,
+          "scam_phrases_shopping": 2,
+          "brand_impersonation_form": 1,
+          "brand_resource_hotlink": 1,
+          "digit_heavy": 1
+        },
+        "positiveHits": {
+          "official_domain": 81,
+          "awareness_context": 42
+        }
+      },
+      "source:tranco": {
+        "n": 229,
+        "flagged": {
+          "low": {
+            "k": 14,
+            "n": 229,
+            "rate": 0.061135,
+            "ci95": [
+              0.036763,
+              0.099989
+            ]
+          },
+          "medium": {
+            "k": 4,
+            "n": 229,
+            "rate": 0.017467,
+            "ci95": [
+              0.006813,
+              0.044043
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 229,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.016498
+            ]
+          }
+        },
+        "levels": {
+          "safe": 215,
+          "low": 10,
+          "medium": 4,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 55,
+          "domain_pattern_model": 13,
+          "sensitive_password": 12,
+          "contact_push": 6,
+          "scam_phrases_government": 6,
+          "scam_phrases_gambling_crypto": 5,
+          "scam_phrases_investment": 5,
+          "brand_claim_unofficial": 4,
+          "scam_phrases_urgency": 4,
+          "scam_phrases_bank_phishing": 2,
+          "scam_phrases_romance_prize": 2,
+          "brand_impersonation_form": 1,
+          "brand_resource_hotlink": 1,
+          "digit_heavy": 1,
+          "scam_phrases_job_task": 1,
+          "scam_phrases_shopping": 1
+        },
+        "positiveHits": {
+          "official_domain": 31,
+          "awareness_context": 21
+        }
+      },
+      "source:fsc_financial_institutions": {
+        "n": 118,
+        "flagged": {
+          "low": {
+            "k": 5,
+            "n": 118,
+            "rate": 0.042373,
+            "ci95": [
+              0.018233,
+              0.095369
+            ]
+          },
+          "medium": {
+            "k": 1,
+            "n": 118,
+            "rate": 0.008475,
+            "ci95": [
+              0.001498,
+              0.046446
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 118,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.031528
+            ]
+          }
+        },
+        "levels": {
+          "safe": 113,
+          "low": 4,
+          "medium": 1,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 8,
+          "scam_phrases_gambling_crypto": 6,
+          "scam_phrases_investment": 6,
+          "brand_claim_unofficial": 5,
+          "domain_pattern_model": 4,
+          "contact_push": 2,
+          "scam_phrases_bank_phishing": 2,
+          "scam_phrases_government": 1,
+          "scam_phrases_shopping": 1,
+          "scam_phrases_urgency": 1,
+          "sensitive_password": 1
+        },
+        "positiveHits": {
+          "official_domain": 53,
+          "awareness_context": 13
+        }
+      },
+      "source:gov_tw_agencies": {
+        "n": 75,
+        "flagged": {
+          "low": {
+            "k": 2,
+            "n": 75,
+            "rate": 0.026667,
+            "ci95": [
+              0.007344,
+              0.092115
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 75,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.048724
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 75,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.048724
+            ]
+          }
+        },
+        "levels": {
+          "safe": 73,
+          "low": 2,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "scam_phrases_contact_push": 30,
+          "scam_phrases_government": 9,
+          "scam_phrases_job_task": 2,
+          "contact_push": 1,
+          "scam_phrases_gambling_crypto": 1,
+          "scam_phrases_romance_prize": 1,
+          "scam_phrases_urgency": 1
+        },
+        "positiveHits": {
+          "awareness_context": 14,
+          "official_domain": 2
+        }
+      }
+    },
+    "skipped": {},
+    "latencyMs": {
+      "n": 1005,
+      "mean": 0.4688,
+      "p50": 0.2381,
+      "p95": 1.8433,
+      "p99": 2.0523,
+      "max": 3.9071
+    },
+    "topFalsePositives": [
+      {
+        "key": "tranco_top1000:amazontrust.com",
+        "url": "https://www.amazontrust.com/",
+        "registrableDomain": "amazontrust.com",
+        "score": 65,
+        "level": "medium",
+        "reasons": [
+          {
+            "id": "lookalike_combo",
+            "points": 35,
+            "title": "網域夾帶知名品牌名稱",
+            "detail": "「amazontrust.com」含有 Amazon 的名稱「amazon」，卻不是官方網域「amazon.com」。詐騙網站常在品牌名稱前後加上 login、tw 等字樣冒充官網。"
+          },
+          {
+            "id": "brand_claim_unofficial",
+            "points": 15,
+            "title": "網頁自稱品牌但非官方網站",
+            "detail": "網頁的標題或標誌顯示為「Amazon」，但「amazontrust.com」並不是 Amazon 的官方網域。"
+          },
+          {
+            "id": "lookalike_and_claim",
+            "points": 15,
+            "title": "仿冒網域搭配品牌內容",
+            "detail": "網址模仿 Amazon 的官方網域，網頁內容也打著「Amazon」的名號，兩者同時出現是仿冒網站的典型特徵。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "amazontrust.com",
+        "finalUrl": "https://www.amazontrust.com/",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:entrust.com.tw",
+        "url": "https://www.entrust.com.tw/entrust/index.do",
+        "registrableDomain": "entrust.com.tw",
+        "score": 64,
+        "level": "medium",
+        "reasons": [
+          {
+            "id": "scam_phrases_investment",
+            "points": 24,
+            "title": "出現投資詐騙常見用語",
+            "detail": "網頁出現 3 個投資詐騙常見說法，例如「飆股」、「明牌」、「投資群組」。"
+          },
+          {
+            "id": "brand_claim_unofficial",
+            "points": 15,
+            "title": "網頁自稱品牌但非官方網站",
+            "detail": "網頁的標題或標誌顯示為「華南銀行」，但「entrust.com.tw」並不是華南銀行的官方網域。"
+          },
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_bank_phishing",
+            "points": 10,
+            "title": "出現銀行帳戶釣魚常見用語",
+            "detail": "網頁出現 1 個銀行帳戶釣魚常見說法，例如「點數兌換」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "entrust.com.tw",
+        "finalUrl": "https://www.entrust.com.tw/entrust/index.do",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:cmoney.tw",
+        "url": "https://www.cmoney.tw/app/",
+        "registrableDomain": "cmoney.tw",
+        "score": 48,
+        "level": "medium",
+        "reasons": [
+          {
+            "id": "scam_phrases_investment",
+            "points": 18,
+            "title": "出現投資詐騙常見用語",
+            "detail": "網頁出現 2 個投資詐騙常見說法，例如「飆股」、「明牌」。"
+          },
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "domain_pattern_model",
+            "points": 10,
+            "title": "網域命名方式與已知詐騙網站相似",
+            "detail": "「cmoney.tw」的命名特徵（例如「cm」、「mone」、「oney」）與 165 公布的詐騙網域高度相似（模型評分 87%）。"
+          },
+          {
+            "id": "scam_phrases_contact_push",
+            "points": 5,
+            "title": "出現引導私下聯繫常見用語",
+            "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "cmoney.tw",
+        "finalUrl": "https://www.cmoney.tw/app/",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:seed.net.tw",
+        "url": "https://nwebmail.seed.net.tw/cgi-bin/login?index=1",
+        "registrableDomain": "seed.net.tw",
+        "score": 48,
+        "level": "medium",
+        "reasons": [
+          {
+            "id": "brand_impersonation_form",
+            "points": 45,
+            "title": "冒用品牌名義索取個資",
+            "detail": "網頁自稱是「遠傳電信」並要求輸入密碼，但這裡不是遠傳電信的官方網域，極可能是釣魚網站。"
+          },
+          {
+            "id": "sensitive_password",
+            "points": 3,
+            "title": "網頁有密碼欄位",
+            "detail": "網頁要求輸入密碼。請先確認網址是官方網站再登入。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "seed.net.tw",
+        "finalUrl": "https://nwebmail.seed.net.tw/cgi-bin/login?index=1",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:histock.tw",
+        "url": "https://histock.tw/",
+        "registrableDomain": "histock.tw",
+        "score": 43,
+        "level": "medium",
+        "reasons": [
+          {
+            "id": "scam_phrases_investment",
+            "points": 18,
+            "title": "出現投資詐騙常見用語",
+            "detail": "網頁出現 2 個投資詐騙常見說法，例如「飆股」、「操盤手」。"
+          },
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "domain_pattern_model",
+            "points": 10,
+            "title": "網域命名方式與已知詐騙網站相似",
+            "detail": "「histock.tw」的命名特徵（例如「stoc」、「toc」、「stock」）與 165 公布的詐騙網域高度相似（模型評分 65%）。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "histock.tw",
+        "finalUrl": "https://histock.tw/",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:gvm.com.tw",
+        "url": "https://www.gvm.com.tw/",
+        "registrableDomain": "gvm.com.tw",
+        "score": 40,
+        "level": "medium",
+        "reasons": [
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_investment",
+            "points": 12,
+            "title": "出現投資詐騙常見用語",
+            "detail": "網頁出現 1 個投資詐騙常見說法，例如「財富自由」。"
+          },
+          {
+            "id": "scam_phrases_contact_push",
+            "points": 9,
+            "title": "出現引導私下聯繫常見用語",
+            "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「加入LINE」、「LINE」。"
+          },
+          {
+            "id": "scam_phrases_urgency",
+            "points": 4,
+            "title": "出現催促時限常見用語",
+            "detail": "網頁出現 1 個催促時限常見說法，例如「倒數計時」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "gvm.com.tw",
+        "finalUrl": "https://www.gvm.com.tw/",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:sina.com.tw",
+        "url": "https://www.sina.com.tw/",
+        "registrableDomain": "sina.com.tw",
+        "score": 37,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 25,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 10 個博弈與虛擬貨幣常見說法，例如「娛樂城」、「百家樂」、「老虎機」。"
+          },
+          {
+            "id": "scam_phrases_investment",
+            "points": 12,
+            "title": "出現投資詐騙常見用語",
+            "detail": "網頁出現 1 個投資詐騙常見說法，例如「出金」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "sina.com.tw",
+        "finalUrl": "https://www.sina.com.tw/",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:megasec.com.tw",
+        "url": "https://www.megasec.com.tw/index",
+        "registrableDomain": "megasec.com.tw",
+        "score": 36,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "brand_claim_unofficial",
+            "points": 15,
+            "title": "網頁自稱品牌但非官方網站",
+            "detail": "網頁的標題或標誌顯示為「兆豐銀行」，但「megasec.com.tw」並不是兆豐銀行的官方網域。"
+          },
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_investment",
+            "points": 12,
+            "title": "出現投資詐騙常見用語",
+            "detail": "網頁出現 1 個投資詐騙常見說法，例如「明牌」。"
+          },
+          {
+            "id": "scam_phrases_contact_push",
+            "points": 9,
+            "title": "出現引導私下聯繫常見用語",
+            "detail": "網頁出現 2 個引導私下聯繫常見說法，例如「LINE」、「官方LINE」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "megasec.com.tw",
+        "finalUrl": "https://www.megasec.com.tw/index",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:aliexpress.com",
+        "url": "https://www.aliexpress.com/",
+        "registrableDomain": "aliexpress.com",
+        "score": 35,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 WhatsApp 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "domain_pattern_model",
+            "points": 10,
+            "title": "網域命名方式與已知詐騙網站相似",
+            "detail": "「aliexpress.com」的命名特徵（例如「liex」、「iex」、「aliex」）與 165 公布的詐騙網域高度相似（模型評分 72%）。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「connect」。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "aliexpress.com",
+        "finalUrl": "https://www.aliexpress.com/",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:googletagservices.com",
+        "url": "https://www.googletagservices.com/",
+        "registrableDomain": "googletagservices.com",
+        "score": 35,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "lookalike_combo",
+            "points": 35,
+            "title": "網域夾帶知名品牌名稱",
+            "detail": "「googletagservices.com」含有 Google 的名稱「google」，卻不是官方網域「google.com」。詐騙網站常在品牌名稱前後加上 login、tw 等字樣冒充官網。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "googletagservices.com",
+        "finalUrl": "https://www.googletagservices.com/",
+        "status": 404
+      },
+      {
+        "key": "tranco_top1000:youtube-nocookie.com",
+        "url": "https://www.youtube-nocookie.com/",
+        "registrableDomain": "youtube-nocookie.com",
+        "score": 35,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "lookalike_combo",
+            "points": 35,
+            "title": "網域夾帶知名品牌名稱",
+            "detail": "「youtube-nocookie.com」含有 Google 的名稱「youtube」，卻不是官方網域「google.com」。詐騙網站常在品牌名稱前後加上 login、tw 等字樣冒充官網。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "youtube-nocookie.com",
+        "finalUrl": "https://www.youtube-nocookie.com/",
+        "status": 404
+      },
+      {
+        "key": "tw_sites:ltn.com.tw",
+        "url": "https://www.ltn.com.tw/",
+        "registrableDomain": "ltn.com.tw",
+        "score": 32,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_investment",
+            "points": 12,
+            "title": "出現投資詐騙常見用語",
+            "detail": "網頁出現 1 個投資詐騙常見說法，例如「財富自由」。"
+          },
+          {
+            "id": "scam_phrases_contact_push",
+            "points": 5,
+            "title": "出現引導私下聯繫常見用語",
+            "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "ltn.com.tw",
+        "finalUrl": "https://www.ltn.com.tw/",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:triplinkintl.com",
+        "url": "https://www.triplinkintl.com/en/home/",
+        "registrableDomain": "triplinkintl.com",
+        "score": 30,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "brand_claim_unofficial",
+            "points": 15,
+            "title": "網頁自稱品牌但非官方網站",
+            "detail": "網頁的標題或標誌顯示為「Trip.com」，但「triplinkintl.com」並不是 Trip.com 的官方網域。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「connect」。"
+          },
+          {
+            "id": "scam_phrases_contact_push",
+            "points": 5,
+            "title": "出現引導私下聯繫常見用語",
+            "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "triplinkintl.com",
+        "finalUrl": "https://www.triplinkintl.com/en/home/",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:auzo.tw",
+        "url": "https://lotto.auzo.tw/",
+        "registrableDomain": "auzo.tw",
+        "score": 30,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "brand_claim_unofficial",
+            "points": 15,
+            "title": "網頁自稱品牌但非官方網站",
+            "detail": "網頁的標題或標誌顯示為「中華電信」，但「auzo.tw」並不是中華電信的官方網域。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「投注」。"
+          },
+          {
+            "id": "scam_phrases_contact_push",
+            "points": 5,
+            "title": "出現引導私下聯繫常見用語",
+            "detail": "網頁出現 1 個引導私下聯繫常見說法，例如「LINE」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "auzo.tw",
+        "finalUrl": "https://lotto.auzo.tw/",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:selectel.ru",
+        "url": "https://selectel.ru/",
+        "registrableDomain": "selectel.ru",
+        "score": 28,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 Telegram 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「connect」。"
+          },
+          {
+            "id": "sensitive_password",
+            "points": 3,
+            "title": "網頁有密碼欄位",
+            "detail": "網頁要求輸入密碼。請先確認網址是官方網站再登入。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "selectel.ru",
+        "finalUrl": "https://selectel.ru/",
+        "status": null
+      },
+      {
+        "key": "tw_sites:cyscc.gov.tw",
+        "url": "https://www.cyscc.gov.tw/",
+        "registrableDomain": "cyscc.gov.tw",
+        "score": 27,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_job_task",
+            "points": 12,
+            "title": "出現打工刷單詐騙常見用語",
+            "detail": "網頁出現 1 個打工刷單詐騙常見說法，例如「墊付」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "cyscc.gov.tw",
+        "finalUrl": "https://www.cyscc.gov.tw/",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:appsflyer.com",
+        "url": "https://www.appsflyer.com/",
+        "registrableDomain": "appsflyer.com",
+        "score": 25,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "brand_claim_unofficial",
+            "points": 15,
+            "title": "網頁自稱品牌但非官方網站",
+            "detail": "網頁的標題或標誌顯示為「家樂福」，但「appsflyer.com」並不是家樂福的官方網域。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「connect」。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "appsflyer.com",
+        "finalUrl": "https://www.appsflyer.com/",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:deloitte.com",
+        "url": "https://www.deloitte.com/tw/tc.html",
+        "registrableDomain": "deloitte.com",
+        "score": 25,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「connect」。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "deloitte.com",
+        "finalUrl": "https://www.deloitte.com/tw/tc.html",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:viber.com",
+        "url": "https://www.viber.com/en/",
+        "registrableDomain": "viber.com",
+        "score": 25,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "brand_claim_unofficial",
+            "points": 15,
+            "title": "網頁自稱品牌但非官方網站",
+            "detail": "網頁的標題或標誌顯示為「樂天市場」，但「viber.com」並不是樂天市場的官方網域。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「connect」。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "viber.com",
+        "finalUrl": "https://www.viber.com/en/",
+        "status": 202
+      },
+      {
+        "key": "tw_sites:ncnu.edu.tw",
+        "url": "https://www.ncnu.edu.tw/",
+        "registrableDomain": "ncnu.edu.tw",
+        "score": 25,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "contact_push",
+            "points": 15,
+            "title": "引導加入 LINE 等私人通訊",
+            "detail": "網頁引導你透過 LINE 私下聯繫，並出現投資、博弈或求職相關用語，這是假投資與詐騙集團常見的手法。"
+          },
+          {
+            "id": "scam_phrases_gambling_crypto",
+            "points": 10,
+            "title": "出現博弈與虛擬貨幣常見用語",
+            "detail": "網頁出現 1 個博弈與虛擬貨幣常見說法，例如「connect」。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "ncnu.edu.tw",
+        "finalUrl": "https://www.ncnu.edu.tw/",
+        "status": 200
+      }
+    ]
+  },
+  "urlOnly": {
+    "slices": {
+      "all": {
+        "n": 1005,
+        "flagged": {
+          "low": {
+            "k": 5,
+            "n": 1005,
+            "rate": 0.004975,
+            "ci95": [
+              0.002127,
+              0.011593
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 1005,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.003808
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 1005,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.003808
+            ]
+          }
+        },
+        "levels": {
+          "safe": 1000,
+          "low": 5,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "domain_pattern_model": 24,
+          "lookalike_combo": 3,
+          "digit_heavy": 1,
+          "many_hyphens": 1
+        },
+        "positiveHits": {
+          "official_domain": 139
+        }
+      },
+      "dataset:tranco_top1000": {
+        "n": 608,
+        "flagged": {
+          "low": {
+            "k": 3,
+            "n": 608,
+            "rate": 0.004934,
+            "ci95": [
+              0.001679,
+              0.014406
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 608,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.006279
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 608,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.006279
+            ]
+          }
+        },
+        "levels": {
+          "safe": 605,
+          "low": 3,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "domain_pattern_model": 7,
+          "lookalike_combo": 3,
+          "many_hyphens": 1
+        },
+        "positiveHits": {
+          "official_domain": 58
+        }
+      },
+      "status_other": {
+        "n": 93,
+        "flagged": {
+          "low": {
+            "k": 2,
+            "n": 93,
+            "rate": 0.021505,
+            "ci95": [
+              0.005917,
+              0.075055
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 93,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.039668
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 93,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.039668
+            ]
+          }
+        },
+        "levels": {
+          "safe": 91,
+          "low": 2,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "domain_pattern_model": 2,
+          "lookalike_combo": 2,
+          "digit_heavy": 1,
+          "many_hyphens": 1
+        },
+        "positiveHits": {
+          "official_domain": 7
+        }
+      },
+      "timed_out": {
+        "n": 21,
+        "flagged": {
+          "low": {
+            "k": 0,
+            "n": 21,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.154639
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 21,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.154639
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 21,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.154639
+            ]
+          }
+        },
+        "levels": {
+          "safe": 21,
+          "low": 0,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {},
+        "positiveHits": {
+          "official_domain": 2
+        }
+      },
+      "status_2xx": {
+        "n": 912,
+        "flagged": {
+          "low": {
+            "k": 3,
+            "n": 912,
+            "rate": 0.003289,
+            "ci95": [
+              0.001119,
+              0.009626
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 912,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.004194
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 912,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.004194
+            ]
+          }
+        },
+        "levels": {
+          "safe": 909,
+          "low": 3,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "domain_pattern_model": 22,
+          "lookalike_combo": 1
+        },
+        "positiveHits": {
+          "official_domain": 132
+        }
+      },
+      "dataset:tw_sites": {
+        "n": 397,
+        "flagged": {
+          "low": {
+            "k": 2,
+            "n": 397,
+            "rate": 0.005038,
+            "ci95": [
+              0.001383,
+              0.01818
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 397,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.009583
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 397,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.009583
+            ]
+          }
+        },
+        "levels": {
+          "safe": 395,
+          "low": 2,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "domain_pattern_model": 17,
+          "digit_heavy": 1
+        },
+        "positiveHits": {
+          "official_domain": 81
+        }
+      },
+      "source:tranco": {
+        "n": 229,
+        "flagged": {
+          "low": {
+            "k": 1,
+            "n": 229,
+            "rate": 0.004367,
+            "ci95": [
+              0.000771,
+              0.024316
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 229,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.016498
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 229,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.016498
+            ]
+          }
+        },
+        "levels": {
+          "safe": 228,
+          "low": 1,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "domain_pattern_model": 13,
+          "digit_heavy": 1
+        },
+        "positiveHits": {
+          "official_domain": 31
+        }
+      },
+      "source:fsc_financial_institutions": {
+        "n": 118,
+        "flagged": {
+          "low": {
+            "k": 1,
+            "n": 118,
+            "rate": 0.008475,
+            "ci95": [
+              0.001498,
+              0.046446
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 118,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.031528
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 118,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.031528
+            ]
+          }
+        },
+        "levels": {
+          "safe": 117,
+          "low": 1,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {
+          "domain_pattern_model": 4
+        },
+        "positiveHits": {
+          "official_domain": 53
+        }
+      },
+      "source:gov_tw_agencies": {
+        "n": 75,
+        "flagged": {
+          "low": {
+            "k": 0,
+            "n": 75,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.048724
+            ]
+          },
+          "medium": {
+            "k": 0,
+            "n": 75,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.048724
+            ]
+          },
+          "high": {
+            "k": 0,
+            "n": 75,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.048724
+            ]
+          }
+        },
+        "levels": {
+          "safe": 75,
+          "low": 0,
+          "medium": 0,
+          "high": 0
+        },
+        "ruleHits": {},
+        "positiveHits": {
+          "official_domain": 2
+        }
+      }
+    },
+    "skipped": {},
+    "latencyMs": {
+      "n": 1005,
+      "mean": 0.0398,
+      "p50": 0.042,
+      "p95": 0.0674,
+      "p99": 0.0772,
+      "max": 0.308
+    },
+    "topFalsePositives": [
+      {
+        "key": "tranco_top1000:amazontrust.com",
+        "url": "https://www.amazontrust.com/",
+        "registrableDomain": "amazontrust.com",
+        "score": 35,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "lookalike_combo",
+            "points": 35,
+            "title": "網域夾帶知名品牌名稱",
+            "detail": "「amazontrust.com」含有 Amazon 的名稱「amazon」，卻不是官方網域「amazon.com」。詐騙網站常在品牌名稱前後加上 login、tw 等字樣冒充官網。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "amazontrust.com",
+        "finalUrl": "https://www.amazontrust.com/",
+        "status": 200
+      },
+      {
+        "key": "tranco_top1000:googletagservices.com",
+        "url": "https://www.googletagservices.com/",
+        "registrableDomain": "googletagservices.com",
+        "score": 35,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "lookalike_combo",
+            "points": 35,
+            "title": "網域夾帶知名品牌名稱",
+            "detail": "「googletagservices.com」含有 Google 的名稱「google」，卻不是官方網域「google.com」。詐騙網站常在品牌名稱前後加上 login、tw 等字樣冒充官網。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "googletagservices.com",
+        "finalUrl": "https://www.googletagservices.com/",
+        "status": 404
+      },
+      {
+        "key": "tranco_top1000:youtube-nocookie.com",
+        "url": "https://www.youtube-nocookie.com/",
+        "registrableDomain": "youtube-nocookie.com",
+        "score": 35,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "lookalike_combo",
+            "points": 35,
+            "title": "網域夾帶知名品牌名稱",
+            "detail": "「youtube-nocookie.com」含有 Google 的名稱「youtube」，卻不是官方網域「google.com」。詐騙網站常在品牌名稱前後加上 login、tw 等字樣冒充官網。"
+          }
+        ],
+        "dataset": "tranco_top1000",
+        "domain": "youtube-nocookie.com",
+        "finalUrl": "https://www.youtube-nocookie.com/",
+        "status": 404
+      },
+      {
+        "key": "tw_sites:focustaiwan.tw",
+        "url": "https://focustaiwan.tw/",
+        "registrableDomain": "focustaiwan.tw",
+        "score": 20,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "domain_pattern_model",
+            "points": 20,
+            "title": "網域命名方式與已知詐騙網站相似",
+            "detail": "「focustaiwan.tw」的命名特徵（例如「iwan」、「stai」、「tai」）與 165 公布的詐騙網域高度相似（模型評分 90%）。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "focustaiwan.tw",
+        "finalUrl": "https://focustaiwan.tw/",
+        "status": 200
+      },
+      {
+        "key": "tw_sites:twfhc.com.tw",
+        "url": "https://www.twfhc.com.tw/",
+        "registrableDomain": "twfhc.com.tw",
+        "score": 20,
+        "level": "low",
+        "reasons": [
+          {
+            "id": "domain_pattern_model",
+            "points": 20,
+            "title": "網域命名方式與已知詐騙網站相似",
+            "detail": "「twfhc.com.tw」的命名特徵（例如「tw」、「twf」、「wfh」）與 165 公布的詐騙網域高度相似（模型評分 95%）。"
+          }
+        ],
+        "dataset": "tw_sites",
+        "domain": "twfhc.com.tw",
+        "finalUrl": "https://www.twfhc.com.tw/",
+        "status": 200
+      }
+    ]
+  }
+}

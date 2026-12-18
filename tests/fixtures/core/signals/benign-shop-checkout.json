@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "url": "https://www.greenleaf-tea.com.tw/checkout",
+  "title": "結帳 - 青葉茶行",
+  "meta": { "ogSiteName": "青葉茶行", "ogTitle": "青葉茶行 線上商店", "applicationName": "", "description": "台灣高山茶專賣，全館滿千免運。", "refresh": null },
+  "headings": ["結帳", "付款方式", "訂單明細"],
+  "logos": ["青葉茶行 logo", "國泰世華", "中國信託", "玉山銀行", "台新銀行", "台北富邦"],
+  "text": "訂單明細 阿里山高山茶 150g x 2 小計 NT$1,960 運費 NT$0 合計 NT$1,960 付款方式 信用卡一次付清 信用卡分期 0 利率（3 期／6 期）合作銀行：國泰世華、中國信託、玉山銀行、台新銀行、台北富邦 本站金流服務由綠界科技 ECPay 提供，交易全程 SSL 加密。 收件人資訊 姓名 手機 地址 發票 會員條款 隱私權政策 客服信箱 service@greenleaf-tea.com.tw",
+  "forms": [{ "action": "https://payment.ecpay.com.tw/Cashier/AioCheckOut/V5", "method": "post", "inputCount": 7 }],
+  "inputs": [
+    { "form": 0, "tag": "input", "type": "text", "name": "name", "id": "name", "placeholder": "收件人姓名", "autocomplete": "name", "ariaLabel": "", "label": "姓名", "maxLength": 20, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "tel", "name": "mobile", "id": "mobile", "placeholder": "09xx-xxx-xxx", "autocomplete": "tel", "ariaLabel": "", "label": "手機", "maxLength": 10, "inputMode": "tel", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "address", "id": "address", "placeholder": "收件地址", "autocomplete": "street-address", "ariaLabel": "", "label": "地址", "maxLength": 100, "inputMode": "", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "cardNumber", "id": "cardNumber", "placeholder": "信用卡號", "autocomplete": "cc-number", "ariaLabel": "", "label": "信用卡號", "maxLength": 19, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "cardExpiry", "id": "cardExpiry", "placeholder": "MM/YY", "autocomplete": "cc-exp", "ariaLabel": "", "label": "有效期限", "maxLength": 5, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "text", "name": "cardCvc", "id": "cardCvc", "placeholder": "背面末三碼", "autocomplete": "cc-csc", "ariaLabel": "", "label": "安全碼", "maxLength": 3, "inputMode": "numeric", "visible": true },
+    { "form": 0, "tag": "input", "type": "checkbox", "name": "agree", "id": "agree", "placeholder": "", "autocomplete": "", "ariaLabel": "", "label": "我同意會員條款", "maxLength": null, "inputMode": "", "visible": true }
+  ],
+  "links": { "total": 38, "nullCount": 2, "hosts": { "www.greenleaf-tea.com.tw": 30, "www.facebook.com": 1, "line.me": 1 }, "contact": { "line": 1, "telegram": 0, "whatsapp": 0 }, "apk": 0 },
+  "resources": {
+    "favicons": ["https://www.greenleaf-tea.com.tw/favicon.ico"],
+    "imageHosts": { "www.greenleaf-tea.com.tw": 14, "www.ecpay.com.tw": 1 },
+    "scriptHosts": { "www.googletagmanager.com": 1 },
+    "styleHosts": {}
+  },
+  "iframes": { "count": 0, "hosts": {} },
+  "stats": { "textLength": 281, "collectMs": 5.6, "truncated": false }
+}

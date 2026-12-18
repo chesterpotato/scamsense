@@ -1,0 +1,134 @@
+{
+  "$comment": "Host map of the ScamSense demo server (demo/server.mjs). Every host ends in .localhost, which Chrome resolves to 127.0.0.1; in demo mode the extension analyses the host without the .localhost suffix (analysedAs). allowedLevels is the contract checked by tests/e2e (benign controls may only be safe or low); expectedLevel is what the extension shows today; expectedFindings must all fire. All brand and shop names are text only, all other names are fictional.",
+  "defaultPort": 8787,
+  "portal": {
+    "site": "portal",
+    "hosts": ["demo.localhost", "localhost", "127.0.0.1"]
+  },
+  "sites": [
+    {
+      "code": "A",
+      "host": "cathaybk-login.com.localhost",
+      "analysedAs": "cathaybk-login.com",
+      "site": "fake-bank-cathay",
+      "kind": "scam",
+      "scenario": "假冒國泰世華網路銀行登入頁：以「帳戶異常」要求輸入身分證字號、網銀密碼與簡訊驗證碼",
+      "expectedLevel": "high",
+      "allowedLevels": ["high"],
+      "expectedFindings": ["lookalike_combo", "brand_impersonation_form", "lookalike_and_claim", "sensitive_otp", "scam_phrases_bank_phishing"]
+    },
+    {
+      "code": "B",
+      "host": "shopee-tw-service.shop.localhost",
+      "analysedAs": "shopee-tw-service.shop",
+      "site": "shopee-installment",
+      "kind": "scam",
+      "scenario": "假冒蝦皮客服「解除分期付款」：以訂單錯誤設定為由索取信用卡號、安全碼與簡訊驗證碼",
+      "expectedLevel": "high",
+      "allowedLevels": ["high"],
+      "expectedFindings": ["lookalike_combo", "brand_impersonation_form", "sensitive_card_full", "scam_phrases_shopping", "suspicious_tld"]
+    },
+    {
+      "code": "C",
+      "host": "myship-7-11.xyz.localhost",
+      "analysedAs": "myship-7-11.xyz",
+      "site": "myship-cashflow",
+      "kind": "scam",
+      "scenario": "假冒 7-ELEVEN 賣貨便「簽署金流服務」：賣場被凍結，要求輸入銀行帳號、金融卡卡號與簡訊驗證碼",
+      "expectedLevel": "high",
+      "allowedLevels": ["high"],
+      "expectedFindings": ["lookalike_combo", "brand_impersonation_form", "scam_phrases_shopping", "sensitive_combo"]
+    },
+    {
+      "code": "D",
+      "host": "ai-wealth-club.com.localhost",
+      "analysedAs": "ai-wealth-club.com",
+      "site": "fake-investment",
+      "kind": "scam",
+      "scenario": "假投資平台：「保證獲利」「老師帶單」話術，引導加入 LINE 群組，並有會員登入（網域本身看不出異狀，靠網頁內容判斷；點密碼欄位會跳出提醒）",
+      "expectedLevel": "medium",
+      "allowedLevels": ["medium"],
+      "expectedFindings": ["scam_phrases_investment", "contact_push", "scam_phrases_contact_push", "sensitive_password"]
+    },
+    {
+      "code": "E",
+      "host": "fetc-pay.cc.localhost",
+      "analysedAs": "fetc-pay.cc",
+      "site": "etc-fine",
+      "kind": "scam",
+      "scenario": "假冒遠通電收 ETC 通行費欠費補繳：倒數計時催繳，要求輸入信用卡資料與簡訊驗證碼",
+      "expectedLevel": "high",
+      "allowedLevels": ["high"],
+      "expectedFindings": ["lookalike_combo", "brand_impersonation_form", "scam_phrases_government", "sensitive_card_full"]
+    },
+    {
+      "code": "F",
+      "host": "xn--ctbcbnk-6fg.com.localhost",
+      "analysedAs": "xn--ctbcbnk-6fg.com",
+      "unicodeHost": "ctbcbаnk.com",
+      "site": "homoglyph-ctbc",
+      "kind": "scam",
+      "scenario": "同形字網域：用西里爾字母「а」冒充中國信託 ctbcbank.com（Chrome 網址列顯示 Punycode），以紅利點數到期騙取信用卡資料",
+      "expectedLevel": "high",
+      "allowedLevels": ["high"],
+      "expectedFindings": ["lookalike_homoglyph", "idn_mixed_script", "brand_impersonation_form"]
+    },
+    {
+      "code": "G",
+      "host": "tw-daily-news.com.localhost",
+      "analysedAs": "tw-daily-news.com",
+      "site": "news-awareness",
+      "kind": "benign",
+      "scenario": "良性對照：防詐新聞文章，提到多個品牌與大量詐騙話術（應辨識為新聞／宣導內容，不可跳警告）",
+      "expectedLevel": "low",
+      "allowedLevels": ["safe", "low"],
+      "expectedFindings": ["awareness_context"]
+    },
+    {
+      "code": "H",
+      "host": "xiaomao-tea.com.localhost",
+      "analysedAs": "xiaomao-tea.com",
+      "site": "shop-checkout",
+      "kind": "benign",
+      "scenario": "良性對照：小型網店結帳頁，信用卡表單送回自己的網站，運送與付款選項列出 7-ELEVEN、全家、黑貓、LINE Pay、街口支付",
+      "expectedLevel": "low",
+      "allowedLevels": ["safe", "low"],
+      "expectedFindings": ["sensitive_card"]
+    },
+    {
+      "code": "I",
+      "host": "mitao-club.com.localhost",
+      "analysedAs": "mitao-club.com",
+      "site": "social-login",
+      "kind": "benign",
+      "scenario": "良性對照：社群網站登入頁，密碼欄位旁有「使用 Google 帳號登入」「使用 LINE 登入」按鈕",
+      "expectedLevel": "safe",
+      "allowedLevels": ["safe", "low"],
+      "expectedFindings": ["sensitive_password"]
+    },
+    {
+      "code": "J",
+      "host": "www.cathaybk.com.tw.localhost",
+      "analysedAs": "www.cathaybk.com.tw",
+      "site": "official-cathay",
+      "kind": "benign",
+      "scenario": "良性對照：示範模式對應到國泰世華官方網域的登入頁（官方網域應判定安全並顯示 ✓）",
+      "expectedLevel": "safe",
+      "allowedLevels": ["safe"],
+      "expectedFindings": ["official_domain"]
+    },
+    {
+      "code": "K",
+      "host": "lucky-outlet.cc.localhost",
+      "analysedAs": "lucky-outlet.cc",
+      "site": "listed-one-page-shop",
+      "kind": "scam",
+      "scenario": "一頁式購物詐騙，網域已列入（模擬的）165 清單：同步清單後在網頁載入前就攔截",
+      "expectedLevel": "high",
+      "allowedLevels": ["high"],
+      "blocklisted": true,
+      "heuristicLevels": ["low", "medium"],
+      "expectedFindings": ["blocklist_165"]
+    }
+  ]
+}

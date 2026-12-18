@@ -1,0 +1,147 @@
+{
+  "format": "scamsense-synthetic",
+  "formatVersion": 1,
+  "seed": "scamsense-synthetic-v1",
+  "brandsPerTemplate": 9,
+  "pagesPerVariant": 3,
+  "benignCounts": {
+    "official": 2,
+    "generic_shop": 200,
+    "news_awareness": 120,
+    "finance_blog": 100
+  },
+  "engineDataVersions": {
+    "brands": "2026-12-18",
+    "lexicon": "2026-12-18",
+    "tlds": "2026-12-18",
+    "domainModel": null
+  },
+  "generator": {
+    "build-synthetic.mjs": "2e7650bfa74a028f305843eb352f0e8e9e2e41cf8a3a2a0d8874d7095c532e84",
+    "lib/synthetic-pages.mjs": "6b64130d6012c45a8a5fe6d5e93ccebae2f305abba71cfc09e3f1886cd1d27e5",
+    "lib/synthetic-hosts.mjs": "c982381e90402d3552eb8871c47391ac2d63fe901878791b81ff5ecdb83f27bd",
+    "lib/synthetic-render.mjs": "c32f7a0dd8ca05816844c0dd6afcf8daca15c112f1723e3c705a08c218b5256e",
+    "lib/prng.mjs": "b0503b5edee420b5fa36a8b8a0e592cf30c5c4f0c0e982b96e9c7bff93d5eb40"
+  },
+  "holdOut": "頁面文字、標題與欄位名稱皆為評估者自行撰寫，撰寫時未開啟 extension/data/lexicon.json（僅知道設計規格 §4.2 的類別名稱）；165 案例描述只作為情境參考，未複製段落。範本於第一次評估前凍結，generator 欄位記錄其 SHA-256。",
+  "brandsByTemplate": {
+    "bank_login_otp": [
+      "citi",
+      "esun",
+      "feib",
+      "firstbank",
+      "landbank",
+      "obank",
+      "scsb",
+      "skbank",
+      "yuanta"
+    ],
+    "installment_cancel": [
+      "amazon",
+      "carousell",
+      "momo",
+      "pchome",
+      "pxmart",
+      "starbucks",
+      "t8591",
+      "watsons",
+      "yahoo"
+    ],
+    "fake_investment_line": [
+      "capital",
+      "fubon",
+      "kgi",
+      "psc",
+      "taifex",
+      "tdcc",
+      "tpex",
+      "twse",
+      "yuanta"
+    ],
+    "etc_fine_payment": [
+      "bli",
+      "fetc",
+      "freeway",
+      "mof",
+      "nhi",
+      "npa",
+      "taipower",
+      "thb",
+      "water"
+    ],
+    "parcel_fee": [
+      "family",
+      "fedex",
+      "hct",
+      "hilife",
+      "kerrytj",
+      "okmart",
+      "sfexpress",
+      "tcat",
+      "ups"
+    ],
+    "crypto_wallet_connect": [
+      "binance",
+      "bitopro",
+      "bybit",
+      "coinbase",
+      "hoyabit",
+      "maicoin",
+      "metamask",
+      "okx"
+    ]
+  },
+  "counts": {
+    "scam": 1107,
+    "benign": 526,
+    "scamByTemplate": {
+      "bank_login_otp": 189,
+      "installment_cancel": 183,
+      "fake_investment_line": 189,
+      "etc_fine_payment": 189,
+      "parcel_fee": 189,
+      "crypto_wallet_connect": 168
+    },
+    "scamByVariant": {
+      "typo": 156,
+      "homoglyph": 156,
+      "combo": 159,
+      "subdomain": 159,
+      "tld_swap": 159,
+      "free_hosting": 159,
+      "unbranded": 159
+    },
+    "benignByGroup": {
+      "official": 106,
+      "generic_shop": 200,
+      "news_awareness": 120,
+      "finance_blog": 100
+    }
+  },
+  "skipped": [
+    {
+      "id": "s-installment_cancel-t8591-typo-0",
+      "reason": "no host for this variant"
+    },
+    {
+      "id": "s-installment_cancel-t8591-typo-1",
+      "reason": "no host for this variant"
+    },
+    {
+      "id": "s-installment_cancel-t8591-typo-2",
+      "reason": "no host for this variant"
+    },
+    {
+      "id": "s-installment_cancel-t8591-homoglyph-0",
+      "reason": "no host for this variant"
+    },
+    {
+      "id": "s-installment_cancel-t8591-homoglyph-1",
+      "reason": "no host for this variant"
+    },
+    {
+      "id": "s-installment_cancel-t8591-homoglyph-2",
+      "reason": "no host for this variant"
+    }
+  ]
+}

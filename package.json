@@ -1,0 +1,29 @@
+{
+  "name": "scamsense",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ScamSense: real-time scam website detection Chrome extension (Taiwan), with explanations in Traditional Chinese",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/unit/",
+    "test:e2e": "node tests/e2e/run-e2e.mjs",
+    "test:backend": "cd backend && .venv/bin/python -m pytest -q",
+    "test:eval-py": "evaluation/.venv/bin/python -I -B -m unittest discover -s evaluation/lib -t evaluation -p \"test_*.py\"",
+    "demo": "node demo/server.mjs",
+    "eval:fetch": "evaluation/.venv/bin/python -I evaluation/prepare_datasets.py",
+    "eval:train": "evaluation/.venv/bin/python -I evaluation/train_domain_model.py",
+    "eval:synthetic": "node evaluation/build-synthetic.mjs",
+    "eval:crawl": "node evaluation/crawl.mjs",
+    "eval": "node evaluation/run-eval.mjs",
+    "docs:rules": "node scripts/gen-rules-doc.mjs",
+    "package": "node scripts/package-extension.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0",
+    "puppeteer-core": "^26.3.0"
+  }
+}

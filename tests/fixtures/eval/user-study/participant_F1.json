@@ -1,0 +1,64 @@
+{
+ "format": "scamsense-local-stats",
+ "formatVersion": 1,
+ "exportedAt": "2026-12-05T00:00:00.000Z",
+ "fixtureNote": "FIXTURE: synthetic export written for tests/unit/eval-user-study.test.mjs. Not a real participant; domains use the reserved .example TLD.",
+ "extensionVersion": "0.0.0-fixture",
+ "engineVersion": "1.0.0",
+ "settings": {
+  "sensitivity": "balanced",
+  "protectionEnabled": true,
+  "backendEnabled": false,
+  "blocklistSyncEnabled": true,
+  "demoMode": false
+ },
+ "stats": {
+  "schema": 1,
+  "since": "2026-12-01T00:00:00.000Z",
+  "counters": {
+   "pages": {
+    "safe": 500,
+    "low": 30,
+    "medium": 10,
+    "high": 2
+   },
+   "reports": {
+    "false_positive": 1,
+    "missed_scam": 0
+   },
+   "warningsShown": 2,
+   "bannersShown": 10,
+   "proceeds": 1,
+   "leaves": 1,
+   "manualChecks": 1,
+   "reputationQueries": 5,
+   "reputationFailures": 0
+  },
+  "histograms": {
+   "analysisMs": {
+    "0-4": 500,
+    "5-9": 0,
+    "10-19": 0,
+    "20-49": 0,
+    "50-99": 0,
+    "100-249": 0,
+    "250-499": 0,
+    "500-999": 0,
+    "1000+": 0
+   },
+   "cachedCheckMs": {
+    "0-4": 10,
+    "5-9": 0,
+    "10-19": 0,
+    "20-49": 0,
+    "50-99": 0,
+    "100-249": 0,
+    "250-499": 0,
+    "500-999": 0,
+    "1000+": 0
+   }
+  },
+  "events": [],
+  "feedback": []
+ }
+}

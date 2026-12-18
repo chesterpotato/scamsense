@@ -1,0 +1,160 @@
+# Registrable domains that the 165 blocklist must never list (design spec section 6.1).
+#
+# A 165 / MODA entry is reduced to its registrable domain (eTLD+1) before hashing, so a scam
+# page on "someone.weebly.com" would otherwise list all of weebly.com. Entries whose
+# registrable domain is in this file (or in extension/data/brands.json) are dropped and
+# counted in the logs; the extension's own heuristics still analyse those pages.
+#
+# One registrable domain per line; "#" starts a comment. A leading dot (".gov.tw") protects
+# every registrable domain under that suffix. Entries marked [165] were found in the 165 lists
+# of 2026-12-18 through scam pages hosted on their sub-domains.
+#
+# Public suffixes such as wixsite.com, github.io or cloudfront.net need no entry: under them
+# every customer site is already its own registrable domain (Public Suffix List).
+
+# Government, military and academic namespaces (registration is restricted)
+.gov.tw
+.mil.tw
+.edu.tw
+.gov
+.mil
+.edu
+
+# Search, mail, social and messaging
+google.com                # [165]
+google.com.tw
+youtube.com
+youtu.be
+gmail.com
+goo.gl
+g.co
+forms.gle
+blogger.com
+googleusercontent.com
+gstatic.com
+facebook.com
+fb.com
+fb.me
+messenger.com
+instagram.com
+threads.net
+threads.com
+whatsapp.com
+wa.me
+meta.com
+line.me
+lin.ee
+line-apps.com
+t.me
+telegram.org
+telegram.me
+x.com
+twitter.com
+t.co
+tiktok.com
+linkedin.com
+lnkd.in
+reddit.com
+discord.com
+discord.gg
+yahoo.com
+yahoo.com.tw
+bing.com
+msn.com
+wikipedia.org
+dcard.tw
+ptt.cc
+pixnet.net
+
+# Big tech, app stores and cloud
+apple.com
+icloud.com
+microsoft.com
+live.com
+outlook.com
+office.com
+sharepoint.com
+1drv.ms
+amazon.com
+amazonaws.com             # [165]
+cloudflare.com
+github.com
+gitlab.com
+dropbox.com
+aptoide.com               # [165]
+myqcloud.com              # [165]
+aliyuncs.com
+contaboserver.net         # [165]
+mybluehost.me             # [165]
+meusitehostgator.com.br   # [165]
+stackstaging.com          # [165]
+edgeone.dev               # [165]
+farted.net                # [165]
+
+# Site builders, link-in-bio, forms and marketing tools
+wordpress.com
+wix.com
+weebly.com                # [165]
+webnode.page              # [165]
+mystrikingly.com          # [165]
+strikingly.com
+jimdofree.com
+myfreesites.net           # [165]
+impultienda.ar            # [165]
+gamma.site                # [165]
+gamma.app
+canva.com
+canva.site
+notion.so
+medium.com
+linktr.ee
+zendesk.com               # [165]
+brevo.com                 # [165]
+mailchimp.com
+mykajabi.com              # [165]
+szwego.com                # [165]
+cyberbiz.co
+waca.ec
+shoplineapp.com
+
+# URL shorteners
+bit.ly
+tinyurl.com
+reurl.cc
+ppt.cc
+pse.is                    # [165]
+lihi.cc
+lihi1.com
+lihi1.cc
+short.gy                  # [165]
+s.gy                      # [165]
+switchy.io                # [165]
+rebrand.ly
+cutt.ly
+is.gd
+shorturl.at
+t.ly
+rb.gy
+
+# Major Taiwanese services (fallback when brands.json is not available)
+shopee.tw
+momoshop.com.tw
+pchome.com.tw
+ruten.com.tw
+books.com.tw
+7-11.com.tw
+family.com.tw
+cathaybk.com.tw
+ctbcbank.com
+esunbank.com
+esunbank.com.tw
+fubon.com
+taishinbank.com.tw
+megabank.com.tw
+firstbank.com.tw
+landbank.com.tw
+bot.com.tw
+chb.com.tw
+hncb.com.tw
+tcb-bank.com.tw
+sinopac.com

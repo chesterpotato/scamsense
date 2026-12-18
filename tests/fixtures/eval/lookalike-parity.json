@@ -1,0 +1,3986 @@
+{
+ "format": "scamsense-lookalike-parity",
+ "formatVersion": 1,
+ "note": "Registrable domains (strings only, never resolved) on which evaluation/tune_lookalike.py must equal engine.brandIndex.findLookalikes. Regenerate with `node evaluation/lib/parity-fixture.mjs`.",
+ "brandsSha256": "d0c80e00c3068466e27cf39ce5ed5ecaa0d3dd50eea9a3db76cb9309720e2d62",
+ "origins": {
+  "136y2qfi.cfd": "165:none",
+  "1yahoo.help": "165:lookalike_typo",
+  "6yahoo.xyz": "165:lookalike_typo",
+  "7-11-tw.com": "edge",
+  "7-11.shop": "edge",
+  "711-tw.fashion": "165:none",
+  "711.com.tw": "edge",
+  "aerobasegroup.tw": "tranco:none",
+  "affiliaterakuten.com": "moda:lookalike_combo",
+  "agdnursneo.shop": "165:none",
+  "agodas.com": "edge",
+  "ak-tw.top": "165:none",
+  "alipaydns.com": "tranco:lookalike_combo",
+  "allbd8567.com": "165:none",
+  "am-azon.shop": "165:lookalike_typo",
+  "amaron.com": "tranco:lookalike_typo",
+  "amazonalexa.com": "tranco:lookalike_combo",
+  "amazonaws.com": "edge",
+  "amazontrust.com": "tranco:lookalike_combo",
+  "amazonvideo.com": "tranco:lookalike_combo",
+  "ambitiouswq.top": "165:none",
+  "apple-id-verify.com": "edge",
+  "appleid.com": "edge",
+  "apples.com": "edge",
+  "appspot.com": "edge",
+  "artdaily.cc": "tranco:none",
+  "artelecom.pt": "tranco:none",
+  "asia-rakutenmb.com": "moda:lookalike_combo",
+  "assoc-amazon-pay.net": "edge",
+  "assoc-amazon.com": "edge",
+  "auotma.shop": "moda:none",
+  "autoc-one.jp": "tranco:none",
+  "avasecurity.com": "tranco:none",
+  "azurewebsites.net": "edge",
+  "b-itopro.com": "165:lookalike_typo",
+  "bankchb.com": "edge",
+  "beauchamp.top": "moda:none",
+  "binance-tw.com": "edge",
+  "binance.tw": "edge",
+  "binances.com": "edge",
+  "binanse.com": "edge",
+  "bitopro.me": "165:lookalike_tld_swap",
+  "bitopro.vip": "165:lookalike_tld_swap",
+  "bitopros.com": "165:lookalike_typo",
+  "blablacar.co.uk": "tranco:none",
+  "blogspot.com": "edge",
+  "bok.com.tw": "edge",
+  "bookings.com": "edge",
+  "bookss.com": "edge",
+  "boomeranggmail.com": "tranco:lookalike_combo",
+  "bot.com.tw": "edge",
+  "brujulabike.com": "tranco:none",
+  "builtbybit-pay.net": "edge",
+  "builtbybit.com": "edge",
+  "ca-thay-bk.com": "edge",
+  "capital.com.tw": "edge",
+  "capitalfund.com.tw": "edge",
+  "capitals.com": "edge",
+  "carousell.fun": "165:lookalike_tld_swap",
+  "carousell.ltd": "165:lookalike_tld_swap",
+  "carousell.xin": "165:lookalike_tld_swap",
+  "carousellvp-pay.net": "edge",
+  "carousellvp.com": "edge",
+  "carousellyshop.vip": "165:lookalike_combo",
+  "carrefouregypt.com": "tranco:lookalike_combo",
+  "carrefoursolucoes-pay.net": "edge",
+  "carrefoursolucoes.com": "edge",
+  "cas.de": "tranco:none",
+  "cashopee.cn": "165:lookalike_combo",
+  "catharine.com": "edge",
+  "cathay-bk.com": "edge",
+  "cathay-cube.com": "edge",
+  "cathay-cube.net": "edge",
+  "cathay-ins.com": "edge",
+  "cathayan.net": "edge",
+  "cathaybk-tw.com": "edge",
+  "cathaybk.com.tw": "edge",
+  "cathayhodings.net": "edge",
+  "cathayholding.com": "edge",
+  "cathayholdinqs.com": "edge",
+  "cathayins.com": "edge",
+  "cathayinx.com": "edge",
+  "cathaysite.com.tw": "edge",
+  "ccdcostcosdg.com": "165:lookalike_combo",
+  "ceysa.top": "moda:none",
+  "cfdg94.top": "moda:none",
+  "checkout-simple.com": "tranco:none",
+  "chenxianga.com": "moda:none",
+  "chocolatecoveredkatie.com": "tranco:none",
+  "cht.net": "edge",
+  "cinepolis.com.br": "tranco:none",
+  "citibank.com.tw": "edge",
+  "cloudfront.net": "edge",
+  "clouds.com": "edge",
+  "cmrgpsqvw.com": "tranco:none",
+  "cocinmark.shop": "moda:none",
+  "cosmos.directory": "tranco:none",
+  "costcobusinessdelivery-pay.net": "edge",
+  "costcobusinessdelivery.com": "edge",
+  "coupangx.azureedge.net": "165:lookalike_typo",
+  "cscoinbase.vip": "165:lookalike_combo",
+  "ctbc-bank.xyz": "edge",
+  "ctbc.com.br": "tranco:lookalike_combo",
+  "ctbcbank-login.com": "edge",
+  "ctbcbank.com": "edge",
+  "ctbcinvestments.com": "edge",
+  "cyber.gov.au": "tranco:none",
+  "dbs.com.tw": "edge",
+  "dbt.com": "tranco:none",
+  "dcards.com": "edge",
+  "dec-zj01.top": "moda:none",
+  "derivativesod.com": "165:none",
+  "desksnear.me": "tranco:none",
+  "dewvcy.asia": "165:none",
+  "diesel.co.jp": "tranco:none",
+  "dishcuss.com": "tranco:none",
+  "dreamplug.in": "tranco:none",
+  "droz.store": "moda:none",
+  "dsare.top": "moda:none",
+  "dudnbed.shop": "165:none",
+  "dvrtggg.ink": "moda:none",
+  "dvrtmmm.com": "moda:none",
+  "e-cans.com": "edge",
+  "eazywallet.com": "moda:lookalike_combo_typo",
+  "ecpay-tw-cpay-fb.icu": "moda:lookalike_combo",
+  "ecpay-tw046.art": "moda:lookalike_combo",
+  "ecpay-tw1.top": "moda:lookalike_combo",
+  "ecpay-tw299.art": "moda:lookalike_combo",
+  "ecpay.com": "moda:lookalike_tld_swap",
+  "ecpay.icu": "moda:lookalike_tld_swap",
+  "ecpay.no": "moda:lookalike_tld_swap",
+  "ecpay.xyz": "moda:lookalike_tld_swap",
+  "ecpayconnect.com": "165:lookalike_combo",
+  "ecpayndmv.top": "moda:lookalike_combo",
+  "ecpays.com": "edge",
+  "ecpaywtw.com": "moda:lookalike_combo",
+  "eepaydtw.com": "moda:none",
+  "eepayttw.com": "moda:none",
+  "eijfsif.shop": "165:none",
+  "einvioce.tw": "165:lookalike_combo_typo",
+  "einvoic.tw": "165:lookalike_combo_typo",
+  "einvoicex.com": "165:lookalike_combo",
+  "embedgooglemaps.com": "tranco:lookalike_combo",
+  "entiebank.com.tw": "edge",
+  "eshopee.one": "165:lookalike_typo",
+  "eslites.com": "edge",
+  "esun-bank.com": "edge",
+  "esunbank-tw.top": "edge",
+  "esunbank.com": "edge",
+  "esunlife.com.tw": "edge",
+  "etmaill-tw.shop": "moda:lookalike_combo_typo",
+  "etmall.online": "moda:lookalike_tld_swap",
+  "etmalls.com": "edge",
+  "evaaire.com": "165:lookalike_typo",
+  "exbybitaf.com": "165:lookalike_combo",
+  "eztravel.love": "165:lookalike_tld_swap",
+  "facebok.com": "tranco:lookalike_typo",
+  "familys.com": "edge",
+  "famipor-tw.com": "165:lookalike_typo",
+  "famipor40.cfd": "165:lookalike_combo_typo",
+  "famiport-tw-fmec-ejge.cyou": "165:lookalike_combo",
+  "famipprt-fmec-qc.cyou": "165:lookalike_combo_typo",
+  "famistore-faminport-tw.top": "165:lookalike_combo_typo",
+  "fastlincvbdc.cc": "moda:none",
+  "fedpress.com": "edge",
+  "feex.cc": "165:lookalike_typo",
+  "fegior.top": "165:none",
+  "feib.com.tw": "edge",
+  "fetc-govna-tw.net": "165:lookalike_combo",
+  "fetc-net-twgovo.com": "165:lookalike_combo",
+  "fetc-twm.com": "165:lookalike_combo",
+  "fetnets.com": "edge",
+  "ffcretmall.shop": "165:lookalike_combo",
+  "fibrlink.net": "tranco:none",
+  "firebaseapp.com": "edge",
+  "firstbank.com.tw": "edge",
+  "firstbanks.com": "edge",
+  "firstholding.com.tw": "edge",
+  "floabank.fr": "tranco:none",
+  "franklincountyohio.gov": "tranco:none",
+  "freemusicarchive.org": "tranco:none",
+  "freeways.com": "edge",
+  "fruus.space": "moda:none",
+  "fubon.com": "edge",
+  "fubons.com": "edge",
+  "fulizhongxin.github.io": "moda:none",
+  "garenas.com": "edge",
+  "get-eta.org": "165:none",
+  "getstripe.com": "tranco:none",
+  "gmails.com": "edge",
+  "gogle.com": "edge",
+  "googel.net": "edge",
+  "googleapis.com": "edge",
+  "googleartproject.com": "tranco:lookalike_combo",
+  "googleblog.com": "tranco:lookalike_combo",
+  "googledomains.com": "tranco:lookalike_combo",
+  "googletagservices.com": "tranco:lookalike_combo",
+  "googleusercontent.com": "edge",
+  "googlezip.net": "tranco:lookalike_combo",
+  "hemis.uz": "tranco:none",
+  "hezkuntza.net": "tranco:none",
+  "hfl001auto.shop": "moda:none",
+  "hi-raeth.top": "moda:none",
+  "hiexpress-pay.net": "edge",
+  "hiexpress.com": "edge",
+  "hilifet.top": "165:lookalike_typo",
+  "hinet.tw": "tranco:lookalike_combo",
+  "hkexpress.com": "edge",
+  "hncb.com.tw": "edge",
+  "hnfhc.com.tw": "edge",
+  "hotkshop.com": "165:none",
+  "hsbc.com.tw": "edge",
+  "hubspot.com": "tranco:none",
+  "i-passs.com": "edge",
+  "iclouds.com": "edge",
+  "icusa.top": "moda:none",
+  "imcyp.com": "165:none",
+  "industrybuying.com": "tranco:none",
+  "instagrammernews-pay.net": "edge",
+  "instagrammernews.com": "edge",
+  "internationalsos.com": "tranco:none",
+  "internazionale.it": "tranco:none",
+  "internet1.de": "tranco:none",
+  "ixdzs.tw": "tranco:none",
+  "jaitce.com": "moda:none",
+  "jeksvt.com": "moda:none",
+  "jkpay-officiald.com": "moda:lookalike_combo_typo",
+  "jkpay-officiali.com": "moda:lookalike_combo_typo",
+  "jtexpress.my": "edge",
+  "kgibank.com": "edge",
+  "kgix.com": "tranco:none",
+  "kinsleycpa.top": "moda:none",
+  "kktix.cc": "edge",
+  "koaixcmj.com": "165:none",
+  "ktb.com.tw": "edge",
+  "landbank.com.tw": "edge",
+  "landbanks.com": "edge",
+  "letu.edu": "tranco:none",
+  "lianghu.online": "moda:none",
+  "line-pay.cc": "edge",
+  "line.shop": "edge",
+  "linebank.com.tw": "edge",
+  "linebanks.com": "edge",
+  "linegpay.sbs": "165:lookalike_combo_typo",
+  "linepay-tw.com": "edge",
+  "login-shopee.top": "edge",
+  "lovebuyasia.com": "165:none",
+  "ltqxq.top": "165:none",
+  "luckyantfxgroup.com": "165:none",
+  "magnhcentlife.my": "moda:none",
+  "maicoinjnj.com": "165:lookalike_combo",
+  "megabank.com.tw": "edge",
+  "megaholdings.com.tw": "edge",
+  "messengers.com": "edge",
+  "metamask-wallet.app": "edge",
+  "metamsk.io": "edge",
+  "mg-techdev.app": "tranco:none",
+  "micronso.com": "165:none",
+  "microsoftapp-pay.net": "edge",
+  "microsoftapp.com": "edge",
+  "mkshopee.cn": "165:lookalike_combo",
+  "mmh.com": "tranco:none",
+  "momo-shop.com": "edge",
+  "momo.tw": "edge",
+  "momoshop-tw.com": "edge",
+  "momoshopn.com": "moda:lookalike_typo",
+  "moonbot.pro": "tranco:none",
+  "morganex1.com": "165:none",
+  "mp4moviez5.com": "tranco:none",
+  "msuvt.top": "moda:none",
+  "mts-gslb.ru": "tranco:none",
+  "mulluthff.shop": "165:none",
+  "mvdisa.com": "165:lookalike_typo",
+  "mvdish.com": "165:lookalike_typo",
+  "mvdiso.com": "165:lookalike_typo",
+  "mvdisu.com": "165:lookalike_typo",
+  "mycard-520.com": "moda:lookalike_typo",
+  "myfhip7-11-cb.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-ei.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-fc.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-fd.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-ff.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-hi.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-ho.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-jq.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-jt.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-kl.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-qk.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-sa.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-ta.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-ub.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-wg.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-wi.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-wq.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-wr.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-ww.cyou": "165:lookalike_combo_typo",
+  "myfhip7-11-wy.cyou": "165:lookalike_combo_typo",
+  "myship--711-tw.icu": "165:lookalike_combo",
+  "myship-711-com-tw-5152q.cyou": "165:lookalike_combo",
+  "myship-711-com-tw-gji.cyou": "165:lookalike_combo",
+  "myship-711-com-tw-y46q.top": "165:lookalike_combo",
+  "myship7-11-com-tw.cloud": "165:lookalike_combo",
+  "myship7-11-com-tw.one": "165:lookalike_combo",
+  "myship7-11-nhgz-tw.shop": "165:lookalike_combo",
+  "myship7-11-re.cyou": "165:lookalike_combo",
+  "myship7-11-tw-com.casa": "165:lookalike_combo",
+  "myship7-11-tw-tw.shop": "165:lookalike_combo",
+  "myship711-aknd-tw.shop": "165:lookalike_combo",
+  "myship711tw-com.co": "165:lookalike_combo",
+  "nansha.life": "moda:lookalike_combo_typo",
+  "nanshangeneral.com.tw": "tranco:lookalike_combo",
+  "nanshanlife.com.tw": "edge",
+  "ndnsbdbs.com": "165:none",
+  "nereserv.com": "tranco:none",
+  "newbpay-tw.com": "moda:lookalike_combo_typo",
+  "newcebpay.com": "165:lookalike_typo",
+  "newdebpay.com": "moda:lookalike_typo",
+  "neweb-pay.com": "165:lookalike_typo",
+  "newebdpay.com": "moda:lookalike_typo",
+  "newebepay.com": "moda:lookalike_typo",
+  "newebopay.com": "moda:lookalike_typo",
+  "newebpay.app": "165:lookalike_tld_swap",
+  "newebpay.asia": "165:lookalike_tld_swap",
+  "newebpay.bid": "moda:lookalike_tld_swap",
+  "newebpay.biz": "moda:lookalike_tld_swap",
+  "newebpay.bond": "moda:lookalike_tld_swap",
+  "newebpay.buzz": "moda:lookalike_tld_swap",
+  "newebpay.cam": "moda:lookalike_tld_swap",
+  "newebpay.cc": "165:lookalike_tld_swap",
+  "newebpay.ceo": "165:lookalike_tld_swap",
+  "newebpay.cfd": "165:lookalike_tld_swap",
+  "newebpay.cloud": "moda:lookalike_tld_swap",
+  "newebpay.club": "moda:lookalike_tld_swap",
+  "newebpay.cn": "165:lookalike_tld_swap",
+  "newebpay.co": "165:lookalike_tld_swap",
+  "newebpay.cyou": "moda:lookalike_tld_swap",
+  "newebpay.icu": "moda:lookalike_tld_swap",
+  "newebpay.info": "165:lookalike_tld_swap",
+  "newebpay.link": "165:lookalike_tld_swap",
+  "newebpay.mobi": "165:lookalike_tld_swap",
+  "newebpay.net": "moda:lookalike_tld_swap",
+  "newebpay.one": "moda:lookalike_tld_swap",
+  "newebpay.online": "165:lookalike_tld_swap",
+  "newebpay.org": "165:lookalike_tld_swap",
+  "newebpay.qpon": "165:lookalike_tld_swap",
+  "newebpay.sbs": "moda:lookalike_tld_swap",
+  "newebpay.shop": "moda:lookalike_tld_swap",
+  "newebpay.site": "165:lookalike_tld_swap",
+  "newebpay.tel": "165:lookalike_tld_swap",
+  "newebpay.top": "165:lookalike_tld_swap",
+  "newebpay.vip": "165:lookalike_tld_swap",
+  "newebpay.work": "moda:lookalike_tld_swap",
+  "newebpay.xin": "165:lookalike_tld_swap",
+  "newebpay.xyz": "moda:lookalike_tld_swap",
+  "newebpay1.bid": "moda:lookalike_typo",
+  "newebpay1.biz": "moda:lookalike_typo",
+  "newebpay1.blog": "moda:lookalike_typo",
+  "newebpay1.club": "moda:lookalike_typo",
+  "newebpay1.com": "165:lookalike_typo",
+  "newebpay1.in": "moda:lookalike_typo",
+  "newebpay1.info": "moda:lookalike_typo",
+  "newebpay1.pro": "moda:lookalike_typo",
+  "newebpay1.pw": "moda:lookalike_typo",
+  "newebpay1.shop": "165:lookalike_typo",
+  "newebpay1.tires": "165:lookalike_typo",
+  "newebpay11.center": "moda:lookalike_combo",
+  "newebpay11.vip": "moda:lookalike_combo",
+  "newebpay2.bid": "moda:lookalike_typo",
+  "newebpay2.biz": "moda:lookalike_typo",
+  "newebpay2.coupons": "165:lookalike_typo",
+  "newebpay2.download": "165:lookalike_typo",
+  "newebpay2.mobi": "moda:lookalike_typo",
+  "newebpay2.net": "moda:lookalike_typo",
+  "newebpay2.online": "moda:lookalike_typo",
+  "newebpay2.ws": "moda:lookalike_typo",
+  "newebpay33.city": "165:lookalike_combo",
+  "newebpay55.biz": "165:lookalike_combo",
+  "newebpay55.city": "moda:lookalike_combo",
+  "newebpaynow.com": "moda:lookalike_combo",
+  "newebpaypro.com": "moda:lookalike_combo",
+  "newebpays.com": "165:lookalike_typo",
+  "newebs.com": "edge",
+  "newebspay.com": "moda:lookalike_typo",
+  "newebzpay.com": "moda:lookalike_typo",
+  "newecbpay.com": "moda:lookalike_typo",
+  "newgbpay.com": "moda:lookalike_typo",
+  "newsebpay.com": "moda:lookalike_typo",
+  "newzebpay.com": "moda:lookalike_typo",
+  "nextbank.com.tw": "edge",
+  "nextbanks.com": "edge",
+  "nivsz.top": "moda:none",
+  "njjsyy.com": "tranco:none",
+  "noaa.gov": "tranco:none",
+  "ny.gov": "tranco:none",
+  "o-bank.com": "edge",
+  "o-banks.com": "edge",
+  "oeips.top": "moda:none",
+  "office365-net-pay.net": "edge",
+  "office365-net.com": "edge",
+  "offices.com": "edge",
+  "okmarts.com": "edge",
+  "outlooks.com": "edge",
+  "pakonlinepayment.com": "tranco:lookalike_combo",
+  "parpal-pay.net": "edge",
+  "parpal.com": "edge",
+  "paypa-l.com": "edge",
+  "paypal-corp-pay.net": "edge",
+  "paypal-corp.com": "edge",
+  "paypal-secure.com": "edge",
+  "pchome-24h.shop": "edge",
+  "pchome.cloud": "165:lookalike_tld_swap",
+  "pchome.net": "edge",
+  "pchome.store": "165:lookalike_tld_swap",
+  "pchome.tw": "tranco:lookalike_tld_swap",
+  "pchome.world": "165:lookalike_tld_swap",
+  "pchomebiz.com.tw": "tranco:lookalike_combo",
+  "pchomen.com": "moda:lookalike_typo",
+  "peddle.com": "tranco:none",
+  "post.gov.tw": "edge",
+  "postmall.com.tw": "tranco:lookalike_combo",
+  "ppmart.site": "165:lookalike_typo",
+  "pscnet.com.tw": "edge",
+  "pscnets.com": "edge",
+  "pyjpqq.asia": "165:none",
+  "quanta-pay.net": "edge",
+  "quanta.com": "edge",
+  "railways.com": "edge",
+  "rakuten-bank.com.tw": "edge",
+  "rakuteneagles.jp": "tranco:lookalike_combo",
+  "rakutenhi.com": "moda:lookalike_combo",
+  "rakutenli.com": "moda:lookalike_combo",
+  "rakutennk.com": "moda:lookalike_typo",
+  "rakutens-online.com": "moda:lookalike_combo",
+  "rakutentcstore.com.tw": "moda:lookalike_combo",
+  "rakutenxii.com": "moda:lookalike_combo",
+  "rakutenz-tw.shop": "moda:lookalike_combo",
+  "rcrsv.io": "tranco:none",
+  "regexr.com": "tranco:none",
+  "reinvoice-pay.net": "edge",
+  "reinvoice.com": "edge",
+  "renewals1020.shop": "165:none",
+  "rongyok.com": "tranco:none",
+  "routeone.net": "tranco:none",
+  "s-fexpress.com": "edge",
+  "s-hopee.com": "edge",
+  "sambhar.top": "165:none",
+  "sc.com": "edge",
+  "scsb.com.tw": "edge",
+  "secure-24.net": "tranco:none",
+  "selene.cash": "tranco:none",
+  "serenesky.my": "moda:none",
+  "sf-expres.com": "edge",
+  "sf-express.net": "edge",
+  "sf-exprxsis.vip": "165:lookalike_typo",
+  "sfexpres.com": "edge",
+  "sfexpress.online": "165:lookalike_typo",
+  "sfexpress.shop": "edge",
+  "sfexpress.site": "165:lookalike_typo",
+  "sfexpyess.com": "165:lookalike_typo",
+  "sfipcs.com": "edge",
+  "sgexpress.com": "edge",
+  "sharepoint.com": "edge",
+  "sho-pee-tw.com": "edge",
+  "shop-ee.tw": "edge",
+  "shop-eee.com": "165:lookalike_typo",
+  "shopee-login.com": "edge",
+  "shopee-tw-app.github.io": "moda:lookalike_combo",
+  "shopee.com.tw": "edge",
+  "shopee.shop": "edge",
+  "shopeee-tw.com": "edge",
+  "shopeeivx.shop": "moda:lookalike_combo",
+  "shopeelty.shop": "moda:lookalike_combo",
+  "shopeemobile.com": "tranco:lookalike_combo",
+  "shopeetpb.buzz": "moda:lookalike_combo",
+  "shopex.cn": "moda:lookalike_typo",
+  "shopoe.net": "tranco:lookalike_typo",
+  "shoppee-pay.com": "edge",
+  "shoprakutenc.com": "moda:lookalike_combo",
+  "shoprakutens.com": "moda:lookalike_combo",
+  "shouee.github.io": "moda:lookalike_typo",
+  "sinopac.com": "edge",
+  "sinovac-p.top": "165:lookalike_combo_typo",
+  "sitcas.com": "edge",
+  "skbank.com.tw": "edge",
+  "skbanks.com": "edge",
+  "skbbank.ru": "tranco:lookalike_combo_typo",
+  "skl.com.tw": "edge",
+  "socoolyun.com": "tranco:none",
+  "ssmhealth.com": "tranco:none",
+  "stripchat.com": "tranco:none",
+  "sunnybank.com.tw": "edge",
+  "sunnybanks.com": "edge",
+  "t-cat-com-tw.casa": "165:lookalike_combo",
+  "t-cat.garden": "165:lookalike_tld_swap",
+  "t-cat.ink": "165:lookalike_tld_swap",
+  "t-cats.com": "edge",
+  "taipowar.com.tw": "165:lookalike_typo",
+  "taishinbank.com.tw": "edge",
+  "taiwanlife.com": "edge",
+  "taobaos.com": "edge",
+  "taoobao-order.com": "165:lookalike_combo_typo",
+  "tapestryresearch.com": "tranco:none",
+  "tbb.com.tw": "edge",
+  "tcb-bank.com.tw": "edge",
+  "tcb-banks.com": "edge",
+  "tcbbank.com.tw": "edge",
+  "tcbbanks.com": "edge",
+  "tcfhc.com.tw": "edge",
+  "tdhjv.cyou": "165:none",
+  "techinhk.shop": "moda:none",
+  "tfdexcoin8.cc": "165:none",
+  "thailandcard2026.com": "165:none",
+  "theamazonbasin.com": "tranco:lookalike_combo",
+  "theshopee.shop": "165:lookalike_combo",
+  "threadss.com": "edge",
+  "tickets.com": "edge",
+  "tmall1856.vip": "165:lookalike_combo_typo",
+  "tmalls.com": "edge",
+  "tmnewa.com.tw": "edge",
+  "tonetiki.com": "tranco:none",
+  "tongtongone.top": "165:none",
+  "transglobes.com": "edge",
+  "tretoken.com": "165:none",
+  "triadnn14.shop": "165:none",
+  "tsepb.shop": "165:none",
+  "tssco.com.tw": "edge",
+  "ttfcfz.mom": "165:none",
+  "ttk-nw.ru": "tranco:none",
+  "tw-fxmart.top": "165:lookalike_combo_typo",
+  "tw-shopee.github.io": "moda:lookalike_combo",
+  "twmakedate.com": "165:none",
+  "ubot.com.tw": "edge",
+  "uiocvs.shop": "moda:none",
+  "uocmq.store": "moda:none",
+  "urbankita.net": "tranco:none",
+  "vegasexperience.com": "tranco:none",
+  "viprakutenke.com": "moda:lookalike_combo",
+  "viprakutenmu.com": "moda:lookalike_combo",
+  "vnexpress.net": "edge",
+  "vw5g0m4.top": "165:none",
+  "vyizp.asia": "165:none",
+  "watch09.store": "moda:none",
+  "waters.com": "edge",
+  "watsonss.com": "edge",
+  "web.app": "edge",
+  "wetpaint.com": "tranco:none",
+  "wharevote.top": "moda:none",
+  "windows.net": "edge",
+  "woscas.com": "165:none",
+  "xiapi-wenjuan.com": "moda:lookalike_combo",
+  "xiapi6666.github.io": "moda:lookalike_combo",
+  "yahho.com": "edge",
+  "yaho.net": "edge",
+  "yahoodns.net": "tranco:lookalike_combo",
+  "yahooo.com": "edge",
+  "ylc.edu.tw": "tranco:none",
+  "youtu1be-pay.net": "edge",
+  "youtu1be.com": "edge",
+  "youtube-nocookie.com": "tranco:lookalike_combo",
+  "youtube-thumbnail-grabber-pay.net": "edge",
+  "youtube-thumbnail-grabber.com": "edge",
+  "ysmfg.cyou": "moda:none",
+  "yuanta.icu": "165:lookalike_tld_swap",
+  "yuantabank.com.tw": "edge",
+  "yuliada.store": "165:none",
+  "yunmanb.top": "moda:none",
+  "zasppy.store": "165:none",
+  "zcoed.top": "moda:none",
+  "zftwsk.com": "165:none",
+  "zrtw.net": "moda:none",
+  "zs6678.com": "moda:none",
+  "zxbnvm.store": "moda:none",
+  "zzyvm.store": "moda:none"
+ },
+ "expected": {
+  "136y2qfi.cfd": [],
+  "1yahoo.help": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "yahoo",
+    "official": "yahoo.com",
+    "token": "yahoo",
+    "matched": "1yahoo",
+    "distance": 1
+   }
+  ],
+  "6yahoo.xyz": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "yahoo",
+    "official": "yahoo.com",
+    "token": "yahoo",
+    "matched": "6yahoo",
+    "distance": 1
+   }
+  ],
+  "7-11-tw.com": [],
+  "7-11.shop": [],
+  "711-tw.fashion": [],
+  "711.com.tw": [],
+  "aerobasegroup.tw": [],
+  "affiliaterakuten.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "affiliaterakuten",
+    "distance": 0
+   }
+  ],
+  "agdnursneo.shop": [],
+  "agodas.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "agoda",
+    "official": "agoda.com",
+    "token": "agoda",
+    "matched": "agodas",
+    "distance": 0
+   }
+  ],
+  "ak-tw.top": [],
+  "alipaydns.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "alipay",
+    "official": "alipay.com",
+    "token": "alipay",
+    "matched": "alipaydns",
+    "distance": 0
+   }
+  ],
+  "allbd8567.com": [],
+  "am-azon.shop": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "amazon",
+    "official": "amazon.com",
+    "token": "amazon",
+    "matched": "am-azon",
+    "distance": 1
+   }
+  ],
+  "amaron.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "amazon",
+    "official": "amazon.com",
+    "token": "amazon",
+    "matched": "amaron",
+    "distance": 1
+   }
+  ],
+  "amazonalexa.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "amazon",
+    "official": "amazon.com",
+    "token": "amazon",
+    "matched": "amazonalexa",
+    "distance": 0
+   }
+  ],
+  "amazonaws.com": [],
+  "amazontrust.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "amazon",
+    "official": "amazon.com",
+    "token": "amazon",
+    "matched": "amazontrust",
+    "distance": 0
+   }
+  ],
+  "amazonvideo.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "amazon",
+    "official": "amazon.com",
+    "token": "amazon",
+    "matched": "amazonvideo",
+    "distance": 0
+   }
+  ],
+  "ambitiouswq.top": [],
+  "apple-id-verify.com": [],
+  "appleid.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "apple",
+    "official": "apple.com",
+    "token": "appleid",
+    "matched": "appleid",
+    "distance": 0
+   }
+  ],
+  "apples.com": [],
+  "appspot.com": [],
+  "artdaily.cc": [],
+  "artelecom.pt": [],
+  "asia-rakutenmb.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "asia-rakutenmb",
+    "distance": 0
+   }
+  ],
+  "assoc-amazon-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "amazon",
+    "official": "amazon.com",
+    "token": "amazon",
+    "matched": "assoc-amazon-pay",
+    "distance": 0
+   }
+  ],
+  "assoc-amazon.com": [],
+  "auotma.shop": [],
+  "autoc-one.jp": [],
+  "avasecurity.com": [],
+  "azurewebsites.net": [],
+  "b-itopro.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "bitopro",
+    "official": "bitopro.com",
+    "token": "bitopro",
+    "matched": "b-itopro",
+    "distance": 1
+   }
+  ],
+  "bankchb.com": [],
+  "beauchamp.top": [],
+  "binance-tw.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "binance",
+    "official": "binance.com",
+    "token": "binance",
+    "matched": "binance-tw",
+    "distance": 0
+   }
+  ],
+  "binance.tw": [],
+  "binances.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "binance",
+    "official": "binance.com",
+    "token": "binance",
+    "matched": "binances",
+    "distance": 0
+   }
+  ],
+  "binanse.com": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "binance",
+    "official": "binance.com",
+    "token": "binance",
+    "matched": "binanse",
+    "distance": 1
+   }
+  ],
+  "bitopro.me": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "bitopro",
+    "official": "bitopro.com",
+    "token": "bitopro",
+    "matched": "bitopro",
+    "distance": 0
+   }
+  ],
+  "bitopro.vip": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "bitopro",
+    "official": "bitopro.com",
+    "token": "bitopro",
+    "matched": "bitopro",
+    "distance": 0
+   }
+  ],
+  "bitopros.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "bitopro",
+    "official": "bitopro.com",
+    "token": "bitopro",
+    "matched": "bitopros",
+    "distance": 1
+   }
+  ],
+  "blablacar.co.uk": [],
+  "blogspot.com": [],
+  "bok.com.tw": [],
+  "bookings.com": [],
+  "bookss.com": [],
+  "boomeranggmail.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "gmail",
+    "matched": "boomeranggmail",
+    "distance": 0
+   }
+  ],
+  "bot.com.tw": [],
+  "brujulabike.com": [],
+  "builtbybit-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "bybit",
+    "official": "bybit.com",
+    "token": "bybit",
+    "matched": "builtbybit-pay",
+    "distance": 0
+   }
+  ],
+  "builtbybit.com": [],
+  "ca-thay-bk.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "cathay",
+    "official": "cathaybk.com.tw",
+    "token": "cathaybk",
+    "matched": "ca-thay-bk",
+    "distance": 2
+   }
+  ],
+  "capital.com.tw": [],
+  "capitalfund.com.tw": [],
+  "capitals.com": [],
+  "carousell.fun": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "carousell",
+    "official": "carousell.com",
+    "token": "carousell",
+    "matched": "carousell",
+    "distance": 0
+   }
+  ],
+  "carousell.ltd": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "carousell",
+    "official": "carousell.com",
+    "token": "carousell",
+    "matched": "carousell",
+    "distance": 0
+   }
+  ],
+  "carousell.xin": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "carousell",
+    "official": "carousell.com",
+    "token": "carousell",
+    "matched": "carousell",
+    "distance": 0
+   }
+  ],
+  "carousellvp-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "carousell",
+    "official": "carousell.com",
+    "token": "carousell",
+    "matched": "carousellvp-pay",
+    "distance": 0
+   }
+  ],
+  "carousellvp.com": [],
+  "carousellyshop.vip": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "carousell",
+    "official": "carousell.com",
+    "token": "carousell",
+    "matched": "carousellyshop",
+    "distance": 0
+   }
+  ],
+  "carrefouregypt.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "carrefour",
+    "official": "carrefour.com.tw",
+    "token": "carrefour",
+    "matched": "carrefouregypt",
+    "distance": 0
+   }
+  ],
+  "carrefoursolucoes-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "carrefour",
+    "official": "carrefour.com.tw",
+    "token": "carrefour",
+    "matched": "carrefoursolucoes-pay",
+    "distance": 0
+   }
+  ],
+  "carrefoursolucoes.com": [],
+  "cas.de": [],
+  "cashopee.cn": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "cashopee",
+    "distance": 0
+   }
+  ],
+  "catharine.com": [],
+  "cathay-bk.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "cathay",
+    "official": "cathaybk.com.tw",
+    "token": "cathaybk",
+    "matched": "cathay-bk",
+    "distance": 1
+   }
+  ],
+  "cathay-cube.com": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "cathay",
+    "official": "cathay-cube.com.tw",
+    "token": "cathay-cube",
+    "matched": "cathay-cube",
+    "distance": 0
+   }
+  ],
+  "cathay-cube.net": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "cathay",
+    "official": "cathay-cube.com.tw",
+    "token": "cathay-cube",
+    "matched": "cathay-cube",
+    "distance": 0
+   }
+  ],
+  "cathay-ins.com": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "cathay",
+    "official": "cathay-ins.com.tw",
+    "token": "cathay-ins",
+    "matched": "cathay-ins",
+    "distance": 0
+   }
+  ],
+  "cathayan.net": [],
+  "cathaybk-tw.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "cathay",
+    "official": "cathaybk.com.tw",
+    "token": "cathaybk",
+    "matched": "cathaybk-tw",
+    "distance": 0
+   }
+  ],
+  "cathaybk.com.tw": [],
+  "cathayhodings.net": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "cathay",
+    "official": "cathayholdings.com",
+    "token": "cathayholdings",
+    "matched": "cathayhodings",
+    "distance": 1
+   }
+  ],
+  "cathayholding.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "cathay",
+    "official": "cathayholdings.com",
+    "token": "cathayholdings",
+    "matched": "cathayholding",
+    "distance": 1
+   }
+  ],
+  "cathayholdinqs.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "cathay",
+    "official": "cathayholdings.com",
+    "token": "cathayholdings",
+    "matched": "cathayholdinqs",
+    "distance": 1
+   }
+  ],
+  "cathayins.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "cathay",
+    "official": "cathay-ins.com.tw",
+    "token": "cathay-ins",
+    "matched": "cathayins",
+    "distance": 1
+   }
+  ],
+  "cathayinx.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "cathay",
+    "official": "cathay-ins.com.tw",
+    "token": "cathay-ins",
+    "matched": "cathayinx",
+    "distance": 2
+   }
+  ],
+  "cathaysite.com.tw": [],
+  "ccdcostcosdg.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "costco",
+    "official": "costco.com.tw",
+    "token": "costco",
+    "matched": "ccdcostcosdg",
+    "distance": 0
+   }
+  ],
+  "ceysa.top": [],
+  "cfdg94.top": [],
+  "checkout-simple.com": [],
+  "chenxianga.com": [],
+  "chocolatecoveredkatie.com": [],
+  "cht.net": [],
+  "cinepolis.com.br": [],
+  "citibank.com.tw": [],
+  "cloudfront.net": [],
+  "clouds.com": [],
+  "cmrgpsqvw.com": [],
+  "cocinmark.shop": [],
+  "cosmos.directory": [],
+  "costcobusinessdelivery-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "costco",
+    "official": "costco.com.tw",
+    "token": "costco",
+    "matched": "costcobusinessdelivery-pay",
+    "distance": 0
+   }
+  ],
+  "costcobusinessdelivery.com": [],
+  "coupangx.azureedge.net": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "coupang",
+    "official": "coupang.com",
+    "token": "coupang",
+    "matched": "coupangx",
+    "distance": 1
+   }
+  ],
+  "cscoinbase.vip": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "coinbase",
+    "official": "coinbase.com",
+    "token": "coinbase",
+    "matched": "cscoinbase",
+    "distance": 0
+   }
+  ],
+  "ctbc-bank.xyz": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "ctbc",
+    "official": "ctbcbank.com",
+    "token": "ctbcbank",
+    "matched": "ctbc-bank",
+    "distance": 1
+   }
+  ],
+  "ctbc.com.br": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ctbc",
+    "official": "ctbcbank.com",
+    "token": "ctbc",
+    "matched": "ctbc",
+    "distance": 0
+   }
+  ],
+  "ctbcbank-login.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ctbc",
+    "official": "ctbcbank.com",
+    "token": "ctbcbank",
+    "matched": "ctbcbank-login",
+    "distance": 0
+   }
+  ],
+  "ctbcbank.com": [],
+  "ctbcinvestments.com": [],
+  "cyber.gov.au": [],
+  "dbs.com.tw": [],
+  "dbt.com": [],
+  "dcards.com": [],
+  "dec-zj01.top": [],
+  "derivativesod.com": [],
+  "desksnear.me": [],
+  "dewvcy.asia": [],
+  "diesel.co.jp": [],
+  "dishcuss.com": [],
+  "dreamplug.in": [],
+  "droz.store": [],
+  "dsare.top": [],
+  "dudnbed.shop": [],
+  "dvrtggg.ink": [],
+  "dvrtmmm.com": [],
+  "e-cans.com": [],
+  "eazywallet.com": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "easycard",
+    "official": "easycard.com.tw",
+    "token": "easywallet",
+    "matched": "eazywallet",
+    "distance": 1
+   }
+  ],
+  "ecpay-tw-cpay-fb.icu": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay-tw-cpay-fb",
+    "distance": 0
+   }
+  ],
+  "ecpay-tw046.art": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay-tw046",
+    "distance": 0
+   }
+  ],
+  "ecpay-tw1.top": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay-tw1",
+    "distance": 0
+   }
+  ],
+  "ecpay-tw299.art": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay-tw299",
+    "distance": 0
+   }
+  ],
+  "ecpay.com": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay",
+    "distance": 0
+   }
+  ],
+  "ecpay.icu": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay",
+    "distance": 0
+   }
+  ],
+  "ecpay.no": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay",
+    "distance": 0
+   }
+  ],
+  "ecpay.xyz": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpay",
+    "distance": 0
+   }
+  ],
+  "ecpayconnect.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpayconnect",
+    "distance": 0
+   }
+  ],
+  "ecpayndmv.top": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpayndmv",
+    "distance": 0
+   }
+  ],
+  "ecpays.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpays",
+    "distance": 0
+   }
+  ],
+  "ecpaywtw.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ecpay",
+    "official": "ecpay.com.tw",
+    "token": "ecpay",
+    "matched": "ecpaywtw",
+    "distance": 0
+   }
+  ],
+  "eepaydtw.com": [],
+  "eepayttw.com": [],
+  "eijfsif.shop": [],
+  "einvioce.tw": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "mof",
+    "official": "mof.gov.tw",
+    "token": "einvoice",
+    "matched": "einvioce",
+    "distance": 1
+   }
+  ],
+  "einvoic.tw": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "mof",
+    "official": "mof.gov.tw",
+    "token": "einvoice",
+    "matched": "einvoic",
+    "distance": 1
+   }
+  ],
+  "einvoicex.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "mof",
+    "official": "mof.gov.tw",
+    "token": "einvoice",
+    "matched": "einvoicex",
+    "distance": 0
+   }
+  ],
+  "embedgooglemaps.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "embedgooglemaps",
+    "distance": 0
+   }
+  ],
+  "entiebank.com.tw": [],
+  "eshopee.one": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "eshopee",
+    "distance": 1
+   }
+  ],
+  "eslites.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "eslite",
+    "official": "eslite.com",
+    "token": "eslite",
+    "matched": "eslites",
+    "distance": 0
+   }
+  ],
+  "esun-bank.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "esun",
+    "official": "esunbank.com",
+    "token": "esunbank",
+    "matched": "esun-bank",
+    "distance": 1
+   }
+  ],
+  "esunbank-tw.top": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "esun",
+    "official": "esunbank.com",
+    "token": "esunbank",
+    "matched": "esunbank-tw",
+    "distance": 0
+   }
+  ],
+  "esunbank.com": [],
+  "esunlife.com.tw": [],
+  "etmaill-tw.shop": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "etmall",
+    "official": "etmall.com.tw",
+    "token": "etmall",
+    "matched": "etmaill",
+    "distance": 1
+   }
+  ],
+  "etmall.online": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "tmall",
+    "matched": "etmall",
+    "distance": 0
+   },
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "etmall",
+    "official": "etmall.com.tw",
+    "token": "etmall",
+    "matched": "etmall",
+    "distance": 0
+   }
+  ],
+  "etmalls.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "etmall",
+    "official": "etmall.com.tw",
+    "token": "etmall",
+    "matched": "etmalls",
+    "distance": 0
+   },
+   {
+    "type": "lookalike_combo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "tmall",
+    "matched": "etmalls",
+    "distance": 0
+   }
+  ],
+  "evaaire.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "evaair",
+    "official": "evaair.com",
+    "token": "evaair",
+    "matched": "evaaire",
+    "distance": 1
+   }
+  ],
+  "exbybitaf.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "bybit",
+    "official": "bybit.com",
+    "token": "bybit",
+    "matched": "exbybitaf",
+    "distance": 0
+   }
+  ],
+  "eztravel.love": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "eztravel",
+    "official": "eztravel.com.tw",
+    "token": "eztravel",
+    "matched": "eztravel",
+    "distance": 0
+   }
+  ],
+  "facebok.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "facebook",
+    "official": "facebook.com",
+    "token": "facebook",
+    "matched": "facebok",
+    "distance": 1
+   }
+  ],
+  "familys.com": [],
+  "famipor-tw.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "family",
+    "official": "famiport.com.tw",
+    "token": "famiport",
+    "matched": "famipor-tw",
+    "distance": 2
+   }
+  ],
+  "famipor40.cfd": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "family",
+    "official": "family.com.tw",
+    "token": "famiport",
+    "matched": "famipor",
+    "distance": 1
+   }
+  ],
+  "famiport-tw-fmec-ejge.cyou": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "family",
+    "official": "family.com.tw",
+    "token": "famiport",
+    "matched": "famiport-tw-fmec-ejge",
+    "distance": 0
+   }
+  ],
+  "famipprt-fmec-qc.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "family",
+    "official": "family.com.tw",
+    "token": "famiport",
+    "matched": "famipprt",
+    "distance": 1
+   }
+  ],
+  "famistore-faminport-tw.top": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "family",
+    "official": "family.com.tw",
+    "token": "famiport",
+    "matched": "faminport",
+    "distance": 1
+   }
+  ],
+  "fastlincvbdc.cc": [],
+  "fedpress.com": [],
+  "feex.cc": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "fedex",
+    "official": "fedex.com",
+    "token": "fedex",
+    "matched": "feex",
+    "distance": 1
+   }
+  ],
+  "fegior.top": [],
+  "feib.com.tw": [],
+  "fetc-govna-tw.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "fetc",
+    "official": "fetc.net.tw",
+    "token": "fetc",
+    "matched": "fetc-govna-tw",
+    "distance": 0
+   }
+  ],
+  "fetc-net-twgovo.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "fetc",
+    "official": "fetc.net.tw",
+    "token": "fetc",
+    "matched": "fetc-net-twgovo",
+    "distance": 0
+   }
+  ],
+  "fetc-twm.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "fetc",
+    "official": "fetc.net.tw",
+    "token": "fetc",
+    "matched": "fetc-twm",
+    "distance": 0
+   }
+  ],
+  "fetnets.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "fetnet",
+    "official": "fetnet.net",
+    "token": "fetnet",
+    "matched": "fetnets",
+    "distance": 0
+   }
+  ],
+  "ffcretmall.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "etmall",
+    "official": "etmall.com.tw",
+    "token": "etmall",
+    "matched": "ffcretmall",
+    "distance": 0
+   },
+   {
+    "type": "lookalike_combo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "tmall",
+    "matched": "ffcretmall",
+    "distance": 0
+   }
+  ],
+  "fibrlink.net": [],
+  "firebaseapp.com": [],
+  "firstbank.com.tw": [],
+  "firstbanks.com": [],
+  "firstholding.com.tw": [],
+  "floabank.fr": [],
+  "franklincountyohio.gov": [],
+  "freemusicarchive.org": [],
+  "freeways.com": [],
+  "fruus.space": [],
+  "fubon.com": [],
+  "fubons.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "fubon",
+    "official": "fubon.com",
+    "token": "fubon",
+    "matched": "fubons",
+    "distance": 0
+   }
+  ],
+  "fulizhongxin.github.io": [],
+  "garenas.com": [],
+  "get-eta.org": [],
+  "getstripe.com": [],
+  "gmails.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "gmail",
+    "matched": "gmails",
+    "distance": 0
+   }
+  ],
+  "gogle.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "gogle",
+    "distance": 1
+   }
+  ],
+  "googel.net": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "googel",
+    "distance": 1
+   }
+  ],
+  "googleapis.com": [],
+  "googleartproject.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "googleartproject",
+    "distance": 0
+   }
+  ],
+  "googleblog.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "googleblog",
+    "distance": 0
+   }
+  ],
+  "googledomains.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "googledomains",
+    "distance": 0
+   }
+  ],
+  "googletagservices.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "googletagservices",
+    "distance": 0
+   }
+  ],
+  "googleusercontent.com": [],
+  "googlezip.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "google",
+    "matched": "googlezip",
+    "distance": 0
+   }
+  ],
+  "hemis.uz": [],
+  "hezkuntza.net": [],
+  "hfl001auto.shop": [],
+  "hi-raeth.top": [],
+  "hiexpress-pay.net": [],
+  "hiexpress.com": [],
+  "hilifet.top": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "hilife",
+    "official": "hilife.com.tw",
+    "token": "hilife",
+    "matched": "hilifet",
+    "distance": 1
+   }
+  ],
+  "hinet.tw": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "cht",
+    "official": "cht.com.tw",
+    "token": "hinet",
+    "matched": "hinet",
+    "distance": 0
+   }
+  ],
+  "hkexpress.com": [],
+  "hncb.com.tw": [],
+  "hnfhc.com.tw": [],
+  "hotkshop.com": [],
+  "hsbc.com.tw": [],
+  "hubspot.com": [],
+  "i-passs.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "ipass",
+    "official": "i-pass.com.tw",
+    "token": "i-pass",
+    "matched": "i-passs",
+    "distance": 0
+   }
+  ],
+  "iclouds.com": [],
+  "icusa.top": [],
+  "imcyp.com": [],
+  "industrybuying.com": [],
+  "instagrammernews-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "instagram",
+    "official": "instagram.com",
+    "token": "instagram",
+    "matched": "instagrammernews-pay",
+    "distance": 0
+   }
+  ],
+  "instagrammernews.com": [],
+  "internationalsos.com": [],
+  "internazionale.it": [],
+  "internet1.de": [],
+  "ixdzs.tw": [],
+  "jaitce.com": [],
+  "jeksvt.com": [],
+  "jkpay-officiald.com": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "jkopay",
+    "official": "jkopay.com",
+    "token": "jkopay",
+    "matched": "jkpay",
+    "distance": 1
+   }
+  ],
+  "jkpay-officiali.com": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "jkopay",
+    "official": "jkopay.com",
+    "token": "jkopay",
+    "matched": "jkpay",
+    "distance": 1
+   }
+  ],
+  "jtexpress.my": [],
+  "kgibank.com": [],
+  "kgix.com": [],
+  "kinsleycpa.top": [],
+  "kktix.cc": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "kktix",
+    "official": "kktix.com",
+    "token": "kktix",
+    "matched": "kktix",
+    "distance": 0
+   }
+  ],
+  "koaixcmj.com": [],
+  "ktb.com.tw": [],
+  "landbank.com.tw": [],
+  "landbanks.com": [],
+  "letu.edu": [],
+  "lianghu.online": [],
+  "line-pay.cc": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "line",
+    "official": "line.me",
+    "token": "line-pay",
+    "matched": "line-pay",
+    "distance": 0
+   }
+  ],
+  "line.shop": [],
+  "linebank.com.tw": [],
+  "linebanks.com": [],
+  "linegpay.sbs": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "line",
+    "official": "line.me",
+    "token": "linepay",
+    "matched": "linegpay",
+    "distance": 1
+   }
+  ],
+  "linepay-tw.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "line",
+    "official": "line.me",
+    "token": "linepay",
+    "matched": "linepay-tw",
+    "distance": 0
+   }
+  ],
+  "login-shopee.top": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "login-shopee",
+    "distance": 0
+   }
+  ],
+  "lovebuyasia.com": [],
+  "ltqxq.top": [],
+  "luckyantfxgroup.com": [],
+  "magnhcentlife.my": [],
+  "maicoinjnj.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "maicoin",
+    "official": "maicoin.com",
+    "token": "maicoin",
+    "matched": "maicoinjnj",
+    "distance": 0
+   }
+  ],
+  "megabank.com.tw": [],
+  "megaholdings.com.tw": [],
+  "messengers.com": [],
+  "metamask-wallet.app": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "metamask",
+    "official": "metamask.io",
+    "token": "metamask",
+    "matched": "metamask-wallet",
+    "distance": 0
+   }
+  ],
+  "metamsk.io": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "metamask",
+    "official": "metamask.io",
+    "token": "metamask",
+    "matched": "metamsk",
+    "distance": 1
+   }
+  ],
+  "mg-techdev.app": [],
+  "micronso.com": [],
+  "microsoftapp-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "microsoft",
+    "official": "microsoft.com",
+    "token": "microsoft",
+    "matched": "microsoftapp-pay",
+    "distance": 0
+   }
+  ],
+  "microsoftapp.com": [],
+  "mkshopee.cn": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "mkshopee",
+    "distance": 0
+   }
+  ],
+  "mmh.com": [],
+  "momo-shop.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "momo",
+    "official": "momoshop.com.tw",
+    "token": "momoshop",
+    "matched": "momo-shop",
+    "distance": 1
+   }
+  ],
+  "momo.tw": [],
+  "momoshop-tw.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "momo",
+    "official": "momoshop.com.tw",
+    "token": "momoshop",
+    "matched": "momoshop-tw",
+    "distance": 0
+   }
+  ],
+  "momoshopn.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "momo",
+    "official": "momoshop.com.tw",
+    "token": "momoshop",
+    "matched": "momoshopn",
+    "distance": 1
+   }
+  ],
+  "moonbot.pro": [],
+  "morganex1.com": [],
+  "mp4moviez5.com": [],
+  "msuvt.top": [],
+  "mts-gslb.ru": [],
+  "mulluthff.shop": [],
+  "mvdisa.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "thb",
+    "official": "mvdis.gov.tw",
+    "token": "mvdis",
+    "matched": "mvdisa",
+    "distance": 1
+   }
+  ],
+  "mvdish.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "thb",
+    "official": "mvdis.gov.tw",
+    "token": "mvdis",
+    "matched": "mvdish",
+    "distance": 1
+   }
+  ],
+  "mvdiso.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "thb",
+    "official": "mvdis.gov.tw",
+    "token": "mvdis",
+    "matched": "mvdiso",
+    "distance": 1
+   }
+  ],
+  "mvdisu.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "thb",
+    "official": "mvdis.gov.tw",
+    "token": "mvdis",
+    "matched": "mvdisu",
+    "distance": 1
+   }
+  ],
+  "mycard-520.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "mycard",
+    "official": "mycard520.com.tw",
+    "token": "mycard520",
+    "matched": "mycard-520",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-cb.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-ei.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-fc.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-fd.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-ff.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-hi.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-ho.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-jq.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-jt.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-kl.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-qk.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-sa.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-ta.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-ub.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-wg.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-wi.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-wq.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-wr.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-ww.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myfhip7-11-wy.cyou": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myfhip",
+    "distance": 1
+   }
+  ],
+  "myship--711-tw.icu": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship--711-tw",
+    "distance": 0
+   }
+  ],
+  "myship-711-com-tw-5152q.cyou": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship-711-com-tw-5152q",
+    "distance": 0
+   }
+  ],
+  "myship-711-com-tw-gji.cyou": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship-711-com-tw-gji",
+    "distance": 0
+   }
+  ],
+  "myship-711-com-tw-y46q.top": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship-711-com-tw-y46q",
+    "distance": 0
+   }
+  ],
+  "myship7-11-com-tw.cloud": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship7-11-com-tw",
+    "distance": 0
+   }
+  ],
+  "myship7-11-com-tw.one": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship7-11-com-tw",
+    "distance": 0
+   }
+  ],
+  "myship7-11-nhgz-tw.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship7-11-nhgz-tw",
+    "distance": 0
+   }
+  ],
+  "myship7-11-re.cyou": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship7-11-re",
+    "distance": 0
+   }
+  ],
+  "myship7-11-tw-com.casa": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship7-11-tw-com",
+    "distance": 0
+   }
+  ],
+  "myship7-11-tw-tw.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship7-11-tw-tw",
+    "distance": 0
+   }
+  ],
+  "myship711-aknd-tw.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship711-aknd-tw",
+    "distance": 0
+   }
+  ],
+  "myship711tw-com.co": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "seven",
+    "official": "7-11.com.tw",
+    "token": "myship",
+    "matched": "myship711tw-com",
+    "distance": 0
+   }
+  ],
+  "nansha.life": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "nanshan",
+    "official": "nanshanlife.com.tw",
+    "token": "nanshan",
+    "matched": "nansha",
+    "distance": 1
+   }
+  ],
+  "nanshangeneral.com.tw": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "nanshan",
+    "official": "nanshanlife.com.tw",
+    "token": "nanshan",
+    "matched": "nanshangeneral",
+    "distance": 0
+   }
+  ],
+  "nanshanlife.com.tw": [],
+  "ndnsbdbs.com": [],
+  "nereserv.com": [],
+  "newbpay-tw.com": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newbpay",
+    "distance": 1
+   }
+  ],
+  "newcebpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newcebpay",
+    "distance": 1
+   }
+  ],
+  "newdebpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newdebpay",
+    "distance": 1
+   }
+  ],
+  "neweb-pay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "neweb-pay",
+    "distance": 1
+   }
+  ],
+  "newebdpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebdpay",
+    "distance": 1
+   }
+  ],
+  "newebepay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebepay",
+    "distance": 1
+   }
+  ],
+  "newebopay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebopay",
+    "distance": 1
+   }
+  ],
+  "newebpay.app": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.asia": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.bid": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.biz": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.bond": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.buzz": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.cam": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.cc": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.ceo": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.cfd": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.cloud": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.club": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.cn": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.co": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.cyou": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.icu": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.info": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.link": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.mobi": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.net": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.one": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.online": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.org": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.qpon": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.sbs": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.shop": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.site": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.tel": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.top": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.vip": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.work": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.xin": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay.xyz": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay",
+    "distance": 0
+   }
+  ],
+  "newebpay1.bid": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.biz": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.blog": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.club": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.in": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.info": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.pro": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.pw": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.shop": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay1.tires": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay1",
+    "distance": 1
+   }
+  ],
+  "newebpay11.center": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay11",
+    "distance": 0
+   }
+  ],
+  "newebpay11.vip": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay11",
+    "distance": 0
+   }
+  ],
+  "newebpay2.bid": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay2.biz": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay2.coupons": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay2.download": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay2.mobi": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay2.net": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay2.online": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay2.ws": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay2",
+    "distance": 1
+   }
+  ],
+  "newebpay33.city": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay33",
+    "distance": 0
+   }
+  ],
+  "newebpay55.biz": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay55",
+    "distance": 0
+   }
+  ],
+  "newebpay55.city": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpay55",
+    "distance": 0
+   }
+  ],
+  "newebpaynow.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpaynow",
+    "distance": 0
+   }
+  ],
+  "newebpaypro.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpaypro",
+    "distance": 0
+   }
+  ],
+  "newebpays.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebpays",
+    "distance": 1
+   }
+  ],
+  "newebs.com": [],
+  "newebspay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebspay",
+    "distance": 1
+   }
+  ],
+  "newebzpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newebzpay",
+    "distance": 1
+   }
+  ],
+  "newecbpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newecbpay",
+    "distance": 1
+   }
+  ],
+  "newgbpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newgbpay",
+    "distance": 1
+   }
+  ],
+  "newsebpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newsebpay",
+    "distance": 1
+   }
+  ],
+  "newzebpay.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "newebpay",
+    "official": "newebpay.com",
+    "token": "newebpay",
+    "matched": "newzebpay",
+    "distance": 1
+   }
+  ],
+  "nextbank.com.tw": [],
+  "nextbanks.com": [],
+  "nivsz.top": [],
+  "njjsyy.com": [],
+  "noaa.gov": [],
+  "ny.gov": [],
+  "o-bank.com": [],
+  "o-banks.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "obank",
+    "official": "o-bank.com",
+    "token": "o-bank",
+    "matched": "o-banks",
+    "distance": 0
+   }
+  ],
+  "oeips.top": [],
+  "office365-net-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "microsoft",
+    "official": "microsoft.com",
+    "token": "office365",
+    "matched": "office365-net-pay",
+    "distance": 0
+   }
+  ],
+  "office365-net.com": [],
+  "offices.com": [],
+  "okmarts.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "okmart",
+    "official": "okmart.com.tw",
+    "token": "okmart",
+    "matched": "okmarts",
+    "distance": 0
+   }
+  ],
+  "outlooks.com": [],
+  "pakonlinepayment.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "line",
+    "official": "line.me",
+    "token": "linepay",
+    "matched": "pakonlinepayment",
+    "distance": 0
+   }
+  ],
+  "parpal-pay.net": [],
+  "parpal.com": [],
+  "paypa-l.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "paypal",
+    "official": "paypal.com",
+    "token": "paypal",
+    "matched": "paypa-l",
+    "distance": 1
+   }
+  ],
+  "paypal-corp-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "paypal",
+    "official": "paypal.com",
+    "token": "paypal",
+    "matched": "paypal-corp-pay",
+    "distance": 0
+   }
+  ],
+  "paypal-corp.com": [],
+  "paypal-secure.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "paypal",
+    "official": "paypal.com",
+    "token": "paypal",
+    "matched": "paypal-secure",
+    "distance": 0
+   }
+  ],
+  "pchome-24h.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchome-24h",
+    "distance": 0
+   }
+  ],
+  "pchome.cloud": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchome",
+    "distance": 0
+   }
+  ],
+  "pchome.net": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchome",
+    "distance": 0
+   }
+  ],
+  "pchome.store": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchome",
+    "distance": 0
+   }
+  ],
+  "pchome.tw": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchome",
+    "distance": 0
+   }
+  ],
+  "pchome.world": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchome",
+    "distance": 0
+   }
+  ],
+  "pchomebiz.com.tw": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchomebiz",
+    "distance": 0
+   }
+  ],
+  "pchomen.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "pchome",
+    "official": "pchome.com.tw",
+    "token": "pchome",
+    "matched": "pchomen",
+    "distance": 1
+   }
+  ],
+  "peddle.com": [],
+  "post.gov.tw": [],
+  "postmall.com.tw": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "tmall",
+    "matched": "postmall",
+    "distance": 0
+   }
+  ],
+  "ppmart.site": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "pxmart",
+    "official": "pxmart.com.tw",
+    "token": "pxmart",
+    "matched": "ppmart",
+    "distance": 1
+   }
+  ],
+  "pscnet.com.tw": [],
+  "pscnets.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "psc",
+    "official": "pscnet.com.tw",
+    "token": "pscnet",
+    "matched": "pscnets",
+    "distance": 0
+   }
+  ],
+  "pyjpqq.asia": [],
+  "quanta-pay.net": [],
+  "quanta.com": [],
+  "railways.com": [],
+  "rakuten-bank.com.tw": [],
+  "rakuteneagles.jp": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakuteneagles",
+    "distance": 0
+   }
+  ],
+  "rakutenhi.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakutenhi",
+    "distance": 0
+   }
+  ],
+  "rakutenli.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakutenli",
+    "distance": 0
+   }
+  ],
+  "rakutennk.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "rakutenbank",
+    "official": "rakuten-bank.com.tw",
+    "token": "rakuten-bank",
+    "matched": "rakutennk",
+    "distance": 3
+   },
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakutennk",
+    "distance": 0
+   }
+  ],
+  "rakutens-online.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakutens-online",
+    "distance": 0
+   }
+  ],
+  "rakutentcstore.com.tw": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakutentcstore",
+    "distance": 0
+   }
+  ],
+  "rakutenxii.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakutenxii",
+    "distance": 0
+   }
+  ],
+  "rakutenz-tw.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "rakutenz-tw",
+    "distance": 0
+   }
+  ],
+  "rcrsv.io": [],
+  "regexr.com": [],
+  "reinvoice-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "mof",
+    "official": "mof.gov.tw",
+    "token": "einvoice",
+    "matched": "reinvoice-pay",
+    "distance": 0
+   }
+  ],
+  "reinvoice.com": [],
+  "renewals1020.shop": [],
+  "rongyok.com": [],
+  "routeone.net": [],
+  "s-fexpress.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "s-fexpress",
+    "distance": 1
+   }
+  ],
+  "s-hopee.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "s-hopee",
+    "distance": 1
+   }
+  ],
+  "sambhar.top": [],
+  "sc.com": [],
+  "scsb.com.tw": [],
+  "secure-24.net": [],
+  "selene.cash": [],
+  "serenesky.my": [],
+  "sf-expres.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sf-expres",
+    "distance": 1
+   }
+  ],
+  "sf-express.net": [],
+  "sf-exprxsis.vip": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sf-exprxsis",
+    "distance": 2
+   }
+  ],
+  "sfexpres.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sfexpres",
+    "distance": 2
+   }
+  ],
+  "sfexpress.online": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sfexpress",
+    "distance": 1
+   }
+  ],
+  "sfexpress.shop": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sfexpress",
+    "distance": 1
+   }
+  ],
+  "sfexpress.site": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sfexpress",
+    "distance": 1
+   }
+  ],
+  "sfexpyess.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sfexpyess",
+    "distance": 2
+   }
+  ],
+  "sfipcs.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "sfipc",
+    "official": "sfipc.org.tw",
+    "token": "sfipc",
+    "matched": "sfipcs",
+    "distance": 0
+   }
+  ],
+  "sgexpress.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "sfexpress",
+    "official": "sf-express.com",
+    "token": "sf-express",
+    "matched": "sgexpress",
+    "distance": 2
+   }
+  ],
+  "sharepoint.com": [],
+  "sho-pee-tw.com": [],
+  "shop-ee.tw": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shop-ee",
+    "distance": 1
+   }
+  ],
+  "shop-eee.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shop-eee",
+    "distance": 2
+   }
+  ],
+  "shopee-login.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopee-login",
+    "distance": 0
+   }
+  ],
+  "shopee-tw-app.github.io": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopee-tw-app",
+    "distance": 0
+   }
+  ],
+  "shopee.com.tw": [],
+  "shopee.shop": [],
+  "shopeee-tw.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopeee-tw",
+    "distance": 0
+   }
+  ],
+  "shopeeivx.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopeeivx",
+    "distance": 0
+   }
+  ],
+  "shopeelty.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopeelty",
+    "distance": 0
+   }
+  ],
+  "shopeemobile.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopeemobile",
+    "distance": 0
+   }
+  ],
+  "shopeetpb.buzz": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopeetpb",
+    "distance": 0
+   }
+  ],
+  "shopex.cn": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopex",
+    "distance": 1
+   }
+  ],
+  "shopoe.net": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shopoe",
+    "distance": 1
+   }
+  ],
+  "shoppee-pay.com": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shoppee",
+    "distance": 1
+   }
+  ],
+  "shoprakutenc.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "shoprakutenc",
+    "distance": 0
+   }
+  ],
+  "shoprakutens.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "shoprakutens",
+    "distance": 0
+   }
+  ],
+  "shouee.github.io": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "shouee",
+    "distance": 1
+   }
+  ],
+  "sinopac.com": [],
+  "sinovac-p.top": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "sinopac",
+    "official": "sinopac.com",
+    "token": "sinopac",
+    "matched": "sinovac",
+    "distance": 1
+   }
+  ],
+  "sitcas.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "sitca",
+    "official": "sitca.org.tw",
+    "token": "sitca",
+    "matched": "sitcas",
+    "distance": 0
+   }
+  ],
+  "skbank.com.tw": [],
+  "skbanks.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "skbank",
+    "official": "skbank.com.tw",
+    "token": "skbank",
+    "matched": "skbanks",
+    "distance": 0
+   }
+  ],
+  "skbbank.ru": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "skbank",
+    "official": "skbank.com.tw",
+    "token": "skbank",
+    "matched": "skbbank",
+    "distance": 1
+   }
+  ],
+  "skl.com.tw": [],
+  "socoolyun.com": [],
+  "ssmhealth.com": [],
+  "stripchat.com": [],
+  "sunnybank.com.tw": [],
+  "sunnybanks.com": [],
+  "t-cat-com-tw.casa": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "tcat",
+    "official": "t-cat.com.tw",
+    "token": "t-cat",
+    "matched": "t-cat-com-tw",
+    "distance": 0
+   }
+  ],
+  "t-cat.garden": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "tcat",
+    "official": "t-cat.com.tw",
+    "token": "t-cat",
+    "matched": "t-cat",
+    "distance": 0
+   }
+  ],
+  "t-cat.ink": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "tcat",
+    "official": "t-cat.com.tw",
+    "token": "t-cat",
+    "matched": "t-cat",
+    "distance": 0
+   }
+  ],
+  "t-cats.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "tcat",
+    "official": "t-cat.com.tw",
+    "token": "t-cat",
+    "matched": "t-cats",
+    "distance": 0
+   }
+  ],
+  "taipowar.com.tw": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "taipower",
+    "official": "taipower.com.tw",
+    "token": "taipower",
+    "matched": "taipowar",
+    "distance": 1
+   }
+  ],
+  "taishinbank.com.tw": [],
+  "taiwanlife.com": [],
+  "taobaos.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "taobao",
+    "matched": "taobaos",
+    "distance": 0
+   }
+  ],
+  "taoobao-order.com": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "taobao",
+    "matched": "taoobao",
+    "distance": 1
+   }
+  ],
+  "tapestryresearch.com": [],
+  "tbb.com.tw": [],
+  "tcb-bank.com.tw": [],
+  "tcb-banks.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "tcb",
+    "official": "tcb-bank.com.tw",
+    "token": "tcb-bank",
+    "matched": "tcb-banks",
+    "distance": 0
+   }
+  ],
+  "tcbbank.com.tw": [],
+  "tcbbanks.com": [],
+  "tcfhc.com.tw": [],
+  "tdhjv.cyou": [],
+  "techinhk.shop": [],
+  "tfdexcoin8.cc": [],
+  "thailandcard2026.com": [],
+  "theamazonbasin.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "amazon",
+    "official": "amazon.com",
+    "token": "amazon",
+    "matched": "theamazonbasin",
+    "distance": 0
+   }
+  ],
+  "theshopee.shop": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "theshopee",
+    "distance": 0
+   }
+  ],
+  "threadss.com": [],
+  "tickets.com": [],
+  "tmall1856.vip": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "tmall",
+    "matched": "tmall1856",
+    "distance": 0
+   },
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "etmall",
+    "official": "etmall.com.tw",
+    "token": "etmall",
+    "matched": "tmall",
+    "distance": 1
+   }
+  ],
+  "tmalls.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "taobao",
+    "official": "taobao.com",
+    "token": "tmall",
+    "matched": "tmalls",
+    "distance": 0
+   }
+  ],
+  "tmnewa.com.tw": [],
+  "tonetiki.com": [],
+  "tongtongone.top": [],
+  "transglobes.com": [],
+  "tretoken.com": [],
+  "triadnn14.shop": [],
+  "tsepb.shop": [],
+  "tssco.com.tw": [],
+  "ttfcfz.mom": [],
+  "ttk-nw.ru": [],
+  "tw-fxmart.top": [
+   {
+    "type": "lookalike_combo_typo",
+    "brandId": "pxmart",
+    "official": "pxmart.com.tw",
+    "token": "pxmart",
+    "matched": "fxmart",
+    "distance": 1
+   }
+  ],
+  "tw-shopee.github.io": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "shopee",
+    "matched": "tw-shopee",
+    "distance": 0
+   }
+  ],
+  "twmakedate.com": [],
+  "ubot.com.tw": [],
+  "uiocvs.shop": [],
+  "uocmq.store": [],
+  "urbankita.net": [],
+  "vegasexperience.com": [],
+  "viprakutenke.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "viprakutenke",
+    "distance": 0
+   }
+  ],
+  "viprakutenmu.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "rakuten",
+    "official": "rakuten.com.tw",
+    "token": "rakuten",
+    "matched": "viprakutenmu",
+    "distance": 0
+   }
+  ],
+  "vnexpress.net": [],
+  "vw5g0m4.top": [],
+  "vyizp.asia": [],
+  "watch09.store": [],
+  "waters.com": [],
+  "watsonss.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "watsons",
+    "official": "watsons.com.tw",
+    "token": "watsons",
+    "matched": "watsonss",
+    "distance": 0
+   }
+  ],
+  "web.app": [],
+  "wetpaint.com": [],
+  "wharevote.top": [],
+  "windows.net": [],
+  "woscas.com": [],
+  "xiapi-wenjuan.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "xiapi",
+    "matched": "xiapi-wenjuan",
+    "distance": 0
+   }
+  ],
+  "xiapi6666.github.io": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "shopee",
+    "official": "shopee.tw",
+    "token": "xiapi",
+    "matched": "xiapi6666",
+    "distance": 0
+   }
+  ],
+  "yahho.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "yahoo",
+    "official": "yahoo.com",
+    "token": "yahoo",
+    "matched": "yahho",
+    "distance": 1
+   }
+  ],
+  "yaho.net": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "yahoo",
+    "official": "yahoo.com",
+    "token": "yahoo",
+    "matched": "yaho",
+    "distance": 1
+   }
+  ],
+  "yahoodns.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "yahoo",
+    "official": "yahoo.com",
+    "token": "yahoo",
+    "matched": "yahoodns",
+    "distance": 0
+   }
+  ],
+  "yahooo.com": [
+   {
+    "type": "lookalike_typo",
+    "brandId": "yahoo",
+    "official": "yahoo.com",
+    "token": "yahoo",
+    "matched": "yahooo",
+    "distance": 1
+   }
+  ],
+  "ylc.edu.tw": [],
+  "youtu1be-pay.net": [],
+  "youtu1be.com": [],
+  "youtube-nocookie.com": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "youtube",
+    "matched": "youtube-nocookie",
+    "distance": 0
+   }
+  ],
+  "youtube-thumbnail-grabber-pay.net": [
+   {
+    "type": "lookalike_combo",
+    "brandId": "google",
+    "official": "google.com",
+    "token": "youtube",
+    "matched": "youtube-thumbnail-grabber-pay",
+    "distance": 0
+   }
+  ],
+  "youtube-thumbnail-grabber.com": [],
+  "ysmfg.cyou": [],
+  "yuanta.icu": [
+   {
+    "type": "lookalike_tld_swap",
+    "brandId": "yuanta",
+    "official": "yuanta.com.tw",
+    "token": "yuanta",
+    "matched": "yuanta",
+    "distance": 0
+   }
+  ],
+  "yuantabank.com.tw": [],
+  "yuliada.store": [],
+  "yunmanb.top": [],
+  "zasppy.store": [],
+  "zcoed.top": [],
+  "zftwsk.com": [],
+  "zrtw.net": [],
+  "zs6678.com": [],
+  "zxbnvm.store": [],
+  "zzyvm.store": []
+ }
+}

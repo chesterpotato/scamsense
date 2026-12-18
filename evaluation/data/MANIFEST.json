@@ -1,0 +1,101 @@
+{
+  "note": "retrieved dates are calendar dates in Asia/Taipei (UTC+8)",
+  "sources": {
+    "165_dns_suspended": {
+      "title": "165反詐騙諮詢專線_遭停止解析涉詐網站",
+      "publisher": "內政部警政署",
+      "landingPage": "https://data.gov.tw/dataset/176455",
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/29E8E643-88ED-4952-B21E-BD42A3B7108C/resource/5588B708-4232-4C24-9A24-E4771EB5486A/download",
+      "licence": "政府資料開放授權條款-第1版（OGDL-Taiwan 1.0，與 CC BY 4.0 相容）",
+      "citation": "內政部警政署（2026）。165反詐騙諮詢專線_遭停止解析涉詐網站。政府資料開放平臺，資料集 176455。",
+      "rawFile": "raw/165_dns_suspended.csv",
+      "retrieved": "2026-12-18",
+      "sha256": "e2dc3430bad98389ef56d247f9710c2339f307878f03f0cfc9bea13e3182e745",
+      "bytes": 12378450
+    },
+    "165_fake_investment": {
+      "title": "165反詐騙諮詢專線_假投資(博弈)網站",
+      "publisher": "內政部警政署",
+      "landingPage": "https://data.gov.tw/dataset/160055",
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/033197D4-70F4-45EB-9FB8-6D83532B999A/resource/A00B1802-6A4A-42B4-B842-B66A2D937DAE/download",
+      "licence": "政府資料開放授權條款-第1版（OGDL-Taiwan 1.0，與 CC BY 4.0 相容）",
+      "citation": "內政部警政署（2026）。165反詐騙諮詢專線_假投資(博弈)網站。政府資料開放平臺，資料集 160055。",
+      "rawFile": "raw/165_fake_investment.csv",
+      "retrieved": "2026-12-18",
+      "sha256": "955bafad240b50a57a67699cf02b0470ca2f0236c4c9c53538106e3d1f8cf746",
+      "bytes": 2360737
+    },
+    "moda_fraud_urls": {
+      "title": "數位發展部數位產業署聲請詐騙網域名稱停止解析網址清單",
+      "publisher": "數位發展部數位產業署",
+      "landingPage": "https://data.gov.tw/dataset/165027",
+      "url": "https://www-api.moda.gov.tw/OpenData/Files/16352",
+      "licence": "政府資料開放授權條款-第1版（OGDL-Taiwan 1.0，與 CC BY 4.0 相容）",
+      "citation": "數位發展部數位產業署（2026）。數位發展部數位產業署聲請詐騙網域名稱停止解析網址清單。政府資料開放平臺，資料集 165027。",
+      "rawFile": "raw/moda_fraud_urls.json",
+      "retrieved": "2026-12-18",
+      "sha256": "d807bc7721172e9cb62afd6f73194dce1a7297c5823473d476cdf43d521da858",
+      "bytes": 698367
+    },
+    "openphish": {
+      "title": "OpenPhish Community Phishing Feed",
+      "publisher": "OpenPhish",
+      "landingPage": "https://openphish.com/phishing_feeds.html",
+      "url": "https://openphish.com/feed.txt",
+      "licence": "OpenPhish Terms of Use（https://openphish.com/terms.html）：僅限個人或學術研究、非商業使用，未經書面同意不得散布或製作衍生著作",
+      "citation": "OpenPhish Community Phishing Feed, https://openphish.com/feed.txt（擷取日期見 retrieved）。",
+      "rawFile": "raw/openphish_feed.txt",
+      "retrieved": "2026-12-18",
+      "sha256": "866591c3ba868ee5b062870b6a8dce2c4c69763d2fee164d6f6afe6d0d9f3e37",
+      "bytes": 15440
+    },
+    "phishtank": {
+      "title": "PhishTank verified online phishing URLs",
+      "publisher": "PhishTank（Cisco Talos Intelligence Group）",
+      "landingPage": "https://phishtank.org/developer_info.php",
+      "url": "https://data.phishtank.com/data/online-valid.csv.gz",
+      "licence": "PhishTank FAQ：資料免費，商業與非商業用途皆可",
+      "citation": "PhishTank, online-valid.csv.gz, https://phishtank.org/（擷取日期見 retrieved）。",
+      "rawFile": "raw/phishtank_online-valid.csv.gz",
+      "retrieved": "2026-12-18",
+      "sha256": "a50857d4ff07abd616c7b1c9f1d6c66dd61835f1a8a7b387507d1a3bc68a014e",
+      "bytes": 1486293
+    },
+    "tranco": {
+      "title": "Tranco top-1M list N4J7W",
+      "publisher": "Tranco（KU Leuven / imec-DistriNet）",
+      "landingPage": "https://tranco-list.eu/list/N4J7W",
+      "url": "https://tranco-list.eu/download/N4J7W/1000000",
+      "licence": "Tranco 未另訂授權，要求引用論文；上游資料含 CC BY-NC 4.0（Cloudflare Radar），視為非商業使用",
+      "citation": "V. Le Pochat, T. Van Goethem, S. Tajalizadehkhoob, M. Korczyński, W. Joosen. Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation. NDSS 2019. doi:10.14722/ndss.2019.23386. List N4J7W, https://tranco-list.eu/list/N4J7W。",
+      "rawFile": "raw/tranco_N4J7W_top1m.csv",
+      "retrieved": "2026-12-18",
+      "sha256": "36a78722d6e98435ca5876fb24063ba1f7cec06b1052ba0be402d05145cc968a",
+      "bytes": 22702298
+    },
+    "fsc_financial_institutions": {
+      "title": "金融機構基本資料查詢",
+      "publisher": "金融監督管理委員會",
+      "landingPage": "https://data.gov.tw/dataset/6041",
+      "url": "https://stat.fsc.gov.tw/api/v1/public/datasets/6041/export",
+      "licence": "政府資料開放授權條款-第1版（OGDL-Taiwan 1.0，與 CC BY 4.0 相容）",
+      "citation": "金融監督管理委員會（2026）。金融機構基本資料查詢。政府資料開放平臺，資料集 6041。",
+      "rawFile": "raw/fsc_financial_institutions.csv",
+      "retrieved": "2026-12-18",
+      "sha256": "03d4b05c21450794fe611176a106823bb01adf5efc9d7fa995b108afbc5472a3",
+      "bytes": 753730
+    },
+    "gov_tw_agencies": {
+      "title": "政府一、二級機關(含地方政府)全球資訊網網址",
+      "publisher": "數位發展部",
+      "landingPage": "https://data.gov.tw/dataset/12603",
+      "url": "https://www.gov.tw/govorgan.csv",
+      "licence": "政府資料開放授權條款-第1版（OGDL-Taiwan 1.0，與 CC BY 4.0 相容）",
+      "citation": "數位發展部（2026）。政府一、二級機關(含地方政府)全球資訊網網址。政府資料開放平臺，資料集 12603。",
+      "rawFile": "raw/gov_tw_agencies.csv",
+      "retrieved": "2026-12-18",
+      "sha256": "ded122e5bad64b323e692795faa43704ef2e39627ae249efcf6dc7386551cea8",
+      "bytes": 8406
+    }
+  }
+}

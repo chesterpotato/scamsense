@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ScamSense 示範網站入口</title>
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/portal.css">
+  <script src="/_shared/demo.js" defer></script>
+  <script src="/portal.js" defer></script>
+</head>
+<body>
+  <main class="portal">
+    <h1>ScamSense 示範網站入口</h1>
+    <p>以下都是在本機執行的<strong>模擬網頁</strong>（主機名稱以 <code>.localhost</code> 結尾，只連到 127.0.0.1），用來展示 ScamSense 對「尚未被任何清單收錄」的詐騙網站的判斷。品牌名稱只以文字呈現，其餘名稱皆為虛構。</p>
+    <ol class="setup">
+      <li>在 <code>chrome://extensions</code> 以「載入未封裝項目」載入 <code>extension/</code> 資料夾。</li>
+      <li>開啟 ScamSense 設定頁，勾選「示範模式」（會把 <code>.localhost</code> 去掉後當成真實網域判斷）。</li>
+      <li>點選下表的網址開始示範。詳細說明請見 <code>docs/demo-guide.md</code>。</li>
+    </ol>
+
+    <table class="sites">
+      <caption>示範頁一覽（預期結果為開啟示範模式、平衡靈敏度時）</caption>
+      <thead>
+        <tr><th scope="col">代號</th><th scope="col">網址</th><th scope="col">情境</th><th scope="col">預期結果</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>A</td><td><a data-demo-host="cathaybk-login.com.localhost" href="http://cathaybk-login.com.localhost:8787/">cathaybk-login.com.localhost</a></td><td>假冒國泰世華網路銀行登入（帳戶異常）</td><td class="high">高風險：攔截頁</td></tr>
+        <tr><td>B</td><td><a data-demo-host="shopee-tw-service.shop.localhost" href="http://shopee-tw-service.shop.localhost:8787/">shopee-tw-service.shop.localhost</a></td><td>假冒蝦皮客服「解除分期付款」</td><td class="high">高風險：攔截頁</td></tr>
+        <tr><td>C</td><td><a data-demo-host="myship-7-11.xyz.localhost" href="http://myship-7-11.xyz.localhost:8787/">myship-7-11.xyz.localhost</a></td><td>假冒 7-ELEVEN 賣貨便「簽署金流服務」</td><td class="high">高風險：攔截頁</td></tr>
+        <tr><td>D</td><td><a data-demo-host="ai-wealth-club.com.localhost" href="http://ai-wealth-club.com.localhost:8787/">ai-wealth-club.com.localhost</a></td><td>假投資：保證獲利、老師帶單、加入 LINE 群組</td><td class="medium">中風險：頁面上方提醒橫幅</td></tr>
+        <tr><td>E</td><td><a data-demo-host="fetc-pay.cc.localhost" href="http://fetc-pay.cc.localhost:8787/">fetc-pay.cc.localhost</a></td><td>假冒遠通電收 ETC 通行費欠費補繳</td><td class="high">高風險：攔截頁</td></tr>
+        <tr><td>F</td><td><a data-demo-host="xn--ctbcbnk-6fg.com.localhost" href="http://xn--ctbcbnk-6fg.com.localhost:8787/">xn--ctbcbnk-6fg.com.localhost</a></td><td>同形字網域（西里爾字母冒充中國信託）</td><td class="high">高風險：攔截頁</td></tr>
+        <tr><td>G</td><td><a data-demo-host="tw-daily-news.com.localhost" href="http://tw-daily-news.com.localhost:8787/">tw-daily-news.com.localhost</a></td><td>良性：防詐新聞文章</td><td class="low">低風險：只有徽章，不打擾</td></tr>
+        <tr><td>H</td><td><a data-demo-host="xiaomao-tea.com.localhost" href="http://xiaomao-tea.com.localhost:8787/">xiaomao-tea.com.localhost</a></td><td>良性：小型網店結帳頁</td><td class="low">低風險：只有徽章，不打擾</td></tr>
+        <tr><td>I</td><td><a data-demo-host="mitao-club.com.localhost" href="http://mitao-club.com.localhost:8787/">mitao-club.com.localhost</a></td><td>良性：社群登入頁（Google／LINE 登入按鈕）</td><td class="safe">安全</td></tr>
+        <tr><td>J</td><td><a data-demo-host="www.cathaybk.com.tw.localhost" href="http://www.cathaybk.com.tw.localhost:8787/">www.cathaybk.com.tw.localhost</a></td><td>良性：對應官方網域的登入頁</td><td class="safe">安全：顯示 ✓ 官方網站</td></tr>
+        <tr><td>K</td><td><a data-demo-host="lucky-outlet.cc.localhost" href="http://lucky-outlet.cc.localhost:8787/">lucky-outlet.cc.localhost</a></td><td>一頁式購物詐騙，網域已列入模擬的 165 清單</td><td class="high">高風險：載入前攔截（需先同步 165 清單）</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

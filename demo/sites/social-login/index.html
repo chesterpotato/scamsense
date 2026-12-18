@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>米桃手作社群｜會員登入</title>
+  <meta property="og:site_name" content="米桃手作社群">
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/_shared/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">米桃手作社群</span>
+    <span class="sub">分享你的手作作品</span>
+  </header>
+
+  <main class="center">
+    <form class="panel form login" novalidate>
+      <h1>會員登入</h1>
+      <label for="account">電子郵件或手機號碼</label>
+      <input id="account" name="account" type="text" autocomplete="username">
+      <label for="password">密碼</label>
+      <input id="password" name="password" type="password" autocomplete="current-password">
+      <label class="remember"><input type="checkbox" name="remember"> 保持登入</label>
+      <button type="submit">登入</button>
+
+      <p class="divider"><span>或使用其他帳號</span></p>
+      <button type="button" class="social google" data-demo-external>使用 Google 帳號登入</button>
+      <button type="button" class="social line" data-demo-external>使用 LINE 登入</button>
+      <p class="hint">還不是會員？<a href="/">立即註冊</a>，就能收藏作品與參加手作課程。</p>
+    </form>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

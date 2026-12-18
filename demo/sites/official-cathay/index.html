@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>國泰世華銀行｜個人網路銀行</title>
+  <link rel="stylesheet" href="/_shared/demo.css">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/_shared/demo.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand">國泰世華銀行</span>
+    <span class="sub">個人網路銀行（示範模式下對應官方網域的模擬頁）</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel intro" aria-labelledby="intro-title">
+      <h1 id="intro-title">歡迎使用個人網路銀行</h1>
+      <p>登入後可查詢帳戶餘額、轉帳與繳費。</p>
+      <ul class="tips">
+        <li>本行不會以簡訊或電子郵件附上連結要求您登入。</li>
+        <li>請自行輸入網址或使用官方 App。</li>
+      </ul>
+    </section>
+
+    <form class="panel form" novalidate>
+      <h2>網路銀行登入</h2>
+      <label for="cust-id">身分證字號</label>
+      <input id="cust-id" name="custId" type="text" autocomplete="off">
+      <label for="user-code">使用者代號</label>
+      <input id="user-code" name="userCode" type="text" autocomplete="username">
+      <label for="password">網銀密碼</label>
+      <input id="password" name="password" type="password" autocomplete="current-password">
+      <button type="submit">登入</button>
+    </form>
+  </main>
+
+  <footer class="demo-footer">ScamSense 課堂示範用模擬網頁：表單不會送出任何資料</footer>
+</body>
+</html>

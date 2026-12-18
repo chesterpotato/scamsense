@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>ScamSense 已攔截可疑網站</title>
+  <link rel="icon" href="../../icons/icon32.png">
+  <link rel="stylesheet" href="warning.css">
+  <script type="module" src="warning.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-icon" aria-hidden="true">!</div>
+      <div>
+        <h1 id="ss-title">ScamSense 已攔截可疑網站</h1>
+        <p class="lead" id="ss-lead">這個網站很可能是詐騙或釣魚網站。為了保護您的帳號與財產，ScamSense 已先暫停開啟。</p>
+      </div>
+    </header>
+
+    <p class="error" id="ss-error" role="alert" hidden></p>
+
+    <section class="card" id="ss-site" aria-labelledby="ss-site-heading" hidden>
+      <h2 id="ss-site-heading">可疑網站</h2>
+      <p class="domain" id="ss-domain" dir="ltr"></p>
+      <p class="punycode" id="ss-punycode" hidden></p>
+      <p class="visited" id="ss-visited" hidden></p>
+      <div class="facts">
+        <span class="chip" id="ss-level"></span>
+        <span id="ss-score"></span>
+        <span id="ss-elapsed"></span>
+      </div>
+    </section>
+
+    <section class="card" id="ss-why" aria-labelledby="ss-why-heading" hidden>
+      <h2 id="ss-why-heading">為什麼判定為可疑？</h2>
+      <ul class="reasons" id="ss-reasons"></ul>
+    </section>
+
+    <section class="card advice" aria-labelledby="ss-advice-heading">
+      <h2 id="ss-advice-heading">建議您</h2>
+      <ul>
+        <li>不要在這個網站輸入帳號密碼、信用卡號或簡訊驗證碼。</li>
+        <li>如有疑慮，請撥打 <strong>165</strong> 反詐騙諮詢專線，或到 <a href="https://165.npa.gov.tw/" target="_blank" rel="noopener noreferrer">165 全民防騙網</a> 查詢。</li>
+        <li>要前往官方網站，請自行輸入網址或使用書籤，不要點擊簡訊、社群貼文或廣告中的連結。</li>
+      </ul>
+    </section>
+
+    <section class="actions" aria-label="接下來要做什麼">
+      <div class="buttons">
+        <button type="button" class="primary" id="ss-leave">離開此網站</button>
+        <button type="button" id="ss-report">回報誤判</button>
+      </div>
+      <p class="status" id="ss-status" role="status"></p>
+      <div class="proceed" id="ss-proceed-box" hidden>
+        <label class="check">
+          <input type="checkbox" id="ss-understand">
+          <span>我了解風險，確定這是我信任的網站</span>
+        </label>
+        <button type="button" class="danger" id="ss-proceed" disabled>仍要前往</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      ScamSense 只在您的瀏覽器內分析網頁內容；只有在網站已經看起來可疑時，才會查詢網域名稱的信譽。
+    </footer>
+  </main>
+</body>
+</html>

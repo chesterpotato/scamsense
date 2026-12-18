@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "ScamSense 防詐偵測",
+  "short_name": "ScamSense",
+  "version": "1.0.0",
+  "description": "即時偵測詐騙與釣魚網站，並用繁體中文說明可疑原因。網頁內容只在瀏覽器內分析。",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "ScamSense 防詐偵測",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "src/options/options.html",
+  "background": {
+    "service_worker": "src/background/service-worker.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "webNavigation", "alarms"],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://*.onrender.com/*"
+  ],
+  "optional_host_permissions": ["https://*/*"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content/collector.js", "src/content/banner.js", "src/content/content.js"],
+      "run_at": "document_idle",
+      "match_origin_as_fallback": true,
+      "match_about_blank": true,
+      "all_frames": false
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+  }
+}

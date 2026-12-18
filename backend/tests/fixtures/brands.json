@@ -1,0 +1,37 @@
+{
+  "version": "test",
+  "platformDomains": [
+    "sharepoint.com",
+    "blogspot.com"
+  ],
+  "brands": [
+    {
+      "id": "cathaybk",
+      "name": "國泰世華銀行",
+      "domains": [
+        "cathaybk.com.tw",
+        "cathayholdings.com"
+      ],
+      "infraDomains": [
+        "cathaybk-cdn.net"
+      ]
+    },
+    {
+      "id": "pchome",
+      "name": "PChome",
+      "domains": [
+        "pchome.com.tw",
+        "WWW.PCHOME.COM.TW."
+      ]
+    },
+    {
+      "id": "bad",
+      "domains": [
+        "not a domain",
+        42,
+        null
+      ]
+    },
+    "garbage"
+  ]
+}

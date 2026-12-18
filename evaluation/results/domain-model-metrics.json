@@ -1,0 +1,1811 @@
+{
+  "modelVersion": "2026-12-18",
+  "modelFile": "extension/data/domain-model.json",
+  "modelBytes": 691229,
+  "selected": {
+    "minDf": 2,
+    "alpha": 3.0,
+    "vocabulary": 318783,
+    "shippedFeatures": 39671
+  },
+  "thresholds": {
+    "high": 0.973649,
+    "medium": 0.884232,
+    "low": 0.637846
+  },
+  "fprTargets": {
+    "high": 0.001,
+    "medium": 0.005,
+    "low": 0.02
+  },
+  "splits": {
+    "train": {
+      "positives": 53886,
+      "negatives": 159670,
+      "taiwanLongTailNegatives": 1455
+    },
+    "val": {
+      "positives": 10142,
+      "negatives": 19966,
+      "taiwanLongTailNegatives": 175
+    },
+    "test": {
+      "positives": 20417,
+      "negatives": 20215,
+      "taiwanLongTailNegatives": 233
+    }
+  },
+  "periods": {
+    "train": "2021-12..2026-06",
+    "val": "2026-07..2026-08",
+    "test": "2026-09..2026-11"
+  },
+  "removedOverlapWithTrain": {
+    "positives": 0,
+    "negatives": 0
+  },
+  "search": [
+    {
+      "minDf": 1,
+      "alpha": 0.3,
+      "vocabulary": 823422,
+      "shippedFeatures": 39283,
+      "validationRecall": {
+        "high": 0.2835,
+        "medium": 0.598,
+        "low": 0.7972
+      },
+      "validationMeanRecall": 0.5596,
+      "validationRecallUnpruned": {
+        "high": 0.275,
+        "medium": 0.6026,
+        "low": 0.7959
+      }
+    },
+    {
+      "minDf": 1,
+      "alpha": 1.0,
+      "vocabulary": 823422,
+      "shippedFeatures": 39339,
+      "validationRecall": {
+        "high": 0.2938,
+        "medium": 0.5939,
+        "low": 0.8013
+      },
+      "validationMeanRecall": 0.563,
+      "validationRecallUnpruned": {
+        "high": 0.2843,
+        "medium": 0.6054,
+        "low": 0.8012
+      }
+    },
+    {
+      "minDf": 1,
+      "alpha": 3.0,
+      "vocabulary": 823422,
+      "shippedFeatures": 39472,
+      "validationRecall": {
+        "high": 0.2922,
+        "medium": 0.6137,
+        "low": 0.8005
+      },
+      "validationMeanRecall": 0.5688,
+      "validationRecallUnpruned": {
+        "high": 0.3,
+        "medium": 0.6122,
+        "low": 0.8051
+      }
+    },
+    {
+      "minDf": 1,
+      "alpha": 10.0,
+      "vocabulary": 823422,
+      "shippedFeatures": 39651,
+      "validationRecall": {
+        "high": 0.2546,
+        "medium": 0.6063,
+        "low": 0.7848
+      },
+      "validationMeanRecall": 0.5486,
+      "validationRecallUnpruned": {
+        "high": 0.2651,
+        "medium": 0.6119,
+        "low": 0.793
+      }
+    },
+    {
+      "minDf": 2,
+      "alpha": 0.3,
+      "vocabulary": 318783,
+      "shippedFeatures": 39601,
+      "validationRecall": {
+        "high": 0.2641,
+        "medium": 0.5907,
+        "low": 0.7852
+      },
+      "validationMeanRecall": 0.5467,
+      "validationRecallUnpruned": {
+        "high": 0.2938,
+        "medium": 0.5892,
+        "low": 0.7815
+      }
+    },
+    {
+      "minDf": 2,
+      "alpha": 1.0,
+      "vocabulary": 318783,
+      "shippedFeatures": 39629,
+      "validationRecall": {
+        "high": 0.2708,
+        "medium": 0.6065,
+        "low": 0.7957
+      },
+      "validationMeanRecall": 0.5577,
+      "validationRecallUnpruned": {
+        "high": 0.2704,
+        "medium": 0.5982,
+        "low": 0.7978
+      }
+    },
+    {
+      "minDf": 2,
+      "alpha": 3.0,
+      "vocabulary": 318783,
+      "shippedFeatures": 39671,
+      "validationRecall": {
+        "high": 0.3039,
+        "medium": 0.6149,
+        "low": 0.7979
+      },
+      "validationMeanRecall": 0.5722,
+      "validationRecallUnpruned": {
+        "high": 0.2883,
+        "medium": 0.6094,
+        "low": 0.8038
+      }
+    },
+    {
+      "minDf": 2,
+      "alpha": 10.0,
+      "vocabulary": 318783,
+      "shippedFeatures": 39707,
+      "validationRecall": {
+        "high": 0.2539,
+        "medium": 0.6098,
+        "low": 0.7846
+      },
+      "validationMeanRecall": 0.5494,
+      "validationRecallUnpruned": {
+        "high": 0.2675,
+        "medium": 0.608,
+        "low": 0.7919
+      }
+    },
+    {
+      "minDf": 3,
+      "alpha": 0.3,
+      "vocabulary": 204165,
+      "shippedFeatures": 39661,
+      "validationRecall": {
+        "high": 0.269,
+        "medium": 0.5732,
+        "low": 0.7736
+      },
+      "validationMeanRecall": 0.5386,
+      "validationRecallUnpruned": {
+        "high": 0.2942,
+        "medium": 0.5617,
+        "low": 0.7788
+      }
+    },
+    {
+      "minDf": 3,
+      "alpha": 1.0,
+      "vocabulary": 204165,
+      "shippedFeatures": 39687,
+      "validationRecall": {
+        "high": 0.304,
+        "medium": 0.6033,
+        "low": 0.7903
+      },
+      "validationMeanRecall": 0.5659,
+      "validationRecallUnpruned": {
+        "high": 0.3035,
+        "medium": 0.5904,
+        "low": 0.7946
+      }
+    },
+    {
+      "minDf": 3,
+      "alpha": 3.0,
+      "vocabulary": 204165,
+      "shippedFeatures": 39707,
+      "validationRecall": {
+        "high": 0.2676,
+        "medium": 0.6146,
+        "low": 0.7986
+      },
+      "validationMeanRecall": 0.5603,
+      "validationRecallUnpruned": {
+        "high": 0.3126,
+        "medium": 0.6054,
+        "low": 0.8039
+      }
+    },
+    {
+      "minDf": 3,
+      "alpha": 10.0,
+      "vocabulary": 204165,
+      "shippedFeatures": 39729,
+      "validationRecall": {
+        "high": 0.2443,
+        "medium": 0.6095,
+        "low": 0.7867
+      },
+      "validationMeanRecall": 0.5468,
+      "validationRecallUnpruned": {
+        "high": 0.2668,
+        "medium": 0.6122,
+        "low": 0.7901
+      }
+    }
+  ],
+  "ablation": {
+    "withTaiwanLongTail": {
+      "thresholds": {
+        "high": 0.973649,
+        "medium": 0.884232,
+        "low": 0.637846
+      },
+      "testRecall": {
+        "high": 0.3224,
+        "medium": 0.6224,
+        "low": 0.8083
+      },
+      "testFprTranco1001To200000": {
+        "high": 0.0011,
+        "medium": 0.0048,
+        "low": 0.0226
+      },
+      "fprTwLongTailTest": {
+        "high": 0.0043,
+        "medium": 0.03,
+        "low": 0.0515
+      },
+      "fprTrancoTop1000": {
+        "high": 0.0,
+        "medium": 0.0021,
+        "low": 0.0158
+      },
+      "fprTwSites": {
+        "high": 0.0,
+        "medium": 0.0083,
+        "low": 0.062
+      }
+    },
+    "withoutTaiwanLongTail": {
+      "thresholds": {
+        "high": 0.973546,
+        "medium": 0.888372,
+        "low": 0.646027
+      },
+      "testRecall": {
+        "high": 0.3203,
+        "medium": 0.6145,
+        "low": 0.8059
+      },
+      "testFprTranco1001To200000": {
+        "high": 0.001,
+        "medium": 0.0049,
+        "low": 0.0224
+      },
+      "fprTwLongTailTest": {
+        "high": 0.03,
+        "medium": 0.0858,
+        "low": 0.309
+      },
+      "fprTrancoTop1000": {
+        "high": 0.0,
+        "medium": 0.0011,
+        "low": 0.0158
+      },
+      "fprTwSites": {
+        "high": 0.0186,
+        "medium": 0.093,
+        "low": 0.2128
+      }
+    }
+  },
+  "validation": {
+    "positives": {
+      "n": 10142,
+      "count": {
+        "high": 3082,
+        "medium": 6236,
+        "low": 8092
+      },
+      "rate": {
+        "high": 0.3039,
+        "medium": 0.6149,
+        "low": 0.7979
+      },
+      "ci95": {
+        "high": [
+          0.295,
+          0.3129
+        ],
+        "medium": [
+          0.6054,
+          0.6243
+        ],
+        "low": [
+          0.7899,
+          0.8056
+        ]
+      }
+    },
+    "negatives": {
+      "n": 19966,
+      "count": {
+        "high": 19,
+        "medium": 99,
+        "low": 399
+      },
+      "rate": {
+        "high": 0.001,
+        "medium": 0.005,
+        "low": 0.02
+      },
+      "ci95": {
+        "high": [
+          0.0006,
+          0.0015
+        ],
+        "medium": [
+          0.0041,
+          0.006
+        ],
+        "low": [
+          0.0181,
+          0.022
+        ]
+      }
+    }
+  },
+  "test": {
+    "positives": {
+      "n": 20417,
+      "count": {
+        "high": 6583,
+        "medium": 12707,
+        "low": 16504
+      },
+      "rate": {
+        "high": 0.3224,
+        "medium": 0.6224,
+        "low": 0.8083
+      },
+      "ci95": {
+        "high": [
+          0.3161,
+          0.3289
+        ],
+        "medium": [
+          0.6157,
+          0.629
+        ],
+        "low": [
+          0.8029,
+          0.8137
+        ]
+      }
+    },
+    "negatives": {
+      "n": 20215,
+      "count": {
+        "high": 22,
+        "medium": 103,
+        "low": 464
+      },
+      "rate": {
+        "high": 0.0011,
+        "medium": 0.0051,
+        "low": 0.023
+      },
+      "ci95": {
+        "high": [
+          0.0007,
+          0.0016
+        ],
+        "medium": [
+          0.0042,
+          0.0062
+        ],
+        "low": [
+          0.021,
+          0.0251
+        ]
+      }
+    },
+    "rocAuc": 0.9741,
+    "averagePrecision": 0.9757,
+    "byCategory": {
+      "資訊服務": {
+        "n": 9719,
+        "count": {
+          "high": 3061,
+          "medium": 6598,
+          "low": 8486
+        },
+        "rate": {
+          "high": 0.315,
+          "medium": 0.6789,
+          "low": 0.8731
+        },
+        "ci95": {
+          "high": [
+            0.3058,
+            0.3243
+          ],
+          "medium": [
+            0.6695,
+            0.6881
+          ],
+          "low": [
+            0.8664,
+            0.8796
+          ]
+        }
+      },
+      "金融保險": {
+        "n": 8176,
+        "count": {
+          "high": 2695,
+          "medium": 4549,
+          "low": 6000
+        },
+        "rate": {
+          "high": 0.3296,
+          "medium": 0.5564,
+          "low": 0.7339
+        },
+        "ci95": {
+          "high": [
+            0.3195,
+            0.3399
+          ],
+          "medium": [
+            0.5456,
+            0.5671
+          ],
+          "low": [
+            0.7242,
+            0.7433
+          ]
+        }
+      },
+      "電子商務": {
+        "n": 1944,
+        "count": {
+          "high": 639,
+          "medium": 1262,
+          "low": 1630
+        },
+        "rate": {
+          "high": 0.3287,
+          "medium": 0.6492,
+          "low": 0.8385
+        },
+        "ci95": {
+          "high": [
+            0.3082,
+            0.3499
+          ],
+          "medium": [
+            0.6277,
+            0.6701
+          ],
+          "low": [
+            0.8215,
+            0.8542
+          ]
+        }
+      },
+      "釣魚網站": {
+        "n": 305,
+        "count": {
+          "high": 83,
+          "medium": 140,
+          "low": 182
+        },
+        "rate": {
+          "high": 0.2721,
+          "medium": 0.459,
+          "low": 0.5967
+        },
+        "ci95": {
+          "high": [
+            0.2252,
+            0.3247
+          ],
+          "medium": [
+            0.4039,
+            0.5151
+          ],
+          "low": [
+            0.5408,
+            0.6502
+          ]
+        }
+      },
+      "醫療保健": {
+        "n": 79,
+        "count": {
+          "high": 23,
+          "medium": 45,
+          "low": 57
+        },
+        "rate": {
+          "high": 0.2911,
+          "medium": 0.5696,
+          "low": 0.7215
+        },
+        "ci95": {
+          "high": [
+            0.2025,
+            0.3991
+          ],
+          "medium": [
+            0.4597,
+            0.6731
+          ],
+          "low": [
+            0.6142,
+            0.8083
+          ]
+        }
+      },
+      "運輸倉儲": {
+        "n": 68,
+        "count": {
+          "high": 43,
+          "medium": 51,
+          "low": 62
+        },
+        "rate": {
+          "high": 0.6324,
+          "medium": 0.75,
+          "low": 0.9118
+        },
+        "ci95": {
+          "high": [
+            0.5136,
+            0.737
+          ],
+          "medium": [
+            0.6356,
+            0.8376
+          ],
+          "low": [
+            0.8206,
+            0.9589
+          ]
+        }
+      },
+      "電商詐騙（僅數位產業署清單）": {
+        "n": 32,
+        "count": {
+          "high": 10,
+          "medium": 19,
+          "low": 23
+        },
+        "rate": {
+          "high": 0.3125,
+          "medium": 0.5938,
+          "low": 0.7188
+        },
+        "ci95": {
+          "high": [
+            0.1795,
+            0.4857
+          ],
+          "medium": [
+            0.4226,
+            0.7448
+          ],
+          "low": [
+            0.5463,
+            0.8444
+          ]
+        }
+      },
+      "政府機構與國營事業": {
+        "n": 31,
+        "count": {
+          "high": 17,
+          "medium": 18,
+          "low": 22
+        },
+        "rate": {
+          "high": 0.5484,
+          "medium": 0.5806,
+          "low": 0.7097
+        },
+        "ci95": {
+          "high": [
+            0.3777,
+            0.7084
+          ],
+          "medium": [
+            0.4077,
+            0.7358
+          ],
+          "low": [
+            0.5341,
+            0.839
+          ]
+        }
+      },
+      "抽獎博弈": {
+        "n": 28,
+        "count": {
+          "high": 2,
+          "medium": 8,
+          "low": 14
+        },
+        "rate": {
+          "high": 0.0714,
+          "medium": 0.2857,
+          "low": 0.5
+        },
+        "ci95": {
+          "high": [
+            0.0198,
+            0.2265
+          ],
+          "medium": [
+            0.1525,
+            0.4706
+          ],
+          "low": [
+            0.3263,
+            0.6737
+          ]
+        }
+      },
+      "電信業": {
+        "n": 9,
+        "count": {
+          "high": 2,
+          "medium": 4,
+          "low": 8
+        },
+        "rate": {
+          "high": 0.2222,
+          "medium": 0.4444,
+          "low": 0.8889
+        },
+        "ci95": {
+          "high": [
+            0.0632,
+            0.5474
+          ],
+          "medium": [
+            0.1888,
+            0.7333
+          ],
+          "low": [
+            0.565,
+            0.9801
+          ]
+        }
+      },
+      "虛擬通貨": {
+        "n": 8,
+        "count": {
+          "high": 1,
+          "medium": 1,
+          "low": 6
+        },
+        "rate": {
+          "high": 0.125,
+          "medium": 0.125,
+          "low": 0.75
+        },
+        "ci95": {
+          "high": [
+            0.0224,
+            0.4709
+          ],
+          "medium": [
+            0.0224,
+            0.4709
+          ],
+          "low": [
+            0.4093,
+            0.9285
+          ]
+        }
+      },
+      "賣場商品": {
+        "n": 8,
+        "count": {
+          "high": 6,
+          "medium": 7,
+          "low": 8
+        },
+        "rate": {
+          "high": 0.75,
+          "medium": 0.875,
+          "low": 1.0
+        },
+        "ci95": {
+          "high": [
+            0.4093,
+            0.9285
+          ],
+          "medium": [
+            0.5291,
+            0.9776
+          ],
+          "low": [
+            0.6756,
+            1.0
+          ]
+        }
+      },
+      "不詳": {
+        "n": 2,
+        "count": {
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 0.0,
+          "low": 0.5
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.6576
+          ],
+          "medium": [
+            0.0,
+            0.6576
+          ],
+          "low": [
+            0.0945,
+            0.9055
+          ]
+        }
+      },
+      "外匯": {
+        "n": 2,
+        "count": {
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 0.0,
+          "low": 0.0
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.6576
+          ],
+          "medium": [
+            0.0,
+            0.6576
+          ],
+          "low": [
+            0.0,
+            0.6576
+          ]
+        }
+      },
+      "股票": {
+        "n": 2,
+        "count": {
+          "high": 0,
+          "medium": 2,
+          "low": 2
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 1.0,
+          "low": 1.0
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.6576
+          ],
+          "medium": [
+            0.3424,
+            1.0
+          ],
+          "low": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "醫療保險": {
+        "n": 2,
+        "count": {
+          "high": 1,
+          "medium": 2,
+          "low": 2
+        },
+        "rate": {
+          "high": 0.5,
+          "medium": 1.0,
+          "low": 1.0
+        },
+        "ci95": {
+          "high": [
+            0.0945,
+            0.9055
+          ],
+          "medium": [
+            0.3424,
+            1.0
+          ],
+          "low": [
+            0.3424,
+            1.0
+          ]
+        }
+      },
+      "基金會": {
+        "n": 1,
+        "count": {
+          "high": 0,
+          "medium": 1,
+          "low": 1
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 1.0,
+          "low": 1.0
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.7935
+          ],
+          "medium": [
+            0.2065,
+            1.0
+          ],
+          "low": [
+            0.2065,
+            1.0
+          ]
+        }
+      },
+      "期貨": {
+        "n": 1,
+        "count": {
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 0.0,
+          "low": 0.0
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.7935
+          ],
+          "medium": [
+            0.0,
+            0.7935
+          ],
+          "low": [
+            0.0,
+            0.7935
+          ]
+        }
+      }
+    },
+    "bySource": {
+      "165_dns_suspended": {
+        "n": 20385,
+        "count": {
+          "high": 6573,
+          "medium": 12688,
+          "low": 16481
+        },
+        "rate": {
+          "high": 0.3224,
+          "medium": 0.6224,
+          "low": 0.8085
+        },
+        "ci95": {
+          "high": [
+            0.3161,
+            0.3289
+          ],
+          "medium": [
+            0.6157,
+            0.629
+          ],
+          "low": [
+            0.803,
+            0.8138
+          ]
+        }
+      },
+      "moda_fraud_urls": {
+        "n": 105,
+        "count": {
+          "high": 69,
+          "medium": 85,
+          "low": 92
+        },
+        "rate": {
+          "high": 0.6571,
+          "medium": 0.8095,
+          "low": 0.8762
+        },
+        "ci95": {
+          "high": [
+            0.5623,
+            0.7409
+          ],
+          "medium": [
+            0.724,
+            0.8732
+          ],
+          "low": [
+            0.7996,
+            0.9262
+          ]
+        }
+      }
+    },
+    "byMonth": {
+      "2026-09": {
+        "n": 6899,
+        "count": {
+          "high": 2051,
+          "medium": 4237,
+          "low": 5559
+        },
+        "rate": {
+          "high": 0.2973,
+          "medium": 0.6141,
+          "low": 0.8058
+        },
+        "ci95": {
+          "high": [
+            0.2866,
+            0.3082
+          ],
+          "medium": [
+            0.6026,
+            0.6256
+          ],
+          "low": [
+            0.7963,
+            0.8149
+          ]
+        }
+      },
+      "2026-10": {
+        "n": 7386,
+        "count": {
+          "high": 2373,
+          "medium": 4684,
+          "low": 6052
+        },
+        "rate": {
+          "high": 0.3213,
+          "medium": 0.6342,
+          "low": 0.8194
+        },
+        "ci95": {
+          "high": [
+            0.3107,
+            0.332
+          ],
+          "medium": [
+            0.6231,
+            0.6451
+          ],
+          "low": [
+            0.8104,
+            0.828
+          ]
+        }
+      },
+      "2026-11": {
+        "n": 6132,
+        "count": {
+          "high": 2159,
+          "medium": 3786,
+          "low": 4893
+        },
+        "rate": {
+          "high": 0.3521,
+          "medium": 0.6174,
+          "low": 0.7979
+        },
+        "ci95": {
+          "high": [
+            0.3402,
+            0.3641
+          ],
+          "medium": [
+            0.6052,
+            0.6295
+          ],
+          "low": [
+            0.7877,
+            0.8078
+          ]
+        }
+      }
+    }
+  },
+  "benign": {
+    "tranco_top1000": {
+      "n": 950,
+      "count": {
+        "high": 0,
+        "medium": 2,
+        "low": 15
+      },
+      "rate": {
+        "high": 0.0,
+        "medium": 0.0021,
+        "low": 0.0158
+      },
+      "ci95": {
+        "high": [
+          0.0,
+          0.004
+        ],
+        "medium": [
+          0.0006,
+          0.0076
+        ],
+        "low": [
+          0.0096,
+          0.0259
+        ]
+      }
+    },
+    "tw_sites": {
+      "n": 484,
+      "count": {
+        "high": 0,
+        "medium": 4,
+        "low": 30
+      },
+      "rate": {
+        "high": 0.0,
+        "medium": 0.0083,
+        "low": 0.062
+      },
+      "ci95": {
+        "high": [
+          0.0,
+          0.0079
+        ],
+        "medium": [
+          0.0032,
+          0.0211
+        ],
+        "low": [
+          0.0438,
+          0.0871
+        ]
+      }
+    },
+    "tw_sites_by_source": {
+      "fsc_financial_institutions": {
+        "n": 124,
+        "count": {
+          "high": 0,
+          "medium": 1,
+          "low": 9
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 0.0081,
+          "low": 0.0726
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.03
+          ],
+          "medium": [
+            0.0014,
+            0.0443
+          ],
+          "low": [
+            0.0387,
+            0.1322
+          ]
+        }
+      },
+      "gov_tw_agencies": {
+        "n": 87,
+        "count": {
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 0.0,
+          "low": 0.0
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.0423
+          ],
+          "medium": [
+            0.0,
+            0.0423
+          ],
+          "low": [
+            0.0,
+            0.0423
+          ]
+        }
+      },
+      "tranco": {
+        "n": 300,
+        "count": {
+          "high": 0,
+          "medium": 3,
+          "low": 21
+        },
+        "rate": {
+          "high": 0.0,
+          "medium": 0.01,
+          "low": 0.07
+        },
+        "ci95": {
+          "high": [
+            0.0,
+            0.0126
+          ],
+          "medium": [
+            0.0034,
+            0.029
+          ],
+          "low": [
+            0.0462,
+            0.1046
+          ]
+        }
+      }
+    },
+    "tw_long_tail_test": {
+      "n": 233,
+      "count": {
+        "high": 1,
+        "medium": 7,
+        "low": 12
+      },
+      "rate": {
+        "high": 0.0043,
+        "medium": 0.03,
+        "low": 0.0515
+      },
+      "ci95": {
+        "high": [
+          0.0008,
+          0.0239
+        ],
+        "medium": [
+          0.0146,
+          0.0607
+        ],
+        "low": [
+          0.0297,
+          0.0878
+        ]
+      }
+    }
+  },
+  "benignAboveLowThreshold": [
+    {
+      "set": "tw_sites",
+      "domain": "etmall.com.tw",
+      "source": "tranco",
+      "p": 0.97278,
+      "level": "medium",
+      "topFeatures": [
+        "mall",
+        "etmal",
+        "et"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "twfhc.com.tw",
+      "source": "fsc_financial_institutions",
+      "p": 0.949637,
+      "level": "medium",
+      "topFeatures": [
+        "tw",
+        "twf",
+        "wfh"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "kwai-pro.com",
+      "source": "tranco",
+      "p": 0.920028,
+      "level": "medium",
+      "topFeatures": [
+        "pro",
+        "-pro",
+        "kwai"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "focustaiwan.tw",
+      "source": "tranco",
+      "p": 0.900896,
+      "level": "medium",
+      "topFeatures": [
+        "iwan",
+        "stai",
+        "tai"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "momoshop.com.tw",
+      "source": "tranco",
+      "p": 0.894308,
+      "level": "medium",
+      "topFeatures": [
+        "shop",
+        "momo",
+        "hop"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "fbsbx.com",
+      "source": "tranco",
+      "p": 0.884436,
+      "level": "medium",
+      "topFeatures": [
+        "fb",
+        "bx",
+        "fbs"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "shopee.tw",
+      "source": "tranco",
+      "p": 0.874936,
+      "level": "low",
+      "topFeatures": [
+        "shop",
+        "hop",
+        "pee"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "tw.jcb",
+      "source": "fsc_financial_institutions",
+      "p": 0.871829,
+      "level": "low",
+      "topFeatures": [
+        "tw"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "twse.com.tw",
+      "source": "tranco",
+      "p": 0.869259,
+      "level": "low",
+      "topFeatures": [
+        "tw",
+        "tws",
+        "wse"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "cmoney.tw",
+      "source": "tranco",
+      "p": 0.866866,
+      "level": "low",
+      "topFeatures": [
+        "cm",
+        "mone",
+        "oney"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "tiktokv.com",
+      "source": "tranco",
+      "p": 0.862442,
+      "level": "low",
+      "topFeatures": [
+        "tik",
+        "kv",
+        "tok"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "ixdzs.tw",
+      "source": "tranco",
+      "p": 0.85731,
+      "level": "low",
+      "topFeatures": [
+        "zs"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "iopenmall.tw",
+      "source": "tranco",
+      "p": 0.851994,
+      "level": "low",
+      "topFeatures": [
+        "mall",
+        "io",
+        "iop"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "yuantabank.com.tw",
+      "source": "fsc_financial_institutions",
+      "p": 0.848929,
+      "level": "low",
+      "topFeatures": [
+        "bank",
+        "abank",
+        "uant"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "twnic.tw",
+      "source": "tranco",
+      "p": 0.842749,
+      "level": "low",
+      "topFeatures": [
+        "tw",
+        "twn"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "mtgglobals.com",
+      "source": "tranco",
+      "p": 0.794199,
+      "level": "low",
+      "topFeatures": [
+        "bals",
+        "mt",
+        "obal"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "taobao.com",
+      "source": "tranco",
+      "p": 0.782488,
+      "level": "low",
+      "topFeatures": [
+        "tao",
+        "taoba",
+        "taob"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "costco.com",
+      "source": "tranco",
+      "p": 0.782215,
+      "level": "low",
+      "topFeatures": [
+        "costc",
+        "ostco",
+        "ostc"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "may-god.com",
+      "source": "fsc_financial_institutions",
+      "p": 0.764394,
+      "level": "low",
+      "topFeatures": [
+        "ay-",
+        "-go",
+        "may"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "bestbuy.com",
+      "source": "tranco",
+      "p": 0.763854,
+      "level": "low",
+      "topFeatures": [
+        "buy",
+        "bestb",
+        "estb"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "tiktok.com",
+      "source": "tranco",
+      "p": 0.755548,
+      "level": "low",
+      "topFeatures": [
+        "tik",
+        "tok",
+        "tikt"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "costco.com.tw",
+      "source": "tranco",
+      "p": 0.754512,
+      "level": "low",
+      "topFeatures": [
+        "costc",
+        "ostco",
+        "ostc"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "alicesw.tw",
+      "source": "tranco",
+      "p": 0.742963,
+      "level": "low",
+      "topFeatures": [
+        "sw",
+        "esw"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "tcfhc.com.tw",
+      "source": "fsc_financial_institutions",
+      "p": 0.736261,
+      "level": "low",
+      "topFeatures": [
+        "tc",
+        "tcf"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "rakuten-bank.com.tw",
+      "source": "fsc_financial_institutions",
+      "p": 0.734666,
+      "level": "low",
+      "topFeatures": [
+        "bank",
+        "uten",
+        "akut"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "poedb.tw",
+      "source": "tranco",
+      "p": 0.728935,
+      "level": "low",
+      "topFeatures": [
+        "poe",
+        "poed"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "xclub.tw",
+      "source": "tranco",
+      "p": 0.726537,
+      "level": "low",
+      "topFeatures": [
+        "xcl",
+        "xc"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "pchome.com.tw",
+      "source": "tranco",
+      "p": 0.725343,
+      "level": "low",
+      "topFeatures": [
+        "pchom",
+        "pcho",
+        "chome"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "yuanta.com",
+      "source": "fsc_financial_institutions",
+      "p": 0.723287,
+      "level": "low",
+      "topFeatures": [
+        "uant",
+        "yua",
+        "yu"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "aliexpress.com",
+      "source": "tranco",
+      "p": 0.715006,
+      "level": "low",
+      "topFeatures": [
+        "liex",
+        "iex",
+        "aliex"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "amemv.com",
+      "source": "tranco",
+      "p": 0.712964,
+      "level": "low",
+      "topFeatures": [
+        "ame",
+        "mem",
+        "amem"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "mogujie.com",
+      "source": "tranco",
+      "p": 0.708358,
+      "level": "low",
+      "topFeatures": [
+        "jie",
+        "mogu"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "coupang.com",
+      "source": "tranco",
+      "p": 0.708152,
+      "level": "low",
+      "topFeatures": [
+        "pang",
+        "coup"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "pcdvd.com.tw",
+      "source": "tranco",
+      "p": 0.706806,
+      "level": "low",
+      "topFeatures": [
+        "vd",
+        "cdv"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "yuanta.com.tw",
+      "source": "tranco",
+      "p": 0.691048,
+      "level": "low",
+      "topFeatures": [
+        "uant",
+        "yua",
+        "yu"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "shopifysvc.com",
+      "source": "tranco",
+      "p": 0.684326,
+      "level": "low",
+      "topFeatures": [
+        "shop",
+        "hop",
+        "vc"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "tcbbank.com.tw",
+      "source": "fsc_financial_institutions",
+      "p": 0.683959,
+      "level": "low",
+      "topFeatures": [
+        "tcb",
+        "bank"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "walmart.com",
+      "source": "tranco",
+      "p": 0.682313,
+      "level": "low",
+      "topFeatures": [
+        "mart",
+        "walma",
+        "walm"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "hwataibank.com.tw",
+      "source": "fsc_financial_institutions",
+      "p": 0.681511,
+      "level": "low",
+      "topFeatures": [
+        "bank",
+        "aiba",
+        "aiban"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "gimyai.tw",
+      "source": "tranco",
+      "p": 0.675403,
+      "level": "low",
+      "topFeatures": [
+        "yai",
+        "imy"
+      ]
+    },
+    {
+      "set": "tranco_top1000",
+      "domain": "rakuten.com",
+      "source": "tranco",
+      "p": 0.664725,
+      "level": "low",
+      "topFeatures": [
+        "uten",
+        "akut",
+        "rakut"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "twxs.com.tw",
+      "source": "tranco",
+      "p": 0.66361,
+      "level": "low",
+      "topFeatures": [
+        "tw",
+        "xs",
+        "twx"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "dcard.tw",
+      "source": "tranco",
+      "p": 0.662515,
+      "level": "low",
+      "topFeatures": [
+        "dca",
+        "dcar",
+        "dc"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "histock.tw",
+      "source": "tranco",
+      "p": 0.645776,
+      "level": "low",
+      "topFeatures": [
+        "stoc",
+        "toc",
+        "stock"
+      ]
+    },
+    {
+      "set": "tw_sites",
+      "domain": "wfxs.tw",
+      "source": "tranco",
+      "p": 0.64029,
+      "level": "low",
+      "topFeatures": [
+        "xs",
+        "fxs"
+      ]
+    }
+  ],
+  "globalPhishing": {
+    "openphish": {
+      "n": 275,
+      "count": {
+        "high": 3,
+        "medium": 9,
+        "low": 33
+      },
+      "rate": {
+        "high": 0.0109,
+        "medium": 0.0327,
+        "low": 0.12
+      },
+      "ci95": {
+        "high": [
+          0.0037,
+          0.0316
+        ],
+        "medium": [
+          0.0173,
+          0.061
+        ],
+        "low": [
+          0.0867,
+          0.1637
+        ]
+      },
+      "excluded": 5
+    },
+    "phishtank": {
+      "n": 11707,
+      "count": {
+        "high": 106,
+        "medium": 543,
+        "low": 1341
+      },
+      "rate": {
+        "high": 0.0091,
+        "medium": 0.0464,
+        "low": 0.1145
+      },
+      "ci95": {
+        "high": [
+          0.0075,
+          0.0109
+        ],
+        "medium": [
+          0.0427,
+          0.0503
+        ],
+        "low": [
+          0.1089,
+          0.1204
+        ]
+      },
+      "excluded": 527
+    }
+  }
+}

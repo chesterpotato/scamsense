@@ -1,0 +1,6 @@
+# Only requirements.txt and app/ belong in the image.
+*
+!requirements.txt
+!app/
+**/__pycache__
+**/*.py[cod]
