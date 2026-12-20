@@ -1,3 +1,4 @@
+import { normalize as normalizePassage, localSignals } from './taiwan.js';
 /**
  * Page layer (design spec §2.4, §3.2): judges the PageSignals extracted by the
  * content-script collector. The page is hostile input, so every signal is
@@ -112,6 +113,24 @@ function sanitizeInput(raw) {
   };
 }
 
+function capInputs(rawInputs, max) {
+  if (!Array.isArray(rawInputs)) return [];
+  const bounded = rawInputs.slice(0, max * 4).map(sanitizeInput);
+  if (bounded.length <= max) return bounded;
+  // EXT-16: drop excess hidden inputs before visible/non-hidden controls when over the cap.
+  let excess = bounded.length - max;
+  const kept = [];
+  for (const item of bounded) {
+    if (excess > 0 && item.type === 'hidden') {
+      excess -= 1;
+      continue;
+    }
+    kept.push(item);
+    if (kept.length >= max) break;
+  }
+  return kept;
+}
+
 /** Coerces untrusted PageSignals into a clean structure (unknown/wrong-typed parts become empty). */
 function sanitizeSignals(raw) {
   const signals = objectOf(raw);
@@ -131,7 +150,7 @@ function sanitizeSignals(raw) {
     logos: listOf(signals.logos, LIMITS.logos).map((l) => str(l, LIMITS.logo)),
     text: str(signals.text, LIMITS.text),
     forms: listOf(signals.forms, LIMITS.forms).map((f) => ({ action: str(objectOf(f).action, LIMITS.url) })),
-    inputs: listOf(signals.inputs, LIMITS.inputs).map(sanitizeInput),
+    inputs: capInputs(signals.inputs, LIMITS.inputs),
     links: {
       total,
       nullCount: Math.min(countOf(links.nullCount), total),
@@ -200,6 +219,7 @@ function prepareTexts(signals) {
       logo: joinPairs(signals.logos.map(textPair)),
       text,
     },
+    visible: joinPairs([title, ...headings, text]),
     all: joinPairs([title, ...og, textPair(signals.description), ...headings, text]),
   };
 }
@@ -328,6 +348,7 @@ export function analyzePage(hostInfo, signals, ctx = {}) {
   // Brand claims and mentions (only on sites that are not official for any brand).
   const brandHits = new Map(); // brand id -> Set of zones
   const claimed = [];
+  let activeClaims = [];
   const mentioned = [];
   if (officialBrand === null) {
     for (const zone of ZONES) {
@@ -352,9 +373,15 @@ export function analyzePage(hostInfo, signals, ctx = {}) {
     const identityRank = (entry) => entry.zones.filter((zone) => zone !== 'text').length;
     claimed.sort((a, b) => identityRank(b) - identityRank(a) || IDENTITY_ZONES.indexOf(a.zones[0]) - IDENTITY_ZONES.indexOf(b.zones[0]));
 
-    if (claimed.length > 0 && claimed.length <= page.maxClaimedBrands) {
-      const { brand, zones } = claimed[0];
-      const evidence = { brandId: brand.id, brandName: brand.name, zones, otherBrandIds: claimed.slice(1).map((c) => c.brand.id) };
+    // EXT-18: extra brands stuffed only into invisible <meta> (og) must not silence a visible brand claim.
+    const visibleClaimed = claimed.filter((entry) => entry.zones.some((zone) => zone !== 'og' && zone !== 'text'));
+    activeClaims = claimed.length <= page.maxClaimedBrands
+      ? claimed
+      : (visibleClaimed.length > 0 && visibleClaimed.length <= page.maxClaimedBrands ? visibleClaimed : []);
+
+    if (activeClaims.length > 0) {
+      const { brand, zones } = activeClaims[0];
+      const evidence = { brandId: brand.id, brandName: brand.name, zones, otherBrandIds: activeClaims.slice(1).map((c) => c.brand.id) };
       if (hasSensitive) {
         add('brand_impersonation_form', rules.brand_impersonation_form, { brand: brand.name, fields: sensitiveFields }, { ...evidence, fields: sensitiveFields });
       } else {
@@ -408,8 +435,9 @@ export function analyzePage(hostInfo, signals, ctx = {}) {
     add('insecure_sensitive_form', rules.insecure_sensitive_form, { fields: sensitiveFields }, { fields: sensitiveFields });
   }
 
-  // Scam vocabulary.
+  // Scam vocabulary (checked across all text; EXT-18 / SS-EVA-04: awareness discount counts visible text only).
   const lex = matchLexicon(texts.all, lexicon);
+  const visibleAwareness = matchLexicon(texts.visible, lexicon).awareness;
   const phraseFindings = lex.hits
     .map((category) =>
       createFinding(
@@ -430,8 +458,11 @@ export function analyzePage(hostInfo, signals, ctx = {}) {
   findings.push(...capGroupPoints(phraseFindings, hasSensitive ? config.scoring.lexiconGroupCapWithSensitiveFields : config.scoring.lexiconGroupCap));
 
   const apps = CONTACT_APPS.filter((app) => s.links.contact[app] > 0);
-  const pushCategories = lex.hits.filter((c) => page.contactPushCategories.includes(c.id)).map((c) => c.id);
-  if (apps.length > 0 && pushCategories.length > 0) add('contact_push', rules.contact_push, { apps }, { apps, categories: pushCategories });
+  const pushHits = lex.hits.filter((c) => page.contactPushCategories.includes(c.id));
+  const pushCategories = pushHits.map((c) => c.id);
+  const pushPhraseCount = pushHits.reduce((sum, c) => sum + c.phrases.length, 0);
+  const minPushPhrases = page.contactPushMinPhrases ?? 1;
+  if (apps.length > 0 && pushPhraseCount >= minPushPhrases) add('contact_push', rules.contact_push, { apps }, { apps, categories: pushCategories });
   if (s.links.apk > 0 && lex.hits.length > 0) add('apk_download', rules.apk_download, {}, { apkLinks: s.links.apk, categories: lex.hits.map((c) => c.id) });
   const { total, nullCount } = s.links;
   if (total >= page.nullLinksMinTotal && nullCount / total >= page.nullLinksMinRatio && hasSensitive) {
@@ -441,8 +472,27 @@ export function analyzePage(hostInfo, signals, ctx = {}) {
   if (refreshDomain !== null && refreshDomain !== pageDomain) {
     add('meta_refresh_external', rules.meta_refresh_external, { target: refreshDomain }, { target: refreshDomain });
   }
-  if (lex.awareness.length >= page.awarenessMinTerms) {
-    add('awareness_context', rules.awareness_context, { examples: lex.awareness.slice(0, 3) }, { terms: lex.awareness.slice(0, page.maxPhrasesPerCategory) });
+  // Paired requests in short messages only. Never pool unrelated passages,
+  // and never add another 70 points on top of existing form/phrase findings.
+  if (!officialBrand && s.text.length <= 600 && visibleAwareness.length === 0 &&
+      !/防詐|防範詐騙|詐騙案例|反詐|識詐|提醒民眾/.test(s.title + ' ' + s.text)) {
+    const flags = { card: counts.card > 0, password: counts.password > 0, otp: counts.otp > 0,
+      brandMismatch: activeClaims.length === 1, link: false };
+    for (const part of s.text.split(/[。！？!?；;\n]/u)) {
+      if (!part || part.length > 180 || /切勿|請勿|不要|無須|不需|不必|不會要求|拒絕/.test(part)) continue;
+      let weight = 0, reason = '', scenario = '';
+      localSignals(normalizePassage(part), flags, (id, points, label) => {
+        weight += points;
+        if (!reason) { reason = label; scenario = id; }
+      });
+      if (weight < 70 && !(hasSensitive && ['parcelData','points','benefit','toll'].includes(scenario))) continue;
+      const gap = rules.taiwan_action.points - findings.reduce((n, f) => n + f.points, 0);
+      if (gap > 0) add('taiwan_action', { ...rules.taiwan_action, points: gap }, { reason }, { scenario });
+      break;
+    }
+  }
+  if (visibleAwareness.length >= page.awarenessMinTerms) {
+    add('awareness_context', rules.awareness_context, { examples: visibleAwareness.slice(0, 3) }, { terms: visibleAwareness.slice(0, page.maxPhrasesPerCategory) });
   }
 
   return {
@@ -452,7 +502,7 @@ export function analyzePage(hostInfo, signals, ctx = {}) {
       claimedBrands: claimed.map(({ brand, zones }) => ({ id: brand.id, name: brand.name, zones })),
       mentionedBrands: mentioned.map((brand) => ({ id: brand.id, name: brand.name })),
       lexicon: Object.fromEntries(lex.hits.map((c) => [c.id, c.phrases.slice(0, page.maxPhrasesPerCategory)])),
-      awarenessTerms: lex.awareness.length,
+      awarenessTerms: visibleAwareness.length,
     },
   };
 }

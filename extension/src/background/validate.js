@@ -3,6 +3,8 @@
  * (messages, storage, network responses).
  */
 
+import { isIPv4, isIPv6 } from '../core/domain.js';
+
 const DOMAIN_PATTERN = /^(?=.{1,253}$)(?:[a-z0-9-]{1,63}\.)+[a-z0-9-]{1,63}$/;
 
 /**
@@ -22,6 +24,17 @@ export function isPlainObject(value) {
  */
 export function isAsciiDomain(value) {
   return typeof value === 'string' && DOMAIN_PATTERN.test(value);
+}
+
+/**
+ * True for a domain key or canonical IP host key (`203.0.113.9` or `[2606:4700::1111]`).
+ * @param {unknown} value
+ * @returns {value is string}
+ */
+export function isHostKey(value) {
+  if (typeof value !== 'string') return false;
+  if (isAsciiDomain(value) || isIPv4(value)) return true;
+  return value.startsWith('[') && value.endsWith(']') && value === value.toLowerCase() && isIPv6(value);
 }
 
 /**

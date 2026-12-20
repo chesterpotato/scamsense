@@ -209,6 +209,21 @@ describe('collector: hostile and huge pages', () => {
     assertWithinLimits(signals);
   });
 
+  test('250 leading type=hidden inputs cannot crowd out password, card and OTP fields (EXT-16)', () => {
+    const hidden = Array.from({ length: 250 }, (_, i) => `<input type="hidden" name="h${i}" value="x">`).join('');
+    const dom = load(`<form action="/post">${hidden}
+      <label>網銀密碼<input type="password" name="pw"></label>
+      <label>信用卡號<input type="text" name="card_no" autocomplete="cc-number"></label>
+      <label>簡訊驗證碼<input type="text" name="otp" autocomplete="one-time-code"></label>
+    </form>`);
+    const signals = collect(dom);
+    assert.equal(signals.inputs.length, 200);
+    const names = new Set(signals.inputs.map((input) => input.name));
+    assert.ok(names.has('pw'));
+    assert.ok(names.has('card_no'));
+    assert.ok(names.has('otp'));
+  });
+
   test('extremely long attributes, titles and URLs are truncated', () => {
     const big = 'A'.repeat(1_000_000);
     const dom = load(`<title>${'T'.repeat(100_000)}</title><meta name="description" content="${big}">

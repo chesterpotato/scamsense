@@ -422,7 +422,7 @@ async function run(options) {
       await page.bringToFront();
       await page.click('#ss-leave');
       const after = await waitFor(() => (!driver.isWarningUrl(page.url()) && page.url() !== url ? page.url() : null), { what: '離開警告頁' });
-      expect(/^chrome:\/\/new/.test(after), `離開後的網址是 ${after}`);
+      expect(/^(?:about:blank|chrome:\/\/new)/.test(after), `離開後的網址是 ${after}`);
       return `離開後：${after}`;
     });
 
@@ -571,7 +571,7 @@ async function run(options) {
         await saveFrame(page, '03-reasons.png', '用繁體中文說明為什麼可疑', 3);
         await page.evaluate(() => window.scrollTo(0, 0));
         await page.click('#ss-leave');
-        await waitFor(() => /^chrome:\/\/new/.test(page.url()), { what: '新分頁' });
+        await waitFor(() => /^(?:about:blank|chrome:\/\/new)/.test(page.url()), { what: '離開頁' });
         await sleep(500);
         await saveFrame(page, '04-left.png', '按「離開此網站」，回到新分頁', 2);
         const checkout = await visit(sites.H, { page });

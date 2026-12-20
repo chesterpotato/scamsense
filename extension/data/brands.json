@@ -622,8 +622,9 @@
    "domains": [
     "hncb.com.tw"
    ],
-   "infraDomains": [
-    "hnfhc.com.tw"
+    "infraDomains": [
+    "hnfhc.com.tw",
+    "entrust.com.tw"
    ],
    "keywords": [
     "華南銀行",
@@ -667,7 +668,8 @@
    ],
    "infraDomains": [
     "megaholdings.com.tw",
-    "emega.com.tw"
+    "emega.com.tw",
+    "megasec.com.tw"
    ],
    "keywords": [
     "兆豐銀行",
@@ -2089,7 +2091,8 @@
     "media-amazon.com",
     "ssl-images-amazon.com",
     "images-amazon.com",
-    "amazon-adsystem.com"
+    "amazon-adsystem.com",
+    "amazontrust.com"
    ],
    "keywords": [
     "Amazon",
@@ -2684,6 +2687,9 @@
    "domains": [
     "fetnet.net",
     "fareastone.com.tw"
+   ],
+   "infraDomains": [
+    "seed.net.tw"
    ],
    "keywords": [
     "遠傳電信",

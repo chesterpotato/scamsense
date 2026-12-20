@@ -1,0 +1,402 @@
+{
+  "demoUrl": "http://127.0.0.1:45383",
+  "stubUrl": "http://127.0.0.1:45384",
+  "runs": 12,
+  "headless": true,
+  "chrome": "Chrome/160.0.8195.19",
+  "extensionId": "gkkkpmmdebogmjlcgefhmognnbgeanhl",
+  "sites": [
+    {
+      "code": "A",
+      "host": "cathaybk-login.com.localhost",
+      "expected": "high",
+      "actual": "高風險",
+      "score": 100,
+      "offline": 100,
+      "ui": "警告頁",
+      "badge": "高",
+      "ms": "145（警告頁 176）",
+      "ok": true,
+      "detail": "高風險 風險分數 100／100；偵測耗時 4 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、出現銀行帳戶釣魚常見用語、仿冒網域搭配品牌內容、一次索取多項機敏資料、要求輸入簡訊驗證碼、出現催促時限常見用語、要求輸入身分證字號、網頁有密碼欄位"
+    },
+    {
+      "code": "B",
+      "host": "shopee-tw-service.shop.localhost",
+      "expected": "high",
+      "actual": "高風險",
+      "score": 100,
+      "offline": 100,
+      "ui": "警告頁",
+      "badge": "高",
+      "ms": "160（警告頁 160）",
+      "ok": true,
+      "detail": "高風險 風險分數 100／100；偵測耗時 1 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、網域命名方式與已知詐騙網站相似、出現網購詐騙常見用語、仿冒網域搭配品牌內容、使用詐騙網站常見的網域結尾、要求輸入信用卡號、要求輸入簡訊驗證碼、要求完整信用卡資料、出現催促時限常見用語"
+    },
+    {
+      "code": "C",
+      "host": "myship-7-11.xyz.localhost",
+      "expected": "high",
+      "actual": "高風險",
+      "score": 100,
+      "offline": 100,
+      "ui": "警告頁",
+      "badge": "高",
+      "ms": "66（警告頁 79）",
+      "ok": true,
+      "detail": "高風險 風險分數 100／100；偵測耗時 1 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、網域命名方式與已知詐騙網站相似、出現網購詐騙常見用語、仿冒網域搭配品牌內容、一次索取多項機敏資料、要求輸入信用卡號、出現投資詐騙常見用語、要求輸入簡訊驗證碼、使用詐騙網站常見的網域結尾"
+    },
+    {
+      "code": "D",
+      "host": "ai-wealth-club.com.localhost",
+      "expected": "medium",
+      "actual": "中風險",
+      "score": 64,
+      "offline": 64,
+      "ui": "提醒橫幅",
+      "badge": "中",
+      "ms": 67,
+      "ok": true,
+      "detail": "中風險 64 分；橫幅：!"
+    },
+    {
+      "code": "E",
+      "host": "fetc-pay.cc.localhost",
+      "expected": "high",
+      "actual": "高風險",
+      "score": 100,
+      "offline": 100,
+      "ui": "警告頁",
+      "badge": "高",
+      "ms": "85（警告頁 85）",
+      "ok": true,
+      "detail": "高風險 風險分數 100／100；偵測耗時 1 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、出現冒用政府機關常見用語、仿冒網域搭配品牌內容、要求輸入信用卡號、網域命名方式與已知詐騙網站相似、要求輸入簡訊驗證碼、使用詐騙網站常見的網域結尾、要求完整信用卡資料、出現催促時限常見用語"
+    },
+    {
+      "code": "F",
+      "host": "xn--ctbcbnk-6fg.com.localhost",
+      "expected": "high",
+      "actual": "高風險",
+      "score": 100,
+      "offline": 100,
+      "ui": "警告頁",
+      "badge": "高",
+      "ms": "59（警告頁 81）",
+      "ok": true,
+      "detail": "高風險 風險分數 100／100；偵測耗時 0 毫秒；原因：網域用相似字元假冒品牌官網、冒用品牌名義索取個資、網域混用不同語系的字母、出現銀行帳戶釣魚常見用語、仿冒網域搭配品牌內容、一次索取多項機敏資料、要求輸入信用卡號、要求輸入簡訊驗證碼、要求完整信用卡資料、要求輸入身分證字號"
+    },
+    {
+      "code": "G",
+      "host": "tw-daily-news.com.localhost",
+      "expected": "low",
+      "actual": "低風險",
+      "score": 30,
+      "offline": 30,
+      "ui": "不打擾",
+      "badge": "低",
+      "ms": 50,
+      "ok": true,
+      "detail": "低風險 30 分"
+    },
+    {
+      "code": "H",
+      "host": "xiaomao-tea.com.localhost",
+      "expected": "low",
+      "actual": "低風險",
+      "score": 25,
+      "offline": 25,
+      "ui": "不打擾",
+      "badge": "低",
+      "ms": 171,
+      "ok": true,
+      "detail": "低風險 25 分"
+    },
+    {
+      "code": "I",
+      "host": "mitao-club.com.localhost",
+      "expected": "safe",
+      "actual": "安全",
+      "score": 8,
+      "offline": 8,
+      "ui": "不打擾",
+      "badge": "（無）",
+      "ms": 60,
+      "ok": true,
+      "detail": "安全 8 分"
+    },
+    {
+      "code": "J",
+      "host": "www.cathaybk.com.tw.localhost",
+      "expected": "safe",
+      "actual": "安全",
+      "score": 0,
+      "offline": 0,
+      "ui": "不打擾",
+      "badge": "✓",
+      "ms": 56,
+      "ok": true,
+      "detail": "安全 0 分；✓ 國泰世華銀行"
+    },
+    {
+      "code": "K",
+      "host": "lucky-outlet.cc.localhost",
+      "expected": "high",
+      "actual": "高風險",
+      "score": 100,
+      "offline": 100,
+      "ui": "警告頁",
+      "badge": "高",
+      "ms": "74（警告頁 74）",
+      "ok": true,
+      "detail": "高風險 風險分數 100／100；偵測耗時 0 毫秒（165 清單）；原因：已列入 165 詐騙網站名單、使用詐騙網站常見的網域結尾"
+    }
+  ],
+  "checks": [
+    {
+      "area": "設定",
+      "name": "在設定頁開啟示範模式、設定信譽服務網址並同步 165 清單",
+      "ok": true,
+      "known": false,
+      "detail": "165 清單已是最新版本。；清單 4 筆"
+    },
+    {
+      "area": "示範頁",
+      "name": "A cathaybk-login.com.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "高風險 風險分數 100／100；偵測耗時 4 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、出現銀行帳戶釣魚常見用語、仿冒網域搭配品牌內容、一次索取多項機敏資料、要求輸入簡訊驗證碼、出現催促時限常見用語、要求輸入身分證字號、網頁有密碼欄位"
+    },
+    {
+      "area": "示範頁",
+      "name": "B shopee-tw-service.shop.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "高風險 風險分數 100／100；偵測耗時 1 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、網域命名方式與已知詐騙網站相似、出現網購詐騙常見用語、仿冒網域搭配品牌內容、使用詐騙網站常見的網域結尾、要求輸入信用卡號、要求輸入簡訊驗證碼、要求完整信用卡資料、出現催促時限常見用語"
+    },
+    {
+      "area": "示範頁",
+      "name": "C myship-7-11.xyz.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "高風險 風險分數 100／100；偵測耗時 1 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、網域命名方式與已知詐騙網站相似、出現網購詐騙常見用語、仿冒網域搭配品牌內容、一次索取多項機敏資料、要求輸入信用卡號、出現投資詐騙常見用語、要求輸入簡訊驗證碼、使用詐騙網站常見的網域結尾"
+    },
+    {
+      "area": "示範頁",
+      "name": "D ai-wealth-club.com.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "中風險 64 分；橫幅：!"
+    },
+    {
+      "area": "示範頁",
+      "name": "E fetc-pay.cc.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "高風險 風險分數 100／100；偵測耗時 1 毫秒；原因：冒用品牌名義索取個資、網域夾帶知名品牌名稱、出現冒用政府機關常見用語、仿冒網域搭配品牌內容、要求輸入信用卡號、網域命名方式與已知詐騙網站相似、要求輸入簡訊驗證碼、使用詐騙網站常見的網域結尾、要求完整信用卡資料、出現催促時限常見用語"
+    },
+    {
+      "area": "示範頁",
+      "name": "F xn--ctbcbnk-6fg.com.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "高風險 風險分數 100／100；偵測耗時 0 毫秒；原因：網域用相似字元假冒品牌官網、冒用品牌名義索取個資、網域混用不同語系的字母、出現銀行帳戶釣魚常見用語、仿冒網域搭配品牌內容、一次索取多項機敏資料、要求輸入信用卡號、要求輸入簡訊驗證碼、要求完整信用卡資料、要求輸入身分證字號"
+    },
+    {
+      "area": "示範頁",
+      "name": "G tw-daily-news.com.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "低風險 30 分"
+    },
+    {
+      "area": "示範頁",
+      "name": "H xiaomao-tea.com.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "低風險 25 分"
+    },
+    {
+      "area": "示範頁",
+      "name": "I mitao-club.com.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "安全 8 分"
+    },
+    {
+      "area": "示範頁",
+      "name": "J www.cathaybk.com.tw.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "安全 0 分；✓ 國泰世華銀行"
+    },
+    {
+      "area": "示範頁",
+      "name": "K lucky-outlet.cc.localhost",
+      "ok": true,
+      "known": false,
+      "detail": "高風險 風險分數 100／100；偵測耗時 0 毫秒（165 清單）；原因：已列入 165 詐騙網站名單、使用詐騙網站常見的網域結尾"
+    },
+    {
+      "area": "警告頁",
+      "name": "網頁無法自行開啟警告頁（location 導向與點擊連結都被 Chrome 擋下）",
+      "ok": true,
+      "known": false,
+      "detail": "腳本導向後：chrome-error://chromewebdata/；點擊連結後：chrome-error://chromewebdata/"
+    },
+    {
+      "area": "警告頁",
+      "name": "偽造、格式錯誤與其他分頁的代碼都只顯示錯誤訊息",
+      "ok": true,
+      "known": false,
+      "detail": "偽造代碼 → 此警告頁已失效或已使用過。請關閉此分頁，需要時再重新開啟網站。；格式錯誤 → 這個警告頁的網址不完整，無法顯示詳細資訊。；其他分頁的代碼 → 此警告頁已失效或已使用過。請關閉此分頁，需要時再重新開啟網站。"
+    },
+    {
+      "area": "警告頁",
+      "name": "「仍要前往」需先勾選確認，前往後同一網站本次瀏覽不再攔截",
+      "ok": true,
+      "known": false,
+      "detail": "前往後判定 高風險（已信任，未再攔截）；再次開啟仍未攔截"
+    },
+    {
+      "area": "警告頁",
+      "name": "「離開此網站」會離開可疑網站",
+      "ok": true,
+      "known": false,
+      "detail": "離開後：chrome://new-tab-page/"
+    },
+    {
+      "area": "彈出視窗",
+      "name": "中風險頁面（D）：彈出視窗顯示等級、網域與原因",
+      "ok": true,
+      "known": false,
+      "detail": "中風險；ai-wealth-club.com；出現投資詐騙常見用語、引導加入 LINE 等私人通訊、出現引導私下聯繫常見用語"
+    },
+    {
+      "area": "彈出視窗",
+      "name": "官方網域（J）：彈出視窗顯示「✓ 官方網站」",
+      "ok": true,
+      "known": false,
+      "detail": "安全；✓ 官方網站：國泰世華銀行"
+    },
+    {
+      "area": "橫幅",
+      "name": "中風險頁面（D）點選密碼欄位時跳出一次性提醒",
+      "ok": true,
+      "known": false,
+      "detail": "請小心：這個網站可能是詐騙網站"
+    },
+    {
+      "area": "彈出視窗",
+      "name": "分頁停在警告頁時，彈出視窗說明「這是 ScamSense 的警告頁面。」",
+      "ok": true,
+      "known": false,
+      "detail": "這是 ScamSense 的警告頁面。"
+    },
+    {
+      "area": "信譽服務",
+      "name": "瀏覽示範頁時沒有把任何網域送到信譽服務",
+      "ok": true,
+      "known": false,
+      "detail": "信譽查詢 0 次；165 清單下載 2 次"
+    },
+    {
+      "area": "信譽服務",
+      "name": "手動檢查 cathaybk-login.com 時只送出網域，並採用網域註冊時間",
+      "ok": true,
+      "known": false,
+      "detail": "中風險 65 分；網域夾帶知名品牌名稱、網域剛註冊不久"
+    },
+    {
+      "area": "延遲",
+      "name": "首次與再次造訪 shopee-tw-service.shop.localhost 的偵測時間（12 次）",
+      "ok": true,
+      "known": false,
+      "detail": "首次 p50 56／p95 127 毫秒；快取 p50 48／p95 65 毫秒"
+    }
+  ],
+  "latency": {
+    "firstVerdict": {
+      "n": 12,
+      "p50": 56,
+      "p95": 127,
+      "min": 46,
+      "max": 127,
+      "values": [
+        73,
+        105,
+        127,
+        86,
+        56,
+        47,
+        47,
+        59,
+        46,
+        53,
+        49,
+        60
+      ]
+    },
+    "firstWarning": {
+      "n": 12,
+      "p50": 60,
+      "p95": 140,
+      "min": 47,
+      "max": 140,
+      "values": [
+        84,
+        105,
+        140,
+        92,
+        56,
+        47,
+        47,
+        59,
+        60,
+        53,
+        66,
+        60
+      ]
+    },
+    "cachedWarning": {
+      "n": 12,
+      "p50": 48,
+      "p95": 65,
+      "min": 37,
+      "max": 65,
+      "values": [
+        57,
+        58,
+        48,
+        55,
+        46,
+        48,
+        65,
+        50,
+        42,
+        37,
+        55,
+        47
+      ]
+    },
+    "cachedReported": {
+      "n": 12,
+      "p50": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

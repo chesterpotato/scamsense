@@ -206,6 +206,7 @@ const TEMPLATES = {
   null_links: (p) =>
     template('大量連結沒有實際目的地', `網頁上 ${n(p.total)} 個連結中有 ${n(p.nullCount)} 個點了不會前往任何頁面，常見於草率複製的仿冒網站。`),
   meta_refresh_external: (p) => template('自動跳轉到其他網站', `網頁設定會自動跳轉到另一個網域「${s(p.target)}」。`),
+  taiwan_action: (p) => template('出現可疑的付款或索資要求', s(p.reason, 120) || '請先循官方管道確認付款或驗證要求。'),
   awareness_context: (p) =>
     template('疑似新聞或防詐宣導內容', `網頁出現${quoted(p.examples)}等新聞或防詐宣導用語，提到詐騙話術可能只是在說明案例，因此降低風險分數。`),
 

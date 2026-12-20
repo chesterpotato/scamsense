@@ -12,6 +12,7 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs';
+import { inflateSync, crc32 } from 'node:zlib';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { after, afterEach, describe, test } from 'node:test';
@@ -50,7 +51,7 @@ describe('manifest.json (spec §5.1)', () => {
   test('is Manifest V3 with the ScamSense identity in zh-TW', () => {
     assert.equal(manifest.manifest_version, 3);
     assert.equal(manifest.name, 'ScamSense 防詐偵測');
-    assert.equal(manifest.version, '1.0.0');
+    assert.equal(manifest.version, '1.1.0');
     assert.match(manifest.description, /[\u4e00-\u9fff]/);
     assert.ok(manifest.description.length <= 132, 'Chrome Web Store description limit');
     assert.deepEqual(manifest.background, { service_worker: 'src/background/service-worker.js', type: 'module' });
@@ -78,9 +79,20 @@ describe('manifest.json (spec §5.1)', () => {
     }
   });
 
-  test('content scripts: top frame of http(s) pages only, at document_idle', () => {
-    assert.equal(manifest.content_scripts.length, 1);
-    const [entry] = manifest.content_scripts;
+  test('only the field summary runs in subframes, links start early, page scan stays top-only', () => {
+    assert.equal(manifest.content_scripts.length, 3);
+    const [links, fields, entry] = manifest.content_scripts;
+    for (const spec of [links, fields]) {
+      assert.deepEqual(spec.matches, ['http://*/*', 'https://*/*']);
+      assert.equal(spec.world, undefined);
+    }
+    assert.equal(links.run_at, 'document_start');
+    assert.equal(links.all_frames, false);
+    assert.deepEqual(links.js, ['src/content/link-ui.js', 'src/content/links.js']);
+    assert.deepEqual(links.css, ['src/content/links.css']);
+    assert.deepEqual(fields.js, ['src/content/frame.js']);
+    assert.equal(fields.all_frames, true);
+    assert.equal(fields.run_at, 'document_idle');
     assert.deepEqual(entry.matches, ['http://*/*', 'https://*/*']);
     assert.deepEqual(entry.js, CONTENT_SCRIPTS);
     assert.equal(entry.run_at, 'document_idle');
@@ -113,10 +125,10 @@ describe('manifest.json (spec §5.1)', () => {
     }
   });
 
-  test('scripts/make_icons.py reproduces the committed icons byte for byte', (t) => {
+  test('scripts/make_icons.py reproduces the committed icon headers and every RGBA byte', (t) => {
     const out = mkdtempSync(path.join(tmpdir(), 'scamsense-icons-'));
     after(() => rmSync(out, { recursive: true, force: true }));
-    const run = spawnSync('python3', [path.join(ROOT, 'scripts', 'make_icons.py'), '--out', out], { encoding: 'utf8' });
+    const run = spawnSync(process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3'), [path.join(ROOT, 'scripts', 'make_icons.py'), '--out', out], { encoding: 'utf8' });
     if (run.error) {
       t.skip('python3 is not available');
       return;
@@ -124,7 +136,18 @@ describe('manifest.json (spec §5.1)', () => {
     assert.equal(run.status, 0, run.stderr);
     for (const file of Object.values(manifest.icons)) {
       const name = path.basename(file);
-      assert.ok(readFileSync(path.join(out, name)).equals(readFileSync(path.join(EXTENSION, file))), name);
+      const actual = readFileSync(path.join(out, name));
+      const expected = readFileSync(path.join(EXTENSION, file));
+      if (actual.equals(expected)) continue;
+      // Different zlib builds can emit different, lossless DEFLATE streams.
+      // The generator emits one IDAT. Compare all other bytes and the inflated rows.
+      const rows = png => {
+        const end = 41 + png.readUInt32BE(33);
+        assert.equal(png.toString('ascii', 37, 41), 'IDAT');
+        assert.equal(crc32(png.subarray(37, end)), png.readUInt32BE(end));
+        return Buffer.concat([png.subarray(0, 33), inflateSync(png.subarray(41, end)), png.subarray(end + 4)]);
+      };
+      assert.ok(rows(actual).equals(rows(expected)), name);
     }
   });
 });
@@ -194,7 +217,7 @@ describe('source hygiene (no injection sinks, no remote code, no secrets)', () =
   });
 
   test('content scripts are classic scripts and use the protocol literals', () => {
-    for (const file of CONTENT_SCRIPTS) {
+    for (const file of manifest.content_scripts.flatMap((s) => s.js)) {
       const code = readFileSync(path.join(EXTENSION, file), 'utf8');
       assert.equal(/^\s*(?:import|export)\b/m.test(code), false, `${file} must not be an ES module`);
       assert.match(code, /^\(\(\) => \{\n {2}'use strict';/m, `${file} is wrapped in a strict IIFE`);

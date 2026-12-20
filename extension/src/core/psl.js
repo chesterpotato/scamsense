@@ -170,3 +170,20 @@ export function getRegistrableDomain(host, rules) {
   const info = lookupHost(host, rules);
   return info === null ? null : info.registrableDomain;
 }
+
+/**
+ * True when `host` ends in an explicit TLD from the Public Suffix List (not the
+ * implicit "*" fallback) and has a registrable domain (not a bare suffix itself).
+ * @param {string} host
+ * @param {PslRules} rules
+ * @returns {boolean}
+ */
+export function hasKnownTld(host, rules) {
+  assertRules(rules);
+  const labels = toLabels(host);
+  if (labels === null || labels.length < 2) return false;
+  const tld = labels[labels.length - 1];
+  if (rules.root.children === null || !rules.root.children.has(tld)) return false;
+  const { suffixLength } = matchSuffix(labels, rules);
+  return labels.length > suffixLength;
+}

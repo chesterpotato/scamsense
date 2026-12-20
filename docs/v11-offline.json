@@ -1,0 +1,138 @@
+{
+  "version": "1.1.0",
+  "browser": "Chrome/160.0.8195.19",
+  "mode": "offline, balanced, bundled 165, no reputation backend",
+  "links": [
+    {
+      "id": "link-mvdisg",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-newebpay1",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-einvoice-ku",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-haoping",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-opayshub",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-newebpayglobal",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-ctbc-spoof",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-taishin-typo",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    },
+    {
+      "id": "link-cht-shortener",
+      "high": true,
+      "hover": true,
+      "stayed": true
+    }
+  ],
+  "pages": [
+    {
+      "id": "replay-ctbc",
+      "score": 94,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-taishin",
+      "score": 100,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-einvoice",
+      "score": 100,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-momo-invoice",
+      "score": 100,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-shopee-account",
+      "score": 100,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-cht-points",
+      "score": 75,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-post-parcel",
+      "score": 78,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-myship-seller",
+      "score": 100,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-post-iframe",
+      "score": 95,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    },
+    {
+      "id": "replay-myship-early",
+      "score": 98,
+      "level": "high",
+      "warning": true,
+      "source": "analysis"
+    }
+  ],
+  "observedTargetRequests": 0,
+  "demo": {
+    "confirmedNavigations": 1,
+    "postLoadWarning": true
+  }
+}

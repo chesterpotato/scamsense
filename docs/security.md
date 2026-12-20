@@ -35,6 +35,11 @@
 | EXT-04 | Subframe navigations are never checked: a blocked site loads normally inside a full-viewport iframe | 子框架導航也查 165 清單與高風險快取，命中時整個分頁顯示警告 |
 | EXT-05 | Hosts that are themselves public suffixes are skipped entirely (no URL or page analysis) | 本身是 PRIVATE 公共後綴的主機改為以完整主機名稱當作共用網站分析（`extension/src/core/domain.js`） |
 | EXT-06 | Collector treats visible content under a hidden-attribute or visibility:hidden ancestor as hidden, so the page scores safe | 同 SS-CORE-03（computed style）；`visibility:hidden` 祖先下的可見子元素仍可能被略過，列為已知限制 |
+| EXT-07 | IP-literal hosts share one verdict-cache key (null): one IP phishing page blocks every IP site, and proceeding loops | 純 IP 主機改以正規化 IP 字串作為快取與信任鍵值，互不干擾且「仍要前往」不再重導向迴圈（`background.js`、`validate.js`、`trust.js`） |
+| EXT-16 | 200 type=hidden inputs use up the input cap, so password, card and OTP fields are never seen | 超過 200 筆上限時優先淘汰 `type=hidden` 欄位，確保密碼、卡號與 OTP 欄位不會被隱藏欄位擠出（`collector.js`、`page-analyzer.js`） |
+| EXT-18 | Invisible <meta> content is scored as page text: extra brands in og:site_name disable the brand-impersonation rule, and anti-fraud words lower the score | `awareness_context`（-15 分）僅計算畫面可見標題與內文；僅藏於不可見 `og` 標籤的多餘品牌不再抵銷可見品牌冒用判定（`page-analyzer.js`） |
+| SS-CORE-04／EXT-12 | Privacy promise vs login pages: any non-brand page with a password field sends its domain to the backend | 單純密碼登入頁（本機 3 分）不再查詢後端，需本機 ≥ 15 分、索取卡號／OTP／身分證／帳號，或密碼頁同時有其他異常特徵（≥ 10 分）才查詢，並同步更新選項頁與文件隱私聲明（`engine.js`、`config.js`、`options.html`） |
+| BE-07 | PhishTank URLs can contain victim e-mail addresses and per-victim tokens | `.gitignore` 排除 `phishtank.csv`，且 `read_phishtank`／`read_openphish` 正規化時自動去除查詢參數／fragment 並遮罩路徑中的 email，由單元測試把關（`evaluation/lib/sources.py`、`data-integrity.test.mjs`） |
 
 另外修正端對端測試發現的介面問題：分頁停在警告頁時，彈出視窗現在正確顯示「這是 ScamSense 的警告頁面。」。
 
@@ -48,17 +53,13 @@
 | --- | --- | --- |
 | BE-03 | 中 | Shared caches plus the public `cached` flag let anyone check which domains other users visited; the local backend also accepts any Host header (DNS rebinding) |
 | BE-04 | 中 | No global budget for upstream lookups: one client can starve RDAP for a whole TLD and burn the Safe Browsing quota for all users |
-| SS-CORE-04 | 中 | Privacy promise broken: any non-brand page with a password, card, OTP, ID or bank field sends its domain to the backend, and from there to RDAP |
-| EXT-07 | 中 | IP-literal hosts share one verdict-cache key (null): one IP phishing page blocks every IP site, and proceeding loops |
 | EXT-08 | 中 | On multi-tenant hosts missing from the shared-host lists, the verdict cache, session trust and allowlist work per registrable domain |
 | BE-05 | 低 | No deadline for reading the request body: slow-body connections stay open indefinitely (slowloris against Docker or self-hosted deployments) |
 | BE-06 | 低 | The Docker image runs without brands.json, which silently shrinks the protected-domain list; with real 165 data it lists FamilyMart's official famiport.com.tw |
-| BE-07 | 低 | The committed PhishTank dataset republishes full phishing URLs containing about 120 email addresses and per-victim tokens |
 | BE-08 | 低 | Supply-chain hardening gaps outside the hashed backend lock |
 | EXT-09 | 低 | Page trust on shared hosts ignores the query string: one 仍要前往 on a Microsoft Form trusts every Microsoft Form |
 | EXT-10 | 低 | Backend tamper protection exempts every *.onrender.com app |
 | EXT-11 | 低 | A late verdict for the previous page overwrites the badge and popup state of the current page |
-| EXT-12 | 低 | The privacy notice says domains are sent only for suspicious sites, but every page with a password, card or OTP field is looked up |
 | EXT-13 | 低 | Any page can flood the user-study statistics by changing its URL periodically |
 | EXT-14 | 低 | The signal sanitizer iterates unbounded host maps before capping them, so a compromised renderer can stall the worker |
 | BE-E1 | 規避 | Safe Browsing only ever sees the registrable domain, so listings for specific subdomains never match |
@@ -75,15 +76,11 @@
 | SS-EVA-08 | 規避 | [impact medium] Look-alike coverage gaps for common Taiwanese scam domain shapes |
 | SS-EVA-09 | 規避 | [impact low] lookalikeStopWords silence a label under every TLD, and the list contains real typosquats |
 | EXT-15 | 規避 | A phishing form inside a shadow root is invisible to the collector (scores safe 0) |
-| EXT-16 | 規避 | 200 type=hidden inputs use up the input cap, so password, card and OTP fields are never seen |
 | EXT-17 | 規避 | A late-rendered phishing form escapes after three decoy sensitive inputs use up the resend budget |
-| EXT-18 | 規避 | Invisible <meta> content is scored as page text: extra brands in og:site_name disable the brand-impersonation rule, and anti-fraud words lower the score |
 | EXT-19 | 規避 | Filler text hidden by a stylesheet pushes the real content past the 20,000-character text cap |
 
 特別說明：
 
-- **BE-07**：版本庫內的 PhishTank 資料集含完整網址，其中部分帶有電子郵件地址；正式公開前建議只保留網域欄位或改為 git-ignore 並由 `npm run eval:fetch` 重新下載。
-- **SS-CORE-04／EXT-12**：含密碼、信用卡等敏感欄位的頁面即使分數低也會查詢後端（只送網域），與「只查詢可疑頁面」的說法不完全一致；隱私說明以此為準。
 - **EXT-10**：`*.onrender.com` 預先授權是為了部署方便；正式發布時應改為實際的後端主機名稱，並在 `render.yaml` 設定 `ALLOWED_ORIGINS` 為實際擴充功能 ID。
 
 ## 5. 回報問題

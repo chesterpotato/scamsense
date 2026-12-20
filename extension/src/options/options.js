@@ -105,6 +105,12 @@ async function syncNow() {
   await refreshStatus();
 }
 
+async function resetBlocklist() {
+  const response = await sendMessage(MSG.RESET_BLOCKLIST);
+  setStatus('op-backend-status', response.ok ? '已清除同步清單，目前使用內建 165 主機清單。' : errorText(response));
+  await refreshStatus();
+}
+
 async function removeAllowlisted(domain) {
   const response = await sendMessage(MSG.ALLOWLIST_REMOVE, { domain });
   if (response.error) {
@@ -180,6 +186,7 @@ async function main() {
   }
   byId('op-backend-form').addEventListener('submit', saveBackend);
   byId('op-sync').addEventListener('click', syncNow);
+  byId('op-reset-blocklist')?.addEventListener('click', resetBlocklist);
   byId('op-allowlist-form').addEventListener('submit', addAllowlisted);
   byId('op-export').addEventListener('click', exportStats);
   byId('op-clear-stats').addEventListener('click', clearStats);

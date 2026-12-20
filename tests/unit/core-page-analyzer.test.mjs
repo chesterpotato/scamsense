@@ -186,10 +186,17 @@ describe('page analyzer: brand rules', () => {
     assert.equal(find(result, 'brand_claim_unofficial'), undefined);
   });
 
-  test('more than two claimed brands is a portal, not an impersonation', () => {
+  test('more than two claimed brands is a portal, unless extras are only stuffed in invisible og meta (EXT-18)', () => {
     const result = page('https://promo-example.com/', build({ logos: ['國泰世華', '玉山銀行', '台新銀行'], ...loginForm }));
     assert.equal(result.facts.claimedBrands.length, 3);
     assert.equal(result.findings.some((f) => f.id.startsWith('brand_')), false);
+
+    const stuffed = page('https://promo-example.com/', build({
+      title: '國泰世華銀行 網路銀行',
+      meta: { ogSiteName: '玉山銀行 台新銀行 中國信託', ogTitle: '', applicationName: '', description: '', refresh: null },
+      ...loginForm,
+    }));
+    assert.equal(find(stuffed, 'brand_impersonation_form')?.evidence.brandId, 'cathaybk');
   });
 
   test('brand_mention_sensitive for brands only mentioned in the text', () => {
@@ -315,9 +322,10 @@ describe('page analyzer: form, link and lexicon rules', () => {
     assert.equal(find(result, 'scam_phrases_multi'), undefined);
   });
 
-  test('contact_push needs a chat link and investment/gambling/job vocabulary', () => {
+  test('contact_push needs a chat link and 2+ investment/gambling/job phrases', () => {
     const links = { total: 3, nullCount: 0, hosts: {}, contact: { line: 0, telegram: 2, whatsapp: 0 }, apk: 0 };
     assert.equal(points(page('https://example.com/', build({ links, text: '日領 輕鬆兼職' })), 'contact_push'), 15);
+    assert.equal(find(page('https://example.com/', build({ links, text: '財富自由' })), 'contact_push'), undefined);
     assert.equal(find(page('https://example.com/', build({ links, text: '歡迎聯絡我們' })), 'contact_push'), undefined);
     assert.equal(find(page('https://example.com/', build({ links, text: '最後通知 立即處理' })), 'contact_push'), undefined);
   });
@@ -345,9 +353,14 @@ describe('page analyzer: form, link and lexicon rules', () => {
     assert.equal(find(page('https://example.com/', refresh('0;url=javascript:alert(1)')), 'meta_refresh_external'), undefined);
   });
 
-  test('awareness_context needs 3 distinct terms', () => {
+  test('awareness_context needs 3 distinct terms in visible text, not invisible meta (EXT-18 / SS-EVA-04)', () => {
     assert.equal(points(page('https://example.com/', build({ text: '記者報導 警方提醒民眾' })), 'awareness_context'), -15);
     assert.equal(find(page('https://example.com/', build({ text: '記者 報導' })), 'awareness_context'), undefined);
+    const hiddenMeta = build({
+      text: '保證獲利 穩賺不賠',
+      meta: { ogSiteName: '記者報導', ogTitle: '警方', applicationName: '', description: '提醒民眾 165反詐騙', refresh: null },
+    });
+    assert.equal(find(page('https://example.com/', hiddenMeta), 'awareness_context'), undefined);
   });
 });
 
@@ -376,9 +389,11 @@ describe('page analyzer: hostile input', () => {
     assert.equal(find(result, 'brand_resource_hotlink').evidence.brandId, 'esunbank');
   });
 
-  test('lists and strings are capped like the collector contract', () => {
+  test('lists and strings are capped like the collector contract, dropping excess hidden inputs first (EXT-16)', () => {
     const inputs = Array.from({ length: 1000 }, () => field({ type: 'password' }));
     assert.equal(page('https://example.com/', { inputs }).facts.sensitive.password, 200);
+    const padded = [...Array.from({ length: 250 }, () => field({ type: 'hidden', visible: false })), field({ type: 'password' })];
+    assert.equal(page('https://example.com/', { inputs: padded }).facts.sensitive.password, 1);
     const text = `${'一'.repeat(20000)}保證獲利`;
     assert.equal(find(page('https://example.com/', { text }), 'scam_phrases_investment'), undefined);
   });

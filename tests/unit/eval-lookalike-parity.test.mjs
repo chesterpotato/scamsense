@@ -35,7 +35,7 @@ function jsMatches(domain) {
 }
 
 function runPython() {
-  const result = spawnSync('python3', ['-I', 'evaluation/tune_lookalike.py', 'dump'], {
+  const result = spawnSync(process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3'), ['-I', '-X', 'utf8', 'evaluation/tune_lookalike.py', 'dump'], {
     cwd: ROOT,
     input: `${domains.join('\n')}\n`,
     encoding: 'utf8',

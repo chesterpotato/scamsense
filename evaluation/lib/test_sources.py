@@ -82,13 +82,13 @@ class ReaderTest(unittest.TestCase):
         rows = ("phish_id,url,phish_detail_url,submission_time,verified,verification_time,online,target\n"
                 "1,https://a.example/,d,2026-12-01T10:00:00+00:00,yes,v,yes,Soci&eacute;t&eacute; G\n"
                 "2,https://b.example/,d,2026-12-02T10:00:00+00:00,no,v,yes,Other\n"
-                "3,https://c.example/,d,2026-12-03T10:00:00+00:00,yes,v,yes,SociÃ©tÃ©\n")
+                "3,\"https://c.example/login/victim@corp.com?email=alice@example.org#bob@example.net\",d,2026-12-03T10:00:00+00:00,yes,v,yes,SociÃ©tÃ©\n")
         with gzip.open(path, "wt", encoding="utf-8") as handle:
             handle.write(rows)
         entries = list(sources.read_phishtank(path))
         self.assertEqual([(e.value, e.listed_date, e.category) for e in entries], [
             ("https://a.example/", "2026-12-01", "Société G"),
-            ("https://c.example/", "2026-12-03", "Société"),
+            ("https://c.example/login/[redacted]", "2026-12-03", "Société"),
         ])
 
     def test_tranco(self):

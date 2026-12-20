@@ -39,8 +39,18 @@ export const DEFAULT_CONFIG = deepFreeze({
     lexiconGroupCapWithSensitiveFields: 60,
   },
 
-  /** shouldQueryReputation(): minimum local score before a domain is sent to the backend (spec §2.8). */
-  reputationQuery: { minScore: 15 },
+  /**
+   * shouldQueryReputation(): local score threshold before a domain is sent to the
+   * backend (spec §2.8, SS-CORE-04). High-risk financial/identity fields (`card`, `otp`,
+   * `nationalId`, `bankAccount`) always qualify; a bare `password` field (3 pts) cannot
+   * reach even the strict medium threshold (35) via RDAP age (+30 max), so password-only
+   * pages require at least one additional signal (`minScoreWithPassword`: 10).
+   */
+  reputationQuery: {
+    minScore: 15,
+    minScoreWithPassword: 10,
+    directSensitiveFields: ['card', 'otp', 'nationalId', 'bankAccount'],
+  },
 
   rules: {
     // URL layer (spec §3.1)
@@ -93,6 +103,7 @@ export const DEFAULT_CONFIG = deepFreeze({
     apk_download: rule(15, 'medium'),
     null_links: rule(8, 'low'),
     meta_refresh_external: rule(5, 'low'),
+    taiwan_action: rule(70, 'high'),
     awareness_context: rule(-15, 'info'),
 
     // Reputation layer (spec §3.3)
@@ -160,6 +171,7 @@ export const DEFAULT_CONFIG = deepFreeze({
     multiCategoryMin: 3,
     multiExcludedCategories: ['urgency'],
     contactPushCategories: ['investment', 'gambling_crypto', 'job_task'],
+    contactPushMinPhrases: 2,
     /**
      * Brands that legitimately show up on many sites: those with `ubiquitousEmbeds`
      * (social login buttons, app-store badges) and those in these categories

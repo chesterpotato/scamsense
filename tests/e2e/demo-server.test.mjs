@@ -204,6 +204,7 @@ describe('demo server with the real demo/sites', () => {
 describe('demo server path confinement with a temporary site', () => {
   let tmp;
   let demo;
+  let junctionsOnly = false;
   const get = (target) => rawRequest(demo.port, { host: 'alpha.localhost', target });
 
   before(async () => {
@@ -223,9 +224,19 @@ describe('demo server path confinement with a temporary site', () => {
     writeFileSync(path.join(tmp, 'secret.txt'), 'TOP-SECRET');
     mkdirSync(path.join(tmp, 'outside'));
     writeFileSync(path.join(tmp, 'outside', 'secret.txt'), 'TOP-SECRET');
-    symlinkSync(path.join(tmp, 'secret.txt'), path.join(sites, 'alpha', 'link.txt'));
-    symlinkSync(path.join(tmp, 'outside'), path.join(sites, 'alpha', 'linkdir'));
-    symlinkSync(path.join(sites, 'alpha', 'sub', 'index.html'), path.join(sites, 'alpha', 'inside-link.html'));
+    // Windows without Developer Mode allows directory junctions but not file symlinks.
+    try {
+      symlinkSync(path.join(tmp, 'secret.txt'), path.join(sites, 'alpha', 'link.txt'), 'file');
+    } catch (err) {
+      if (process.platform !== 'win32' || err.code !== 'EPERM') throw err;
+      junctionsOnly = true;
+    }
+    symlinkSync(path.join(tmp, 'outside'), path.join(sites, 'alpha', 'linkdir'), junctionsOnly ? 'junction' : 'dir');
+    if (junctionsOnly) {
+      symlinkSync(path.join(sites, 'alpha', 'sub'), path.join(sites, 'alpha', 'inside-link'), 'junction');
+    } else {
+      symlinkSync(path.join(sites, 'alpha', 'sub', 'index.html'), path.join(sites, 'alpha', 'inside-link.html'), 'file');
+    }
     const hostMap = buildHostMap({
       defaultPort: 8787,
       portal: { site: 'portal', hosts: ['demo.localhost'] },
@@ -240,12 +251,14 @@ describe('demo server path confinement with a temporary site', () => {
   });
 
   test('symbolic links that leave the site are refused; links inside it work', async () => {
-    for (const target of ['/link.txt', '/linkdir/secret.txt', '/linkdir/']) {
+    const targets = ['/linkdir/secret.txt', '/linkdir/'];
+    if (!junctionsOnly) targets.push('/link.txt');
+    for (const target of targets) {
       const res = await get(target);
       assert.equal(res.status, 404, target);
       assert.doesNotMatch(res.body, /TOP-SECRET/, target);
     }
-    const inside = await get('/inside-link.html');
+    const inside = await get(junctionsOnly ? '/inside-link/index.html' : '/inside-link.html');
     assert.equal(inside.status, 200);
     assert.match(inside.body, /alpha sub/);
   });

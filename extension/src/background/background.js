@@ -16,6 +16,9 @@
  * block all of google.com for 24 h), "仍要前往" trusts only that page (trust.js), and such
  * hosts cannot be added to the permanent allowlist.
  */
+import { loadOfflineIndex } from './offline-index.js';
+import { analyzeLink } from '../core/link-analyzer.js';
+import { mergeFrameFields } from './frames.js';
 import { LEAVE_URL, MSG, PAGES, REPORT_KINDS } from '../shared/protocol.js';
 import { SETTINGS_KEY, backendPermissionPattern, loadSettings, normalizeSettings } from '../shared/settings.js';
 import { createBadge } from './badge.js';
@@ -29,7 +32,7 @@ import { createStats } from './stats.js';
 import { createTabStore } from './tab-store.js';
 import { createTrustStore } from './trust.js';
 import { parseUserUrl } from './user-input.js';
-import { isAsciiDomain, isHttpUrl, isPlainObject, isTabId, withoutHash } from './validate.js';
+import { isHostKey, isHttpUrl, isPlainObject, isTabId, withoutHash } from './validate.js';
 import { contentVerdict, findingIds, reviveVerdict, slimVerdict } from './verdicts.js';
 import { createWarningStore } from './warning-store.js';
 
@@ -139,6 +142,8 @@ export function createBackground({
   }
 
   const parseHost = (url) => state.engine.parseHost(url, { demoMode: state.settings.demoMode });
+  /** Per-site key: registrable domain, or canonical IP literal when there is no domain (EXT-07). */
+  const hostKey = (host) => host.registrableDomain ?? host.hostname;
 
   /** Anyone can publish pages on this host, so a verdict says nothing about its domain. */
   function isSharedHost(host) {
@@ -146,8 +151,8 @@ export function createBackground({
     return Boolean(index?.isUserContentHost?.(host.hostname) || index?.isPlatformDomain?.(host.registrableDomain));
   }
 
-  /** The user trusts the page's domain (session or allowlist) or, on shared hosts, the page. */
-  const isTrustedPage = (host, url) => trust.isTrusted(host.registrableDomain) || trust.isPageTrusted(url);
+  /** The user trusts the page's domain/IP (session or allowlist) or, on shared hosts, the page. */
+  const isTrustedPage = (host, url) => trust.isTrusted(hostKey(host)) || trust.isPageTrusted(url);
 
   async function backendAllowed() {
     const pattern = backendPermissionPattern(state.settings.backendUrl);
@@ -161,12 +166,79 @@ export function createBackground({
     }
   }
 
+  // The synced 32-bit registrable-domain prefix list and the bundled 128-bit
+  // exact-hostname index work together in union so syncing never drops coverage.
+  let offlinePromise;
+  function offline() {
+    offlinePromise ??= loadOfflineIndex(chrome.runtime,fetchFn).catch(()=>{
+      log.warn('[ScamSense] bundled index unavailable');
+      return null;
+    });
+    return offlinePromise;
+  }
+  async function lookupLocalInfo(host) {
+    const syncedHit = Boolean(blocklist.status().version && host.registrableDomain && (await blocklist.has(host.registrableDomain)));
+    const index = await offline();
+    const offlineHit = Boolean(index && (await index.contains(host.hostname)));
+    return { listed: syncedHit || offlineHit, syncedHit, offlineHit };
+  }
+  async function lookupLocal(host) {
+    return (await lookupLocalInfo(host)).listed;
+  }
+
+  async function checkLinks(message) {
+    const items=message.items;
+    if (!Array.isArray(items) || items.length>64 || items.some(x=>!isPlainObject(x) ||
+        typeof x.host!=='string' || !/^[a-z0-9.\-:\[\]]{1,253}$/.test(x.host) ||
+        typeof x.label!=='string' || x.label.length>350 ||
+        typeof x.context!=='string' || x.context.length>400 ||
+        typeof x.userinfo!=='boolean' || typeof x.decoy!=='boolean')) return {error:'invalid_message'};
+    if (!state.settings.protectionEnabled) return {enabled:false};
+    const hosts=new Map();
+    for(const {host} of items) {
+      if (hosts.has(host)) continue;
+      hosts.set(host,(async()=>{
+        const url='https://'+host+'/';
+        const parsed=parseHost(url);
+        if (parsed.skip || (parsed.hostname!==host && !(parsed.isDemo && parsed.hostname+'.localhost'===host))) return null;
+        const listed=await lookupLocal(parsed);
+        const base=analyze(url,null,null,{
+          sensitivity:state.settings.sensitivity, demoMode:state.settings.demoMode,
+          userAllowlisted:trust.isAllowlisted(hostKey(parsed)),
+          localBlocklist:listed?LOCAL_BLOCKLIST_HIT:null,now:now()
+        });
+        return {base,listed};
+      })());
+    }
+    const results=await Promise.all(items.map(async item=>{
+      const hit=await hosts.get(item.host);
+      return hit ? analyzeLink(state.engine,item,hit.base,hit.listed,state.settings.sensitivity) : null;
+    }));
+    return {enabled:state.settings.protectionEnabled,results};
+  }
+
+  // Tell existing tabs to discard per-link decisions on policy or data changes.
+  async function invalidateLinks() {
+    if (!chrome.tabs.query) return;
+    const list=await chrome.tabs.query({});
+    await Promise.all(list.filter(t=>isTabId(t.id)).map(t=>chrome.tabs.sendMessage(t.id,
+      {type:'SS_REFRESH_LINKS',enabled:state.settings.protectionEnabled},{frameId:0}).catch(()=>{})));
+  }
+  async function frameChanged(_message,sender) {
+    if (!state.settings.protectionEnabled || !sender.documentId) return {ok:false};
+    const tabId=sender.tab.id;
+    const frame=await chrome.webNavigation.getFrame({tabId,frameId:sender.frameId}).catch(()=>null);
+    if (frame?.documentId!==sender.documentId || frame.parentFrameId!==0) return {ok:false};
+    await chrome.tabs.sendMessage(tabId,{type:'SS_FIELDS_CHANGED'},{frameId:0}).catch(()=>{});
+    return {ok:true};
+  }
+
   async function buildContext(host) {
     return {
       demoMode: state.settings.demoMode,
       sensitivity: state.settings.sensitivity,
-      userAllowlisted: trust.isAllowlisted(host.registrableDomain),
-      localBlocklist: (await blocklist.has(host.registrableDomain)) ? LOCAL_BLOCKLIST_HIT : null,
+      userAllowlisted: trust.isAllowlisted(hostKey(host)),
+      localBlocklist: (await lookupLocal(host)) ? LOCAL_BLOCKLIST_HIT : null,
       now: now(),
     };
   }
@@ -189,7 +261,7 @@ export function createBackground({
   async function evaluate(url, host, signals) {
     const context = await buildContext(host);
     const verdict = analyze(url, signals, null, context);
-    if (!verdict.needsReputation || !state.settings.backendEnabled || !(await backendAllowed())) return verdict;
+    if (!verdict.needsReputation || !host.registrableDomain || !state.settings.backendEnabled || !(await backendAllowed())) return verdict;
     const result = await reputation.lookup(host.registrableDomain, state.settings.backendUrl);
     if (!result.cached && result.error !== 'backoff') {
       stats.increment('reputationQueries');
@@ -239,7 +311,19 @@ export function createBackground({
     return url;
   }
 
-  async function openWarning(tabId, entry) {
+  // Commit, pre-navigation and content events can race on a cached revisit.
+  // Share a redirect until the next user navigation to avoid replacing its token.
+  const redirecting = new Map();
+  function openWarning(tabId, entry) {
+    const current=redirecting.get(tabId);
+    if (current?.url===entry.url) return current.task;
+    const task=redirect(tabId,entry);
+    redirecting.set(tabId,{ url:entry.url, task });
+    const forget=()=>{ if (redirecting.get(tabId)?.task===task) redirecting.delete(tabId); };
+    task.then(ok=>{ if (!ok) forget(); },forget);
+    return task;
+  }
+  async function redirect(tabId, entry) {
     const token = await warnings.create({ ...entry, tabId });
     try {
       await chrome.tabs.update(tabId, { url: `${warningBase}#${token}` });
@@ -259,14 +343,14 @@ export function createBackground({
     if (!state.settings.protectionEnabled) return false;
     const host = parseHost(details.url);
     if (host.skip || isTrustedPage(host, details.url)) return false;
-    const domain = host.registrableDomain;
+    const domain = hostKey(host);
     let verdict = null;
     let source = null;
     const cachedVerdict = verdictCache.get(domain);
     if (cachedVerdict?.level === 'high') {
       verdict = cachedVerdict;
       source = 'verdict_cache';
-    } else if (await blocklist.has(domain)) {
+    } else if (await lookupLocal(host)) {
       // URL-level verdict with the list hit, confirmed by the backend when it is reachable
       // (spec §6.1): the engine lets the backend's exact answer override a hash-prefix
       // collision and ignores hits on official brand domains.
@@ -280,6 +364,7 @@ export function createBackground({
     if (details.frameId === 0 && latestNavigation.get(details.tabId) !== details.url) return false;
     const elapsedMs = Math.max(0, now() - (Number.isFinite(details.timeStamp) ? details.timeStamp : now()));
     const entry = { url: details.url, domain, sharedHost: isSharedHost(host), verdict, cached: true, source, elapsedMs };
+    if (redirecting.get(details.tabId)?.url === entry.url) return redirecting.get(details.tabId).task;
     const shown = await openWarning(details.tabId, entry);
     if (shown) {
       stats.recordAnalysis({ registrableDomain: domain, level: 'high', score: verdict.score, findingIds: findingIds(verdict), elapsedMs, cached: true });
@@ -304,20 +389,27 @@ export function createBackground({
       return { skip: host.reason };
     }
     const started = now();
-    let verdict;
+    let verdict, fromChild = false;
     try {
-      verdict = slimVerdict(await evaluate(url, host, sanitizeSignals(message.signals)));
+      const topSignals = sanitizeSignals(message.signals);
+      const initialInputs = topSignals?.inputs.length;
+      const signals = await mergeFrameFields(chrome,sender,topSignals);
+      fromChild = signals?.inputs.length > initialInputs;
+      verdict = slimVerdict(await evaluate(url, host, signals));
     } catch (error) {
       log.warn('[ScamSense] analysis failed:', error?.message);
       return { skip: 'analysis_error' };
     }
     const elapsedMs = Math.max(0, now() - started);
-    const domain = host.registrableDomain;
+    const domain = hostKey(host);
     const sharedHost = isSharedHost(host);
     const documentId = typeof sender.documentId === 'string' ? sender.documentId : null;
     await tabs.set(tabId, { url, verdict, documentId, at: now() });
     await badge.showVerdict(tabId, verdict);
-    if (verdict.level === 'high' && !sharedHost) await verdictCache.set(domain, verdict);
+    // Neither an embedded form nor a single exact-host offline hit should block sibling hosts.
+    const localHit = findingIds(verdict).includes('blocklist_165') ? await lookupLocalInfo(host) : null;
+    const exactOnly = Boolean(localHit && !localHit.syncedHit && localHit.offlineHit);
+    if (verdict.level === 'high' && !sharedHost && !fromChild && !exactOnly) await verdictCache.set(domain, verdict);
     stats.recordAnalysis({ registrableDomain: domain, level: verdict.level, score: verdict.score, findingIds: findingIds(verdict), elapsedMs, cached: false });
 
     const trusted = isTrustedPage(host, url);
@@ -373,7 +465,7 @@ export function createBackground({
     const entry = (await liveWarning(message, sender)) && (await warnings.consume(message.token));
     if (!entry || !isHttpUrl(entry.url)) return { error: 'expired', message: EXPIRED_WARNING };
     if (entry.sharedHost === true) await trust.trustPageForSession(entry.url);
-    else if (isAsciiDomain(entry.domain)) await trust.trustForSession(entry.domain);
+    else if (isHostKey(entry.domain)) await trust.trustForSession(entry.domain);
     stats.increment('proceeds');
     return { url: entry.url };
   }
@@ -395,11 +487,11 @@ export function createBackground({
     if (!isTabId(tabId)) return null;
     const stored = await tabs.get(tabId);
     if (stored && (kind !== 'content' || withoutHash(stored.url) === withoutHash(senderPageUrl(sender)))) {
-      return { domain: stored.verdict.registrableDomain, verdict: stored.verdict };
+      return { domain: stored.verdict.registrableDomain ?? stored.verdict.hostname, verdict: stored.verdict };
     }
     const url = kind === 'content' ? senderPageUrl(sender) : (await chrome.webNavigation.getFrame({ tabId, frameId: 0 }).catch(() => null))?.url;
     const host = isHttpUrl(url) ? parseHost(url) : null;
-    return host && !host.skip ? { domain: host.registrableDomain, verdict: null } : null;
+    return host && !host.skip ? { domain: hostKey(host), verdict: null } : null;
   }
 
   async function onReport(message, sender, kind) {
@@ -432,15 +524,18 @@ export function createBackground({
     const host = parseHost(parsed.url);
     if (host.skip) return { error: host.reason, message: SKIP_MESSAGES[host.reason] ?? '無法加入這個網址。' };
     if (isSharedHost(host)) return { error: 'shared_host', message: SHARED_HOST_MESSAGE };
-    const result = await trust.addToAllowlist(host.registrableDomain);
+    const key = hostKey(host);
+    const result = await trust.addToAllowlist(key);
     if (!result.ok) return { error: result.error, message: '允許清單已滿（上限 1,000 筆），請先移除不需要的項目。' };
-    await verdictCache.delete(host.registrableDomain);
-    return { ok: true, domain: host.registrableDomain, domains: trust.allowlistEntries() };
+    await verdictCache.delete(key);
+    await invalidateLinks();
+    return { ok: true, domain: key, domains: trust.allowlistEntries() };
   }
 
   async function onAllowlistRemove(message) {
-    if (!isAsciiDomain(message.domain)) return { error: 'invalid_message' };
+    if (!isHostKey(message.domain)) return { error: 'invalid_message' };
     await trust.removeFromAllowlist(message.domain);
+    await invalidateLinks();
     return { ok: true, domains: trust.allowlistEntries() };
   }
 
@@ -454,12 +549,20 @@ export function createBackground({
     return { ok: true };
   }
 
+  async function onResetBlocklist() {
+    await blocklist.clear();
+    await invalidateLinks();
+    return { ok: true };
+  }
+
   async function onGetStatus() {
+    const backup = await offline();
     return {
       engineVersion,
       extensionVersion: chrome.runtime.getManifest().version,
       settings: { ...state.settings },
       blocklist: blocklist.status(),
+      ...(backup ? {offlineIndex:{month:backup.month,count:backup.count}} : {}),
       verdictCacheSize: verdictCache.size,
       allowlistSize: trust.allowlistEntries().length,
       backendPermitted: await backendAllowed(),
@@ -479,7 +582,9 @@ export function createBackground({
     if (!force && !state.settings.blocklistSyncEnabled) return { status: 'disabled' };
     if (!(await backendAllowed())) return { status: 'not_permitted' };
     try {
-      return await blocklist.sync(state.settings.backendUrl);
+      const result = await blocklist.sync(state.settings.backendUrl);
+      if (result.status === 'updated') await invalidateLinks();
+      return result;
     } catch (error) {
       log.warn('[ScamSense] blocklist sync failed:', error?.message);
       return { status: 'error' };
@@ -490,6 +595,8 @@ export function createBackground({
 
   /** Message type -> sender kinds allowed to send it, and its handler. */
   const ROUTES = Object.freeze({
+    [MSG.LINK_CHECK]: { from: ['content'], handle: checkLinks },
+    [MSG.FRAME_FIELDS]: { from: ['content_frame'], handle: frameChanged },
     [MSG.PAGE_SIGNALS]: { from: ['content'], handle: onPageSignals },
     [MSG.GET_TAB_VERDICT]: { from: ['popup'], handle: onGetTabVerdict },
     [MSG.GET_WARNING]: { from: ['warning'], handle: onGetWarning },
@@ -506,6 +613,7 @@ export function createBackground({
     [MSG.CLEAR_CACHES]: { from: ['options'], handle: onClearCaches },
     [MSG.GET_STATUS]: { from: ['options', 'popup'], handle: onGetStatus },
     [MSG.SYNC_BLOCKLIST]: { from: ['options'], handle: () => syncBlocklist({ force: true }) },
+    [MSG.RESET_BLOCKLIST]: { from: ['options'], handle: onResetBlocklist },
   });
 
   /**
@@ -546,6 +654,7 @@ export function createBackground({
       await fastPath({ ...details, url });
       return;
     }
+    if (!url?.startsWith(warningBase)) redirecting.delete(details.tabId);
     latestNavigation.set(details.tabId, url);
     if (!isHttpUrl(url)) return;
     await ready();
@@ -581,6 +690,7 @@ export function createBackground({
   }
 
   async function onTabRemoved(tabId) {
+    redirecting.delete(tabId);
     latestNavigation.delete(tabId);
     await ready();
     await tabs.delete(tabId);
@@ -614,6 +724,7 @@ export function createBackground({
     const previous = state.settings;
     state.settings = normalizeSettings(changes[SETTINGS_KEY].newValue);
     const next = state.settings;
+    await invalidateLinks();
     if (previous.sensitivity !== next.sensitivity || previous.demoMode !== next.demoMode) await verdictCache.clear();
     if (previous.protectionEnabled && !next.protectionEnabled) {
       for (const tabId of await tabs.clear()) await badge.clear(tabId);

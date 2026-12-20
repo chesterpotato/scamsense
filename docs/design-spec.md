@@ -270,8 +270,9 @@ Score below `low` -> `safe`. Behaviour in the extension:
 
 True when all hold: not `officialBrand`, not user-allowlisted, host is not a demo host,
 `registrableDomain` is not null, and (`score >= 15` **or** page facts show any of
-password/card/otp/nationalId/bankAccount fields). This keeps ordinary browsing entirely
-local; only already-suspicious domains are sent to the backend.
+`card`/`otp`/`nationalId`/`bankAccount` fields **or** (`password` field present and `score >= 10`)).
+A bare `password` field alone (3 pts) cannot reach even the strict medium threshold (35) via
+RDAP young-domain points (+30 max), so clean ordinary login pages stay 100% local (`SS-CORE-04`).
 
 ### 2.9 Domain-pattern model (`domain-model.js`, data `extension/data/domain-model.json`)
 

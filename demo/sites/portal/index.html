@@ -16,7 +16,7 @@
     <ol class="setup">
       <li>在 <code>chrome://extensions</code> 以「載入未封裝項目」載入 <code>extension/</code> 資料夾。</li>
       <li>開啟 ScamSense 設定頁，勾選「示範模式」（會把 <code>.localhost</code> 去掉後當成真實網域判斷）。</li>
-      <li>點選下表的網址開始示範。詳細說明請見 <code>docs/demo-guide.md</code>。</li>
+      <li>先將滑鼠移至 A 列連結，查看中文提示。點擊後可選「留在此頁」或「仍要前往」觀察進站警告。詳細說明請見 <code>docs/demo-guide.md</code>。</li>
     </ol>
 
     <table class="sites">
@@ -25,7 +25,7 @@
         <tr><th scope="col">代號</th><th scope="col">網址</th><th scope="col">情境</th><th scope="col">預期結果</th></tr>
       </thead>
       <tbody>
-        <tr><td>A</td><td><a data-demo-host="cathaybk-login.com.localhost" href="http://cathaybk-login.com.localhost:8787/">cathaybk-login.com.localhost</a></td><td>假冒國泰世華網路銀行登入（帳戶異常）</td><td class="high">高風險：攔截頁</td></tr>
+        <tr><td>A</td><td>國泰世華銀行帳戶異常，請立即登入驗證。<br><a data-demo-host="cathaybk-login.com.localhost" href="http://cathaybk-login.com.localhost:8787/">cathaybk-login.com.localhost</a></td><td>假冒國泰世華網路銀行登入（帳戶異常）</td><td class="high">高風險：攔截頁</td></tr>
         <tr><td>B</td><td><a data-demo-host="shopee-tw-service.shop.localhost" href="http://shopee-tw-service.shop.localhost:8787/">shopee-tw-service.shop.localhost</a></td><td>假冒蝦皮客服「解除分期付款」</td><td class="high">高風險：攔截頁</td></tr>
         <tr><td>C</td><td><a data-demo-host="myship-7-11.xyz.localhost" href="http://myship-7-11.xyz.localhost:8787/">myship-7-11.xyz.localhost</a></td><td>假冒 7-ELEVEN 賣貨便「簽署金流服務」</td><td class="high">高風險：攔截頁</td></tr>
         <tr><td>D</td><td><a data-demo-host="ai-wealth-club.com.localhost" href="http://ai-wealth-club.com.localhost:8787/">ai-wealth-club.com.localhost</a></td><td>假投資：保證獲利、老師帶單、加入 LINE 群組</td><td class="medium">中風險：頁面上方提醒橫幅</td></tr>

@@ -101,6 +101,11 @@ export function renderBlocklistStatus(list, status) {
     ['上次同步', blocklist.fetchedAt > 0 ? formatDateTime(blocklist.fetchedAt) : '—'],
     ['連線授權', status.backendPermitted ? '已授權' : '尚未授權，請重新儲存服務網址'],
   ];
+  if (status.offlineIndex) {
+    const { month, count } = status.offlineIndex;
+    const label = blocklist.count > 0 ? '內建 165 主機清單（並存）' : '目前使用的內建 165 備援';
+    rows.push([label, formatNumber(count) + ' 個主機（民國 ' + month.slice(0, 3) + ' 年 ' + month.slice(3) + ' 月）']);
+  }
   for (const [term, value] of rows) list.append(h('dt', null, term), h('dd', null, value));
 }
 
