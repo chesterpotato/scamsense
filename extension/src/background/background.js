@@ -20,9 +20,11 @@
  * user is hovering (SS_CHECK_LINK). Only that URL string is analysed, locally, with the
  * synced 165 list but WITHOUT backend reputation, so hovering never sends a domain
  * anywhere. A high verdict goes into the verdict cache, so a click on that link is
- * stopped by the onBeforeNavigate fast path before the page loads.
+ * stopped by the onBeforeNavigate fast path before the page loads. SS_CHECK_LINKS checks
+ * up to 100 host root URLs of a page at once for the red link underline, the same way
+ * but without touching the verdict cache (a page's links must not evict real entries).
  */
-import { LEAVE_URL, MAX_CHECK_INPUT_LENGTH, MSG, PAGES, REPORT_KINDS } from '../shared/protocol.js';
+import { LEAVE_URL, MAX_CHECK_INPUT_LENGTH, MAX_LINKS_PER_REQUEST, MSG, PAGES, REPORT_KINDS } from '../shared/protocol.js';
 import { SETTINGS_KEY, backendPermissionPattern, loadSettings, normalizeSettings } from '../shared/settings.js';
 import { createBadge } from './badge.js';
 import { createBlocklist } from './blocklist.js';
@@ -449,6 +451,29 @@ export function createBackground({
     return { verdict: contentVerdict(verdict), tip };
   }
 
+  /**
+   * URL-only levels of many links of a page (red underline marks). Same rules as
+   * onCheckLink; nothing is cached and the backend is never asked.
+   */
+  async function onCheckLinks(message) {
+    if (!state.settings.protectionEnabled) return { skip: 'protection_disabled' };
+    const { urls } = message;
+    if (!Array.isArray(urls) || urls.length === 0 || urls.length > MAX_LINKS_PER_REQUEST) return { error: 'invalid_message' };
+    if (!urls.every((url) => typeof url === 'string' && url.length <= MAX_CHECK_INPUT_LENGTH && isHttpUrl(url))) return { error: 'invalid_message' };
+    const results = [];
+    for (const url of urls) {
+      const host = parseHost(url);
+      if (host.skip) {
+        results.push({ url, level: null, mark: false });
+        continue;
+      }
+      const verdict = analyze(url, null, null, await buildContext(host));
+      const mark = !isTrustedPage(host, url) && (verdict.level === 'medium' || verdict.level === 'high');
+      results.push({ url, level: verdict.level, mark });
+    }
+    return { results };
+  }
+
   async function onAllowlistAdd(message) {
     const parsed = parseUserUrl(message.input);
     if (!parsed.ok) return { error: 'invalid_input', message: parsed.error };
@@ -521,6 +546,7 @@ export function createBackground({
     [MSG.REPORT]: { from: ['popup', 'warning', 'content'], handle: onReport },
     [MSG.CHECK_URL]: { from: ['popup', 'options'], handle: onCheckUrl },
     [MSG.CHECK_LINK]: { from: ['content'], handle: onCheckLink },
+    [MSG.CHECK_LINKS]: { from: ['content'], handle: onCheckLinks },
     [MSG.GET_STATS]: { from: ['options'], handle: () => ({ stats: stats.snapshot() }) },
     [MSG.EXPORT_STATS]: { from: ['options'], handle: onExportStats },
     [MSG.CLEAR_STATS]: { from: ['options'], handle: onClearStats },

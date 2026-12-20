@@ -10,9 +10,12 @@
  *
  * CHECK_LINK (also additive) lets the top-frame content script ask for a URL-only verdict
  * of a link the user is hovering, for the link tooltip; it never triggers a backend lookup.
+ * CHECK_LINKS does the same for up to MAX_LINKS_PER_REQUEST host root URLs at once, so
+ * the content script can underline risky links as soon as a page is shown.
  *
  * Content scripts are classic scripts and cannot import this module; they use the same
- * literal strings ('SS_PAGE_SIGNALS', 'SS_REPORT', 'SS_RESCAN', 'SS_CHECK_LINK'), which
+ * literal strings ('SS_PAGE_SIGNALS', 'SS_REPORT', 'SS_RESCAN', 'SS_CHECK_LINK',
+ * 'SS_CHECK_LINKS'), which
  * tests/unit/extension-static.test.mjs keeps in sync with this file.
  */
 
@@ -25,6 +28,7 @@ export const MSG = Object.freeze({
   REPORT: 'SS_REPORT',
   CHECK_URL: 'SS_CHECK_URL',
   CHECK_LINK: 'SS_CHECK_LINK',
+  CHECK_LINKS: 'SS_CHECK_LINKS',
   GET_STATS: 'SS_GET_STATS',
   EXPORT_STATS: 'SS_EXPORT_STATS',
   CLEAR_STATS: 'SS_CLEAR_STATS',
@@ -42,6 +46,9 @@ export const REPORT_KINDS = Object.freeze(['false_positive', 'missed_scam']);
 
 /** Maximum length of user input for a manual URL / domain check (characters). */
 export const MAX_CHECK_INPUT_LENGTH = 2048;
+
+/** Most URLs one SS_CHECK_LINKS message may carry (content.js batches hosts by this size). */
+export const MAX_LINKS_PER_REQUEST = 100;
 
 /** Warning-page tokens are 128 random bits, hex encoded. */
 export const WARNING_TOKEN_PATTERN = /^[0-9a-f]{32}$/;

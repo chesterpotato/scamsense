@@ -19,7 +19,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { JSDOM, VirtualConsole } from 'jsdom';
 
-import { MSG } from '../../extension/src/shared/protocol.js';
+import { MAX_LINKS_PER_REQUEST, MSG } from '../../extension/src/shared/protocol.js';
 import { createEvent, createStorageArea, EXTENSION_ID } from '../fixtures/background/fake-chrome.mjs';
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
@@ -205,6 +205,8 @@ describe('source hygiene (no injection sinks, no remote code, no secrets)', () =
     assert.equal(literal('REPORT'), MSG.REPORT);
     assert.equal(literal('RESCAN'), MSG.RESCAN);
     assert.equal(literal('CHECK_LINK'), MSG.CHECK_LINK);
+    assert.equal(literal('CHECK_LINKS'), MSG.CHECK_LINKS);
+    assert.equal(Number(/batchSize: (\d+)/.exec(content)?.[1]), MAX_LINKS_PER_REQUEST, 'content.js batches hosts by MAX_LINKS_PER_REQUEST');
   });
 
   test('the package contains no API keys, private keys or hard-coded credentials', () => {

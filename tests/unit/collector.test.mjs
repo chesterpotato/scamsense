@@ -472,7 +472,7 @@ describe('content script controller', () => {
       runtime,
       collector: window.ScamSenseCollector,
       banner,
-      timing: { resendDelayMs: 10, rescanDelayMs: 10 },
+      timing: { resendDelayMs: 10, rescanDelayMs: 10, linkScanDelayMs: 10 },
     });
     return { dom, window, document: window.document, runtime, banner, controller };
   }
@@ -751,6 +751,93 @@ describe('content script controller', () => {
       await sleep(300);
       assert.equal(linkMessages(context.runtime).length, 1);
       assert.equal(context.banner.isLinkTipShown(), true);
+    });
+  });
+
+  describe('red underline on risky links, before any hover', () => {
+    const PAGE_LINKS = `<body>
+      <a id="s1" href="https://newebpay2.online/pay?x=1">一</a>
+      <a id="s2" href="https://newebpay2.online/other">二</a>
+      <a id="m" href="http://mycard-520.com/">三</a>
+      <a id="ok" href="https://shopee.tw/">官方</a>
+      <a id="self" href="/local">站內</a>
+      <a id="js" href="javascript:void 0">js</a>
+    </body>`;
+    const LEVELS = { 'https://newebpay2.online/': 'high', 'http://mycard-520.com/': 'medium', 'https://shopee.tw/': 'safe' };
+    const answerLinks = (message) => ({ results: message.urls.map((url) => ({ url, level: LEVELS[url] ?? 'safe', mark: ['medium', 'high'].includes(LEVELS[url]) })) });
+    const linkBatches = (runtime) => runtime.sent.filter((message) => message.type === 'SS_CHECK_LINKS');
+
+    function marksSetup(html = PAGE_LINKS, answer = answerLinks) {
+      const context = setup(html, {
+        respond: (message) => (message.type === 'SS_CHECK_LINKS' ? answer(message) : { verdict: null, skip: 'x' }),
+      });
+      context.controller.start();
+      return context;
+    }
+    const risk = (document, id) => document.getElementById(id).getAttribute('data-scamsense-risk');
+
+    test('checks each other host once (root URL only) and underlines medium and high links', async () => {
+      const { runtime, document, controller } = marksSetup();
+      await sleep(0);
+      const batches = linkBatches(runtime);
+      assert.equal(batches.length, 1);
+      assert.deepEqual(json(batches[0].urls), ['https://newebpay2.online/', 'http://mycard-520.com/', 'https://shopee.tw/']);
+      assert.equal(risk(document, 's1'), 'high');
+      assert.equal(risk(document, 's2'), 'high');
+      assert.equal(risk(document, 'm'), 'medium');
+      for (const id of ['ok', 'self', 'js']) assert.equal(risk(document, id), null, id);
+      const style = document.getElementById('s1').style;
+      assert.equal(style.getPropertyValue('text-decoration-color'), 'rgb(217, 48, 37)');
+      assert.equal(style.getPropertyPriority('text-decoration-color'), 'important');
+      assert.equal(document.getElementById('ok').getAttribute('style'), null, 'safe links are untouched');
+      assert.equal(controller.state().markedLinks, 3);
+    });
+
+    test('links added later are marked from what is known, and only new hosts are sent', async () => {
+      const { runtime, document } = marksSetup();
+      await sleep(0);
+      const add = (href) => {
+        const anchor = document.createElement('a');
+        anchor.href = href;
+        anchor.textContent = 'x';
+        document.body.append(anchor);
+        return anchor;
+      };
+      const known = add('https://newebpay2.online/again');
+      const fresh = add('https://shopee-tw-app.github.io/');
+      await sleep(40);
+      assert.equal(known.getAttribute('data-scamsense-risk'), 'high');
+      const batches = linkBatches(runtime);
+      assert.equal(batches.length, 2);
+      assert.deepEqual(json(batches[1].urls), ['https://shopee-tw-app.github.io/']);
+      assert.equal(fresh.getAttribute('data-scamsense-risk'), null, 'safe according to this fake answer');
+    });
+
+    test('no marks when the worker skips, fails or answers for other URLs; failures are retried', async () => {
+      for (const answer of [
+        () => ({ skip: 'protection_disabled' }),
+        () => undefined,
+        () => Promise.reject(new Error('Extension context invalidated.')),
+        (message) => ({ results: message.urls.map(() => ({ url: 'https://elsewhere.example/', level: 'high', mark: true })) }),
+      ]) {
+        const { document } = marksSetup(PAGE_LINKS, answer);
+        await sleep(0);
+        assert.equal(document.querySelectorAll('[data-scamsense-risk]').length, 0);
+      }
+      let fail = true;
+      const { runtime, document, controller } = marksSetup(PAGE_LINKS, (message) => (fail ? Promise.reject(new Error('down')) : answerLinks(message)));
+      await sleep(0);
+      fail = false;
+      await controller.scanLinks();
+      assert.equal(linkBatches(runtime).length, 2);
+      assert.equal(risk(document, 's1'), 'high');
+    });
+
+    test('many hosts are sent in batches of 100, and at most 300 hosts per page', async () => {
+      const links = Array.from({ length: 350 }, (_, i) => `<a href="https://host${i}.example/">${i}</a>`).join('');
+      const { runtime } = marksSetup(`<body>${links}</body>`);
+      await sleep(0);
+      assert.deepEqual(linkBatches(runtime).map((message) => message.urls.length), [100, 100, 100]);
     });
   });
 

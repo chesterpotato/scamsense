@@ -983,6 +983,45 @@ describe('link warnings on hover (SS_CHECK_LINK)', () => {
   });
 });
 
+describe('link marks for a whole page (SS_CHECK_LINKS)', () => {
+  const checkLinks = (h, urls, sender = contentSender(1, SAFE_URL)) => h.send({ type: MSG.CHECK_LINKS, urls }, sender);
+
+  test('only the top-frame content script, with 1 to 100 http(s) URLs', async () => {
+    const h = await createHarness();
+    for (const sender of [POPUP, OPTIONS, contentSender(1, SAFE_URL, { frameId: 1 })]) {
+      assert.deepEqual(await checkLinks(h, [SCAM_URL], sender), { error: 'forbidden' });
+    }
+    const many = Array.from({ length: 101 }, (_, i) => `https://h${i}.example/`);
+    for (const urls of [undefined, 'https://a.example/', [], many, [SCAM_URL, 'javascript:alert(1)'], [42], [`https://a.example/${'x'.repeat(2048)}`]]) {
+      assert.deepEqual(await checkLinks(h, urls), { error: 'invalid_message' });
+    }
+    assert.equal((await checkLinks(h, many.slice(0, 100))).results.length, 100);
+  });
+
+  test('answers each URL in order, marks medium and high, never asks the backend or caches', async () => {
+    const routes = { '/api/v1/reputation': ({ body }) => jsonResponse(reputationJson(body.domain, { ageDays: 3 })) };
+    const h = await createHarness({ routes });
+    const response = await checkLinks(h, ['https://cathaybk-login.com/', 'https://suspicious-shop.top/', 'https://www.example.org/', 'http://192.168.0.1/', 'https://www.cathaybk.com.tw/']);
+    assert.deepEqual(response.results, [
+      { url: 'https://cathaybk-login.com/', level: 'high', mark: true },
+      { url: 'https://suspicious-shop.top/', level: 'medium', mark: true },
+      { url: 'https://www.example.org/', level: 'safe', mark: false },
+      { url: 'http://192.168.0.1/', level: null, mark: false },
+      { url: 'https://www.cathaybk.com.tw/', level: 'safe', mark: false },
+    ]);
+    assert.equal(h.backendCalls().length, 0);
+    assert.equal((await h.send({ type: MSG.GET_STATUS }, OPTIONS)).verdictCacheSize, 0);
+  });
+
+  test('trusted domains are not marked; protection off answers with a skip', async () => {
+    const h = await createHarness();
+    await h.send({ type: MSG.ALLOWLIST_ADD, input: 'suspicious-shop.top' }, OPTIONS);
+    assert.equal((await checkLinks(h, ['https://suspicious-shop.top/'])).results[0].mark, false);
+    const off = await createHarness({ settings: { ...DEFAULT_SETTINGS, protectionEnabled: false } });
+    assert.deepEqual(await checkLinks(off, [SCAM_URL]), { skip: 'protection_disabled' });
+  });
+});
+
 describe('shared hosts: pages anyone can publish on an official domain', () => {
   const SITES_URL = 'https://sites.google.com/view/cathay-refund/login?ref=sms';
   const OTHER_SITES_URL = 'https://sites.google.com/view/another-scam/';

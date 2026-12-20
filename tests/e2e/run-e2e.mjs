@@ -12,8 +12,9 @@
  *    badge / popup against the expectations, then the behaviour around the warning page
  *    ("仍要前往", "離開此網站", forged and foreign tokens, web pages cannot open it),
  *    the backend path of a manual check and the latency of first and cached visits.
- * 5. Hovers the real scam links of page L and checks the link tooltip (and that nothing
- *    is sent to the reputation service).
+ * 5. On page L, checks that the real scam links are underlined in red before any hover,
+ *    then hovers them and checks the link tooltip (and that nothing is sent to the
+ *    reputation service).
  * 6. Writes the screenshots of docs/images/ (1280×800) and prints a summary table.
  *    Exit code 0 = all checks passed, 1 = a check failed, 2 = the run could not start.
  *
@@ -491,6 +492,32 @@ async function run(options) {
 
     // ---- link warnings on hover (page L) ------------------------------------------------
     for (const site of hostMap.sites.filter((entry) => entry.hoverLinks.length > 0)) {
+      await check('連結標示', `${site.code} 進入頁面後，可疑連結不用滑鼠停留就有紅色波浪底線`, async () => {
+        expect(visits[site.code], `缺少 ${site.code} 頁`);
+        const page = visits[site.code].page;
+        const risky = site.hoverLinks.filter((link) => link.expectedLevel === 'medium' || link.expectedLevel === 'high');
+        const readMarks = () => page.evaluate(() => [...document.querySelectorAll('a[data-hover-check]')].map((anchor) => {
+          const style = getComputedStyle(anchor);
+          return { href: anchor.getAttribute('href'), risk: anchor.getAttribute('data-scamsense-risk'), color: style.textDecorationColor, line: style.textDecorationLine, wavy: style.textDecorationStyle };
+        }));
+        const marks = await waitFor(async () => {
+          const state = await readMarks();
+          return state.filter((mark) => mark.risk).length >= risky.length ? state : null;
+        }, { what: '可疑連結的紅色底線' });
+        for (const link of site.hoverLinks) {
+          const mark = marks.find((entry) => entry.href === link.href);
+          const shouldMark = risky.includes(link);
+          if (shouldMark) {
+            expect(mark.risk === link.expectedLevel, `${link.href} 的標示是 ${mark.risk}，應為 ${link.expectedLevel}`);
+            expect(mark.color === 'rgb(217, 48, 37)' && mark.wavy === 'wavy' && mark.line.includes('underline'), `${link.href} 的底線是 ${mark.line} ${mark.wavy} ${mark.color}`);
+          } else {
+            expect(!mark.risk && mark.color !== 'rgb(217, 48, 37)', `安全連結 ${link.href} 被標示了`);
+          }
+        }
+        if (options.screenshots) await saveShot(page, 'link-marks.png');
+        return `紅色底線 ${marks.filter((mark) => mark.risk).length} 個：${marks.filter((mark) => mark.risk).map((mark) => new URL(mark.href).host).join('、')}`;
+      });
+
       for (const link of site.hoverLinks) {
         const warns = link.expectedLevel === 'medium' || link.expectedLevel === 'high';
         await check('連結停留', `${site.code} 滑鼠停在 ${link.href} 上：${warns ? `跳出${LEVEL_TEXT[link.expectedLevel]}提示框` : '不跳提示'}`, async () => {
@@ -631,7 +658,7 @@ async function run(options) {
 
     if (options.screenshots) {
       await check('截圖', 'docs/images 截圖皆為 1280×800 PNG', async () => {
-        expect(screenshots.length === 5, `產生了 ${screenshots.length} 張截圖，應為 5 張`);
+        expect(screenshots.length === 6, `產生了 ${screenshots.length} 張截圖，應為 6 張`);
         for (const shot of screenshots) {
           expect(shot.size?.width === 1280 && shot.size?.height === 800, `${path.basename(shot.file)} 是 ${shot.size?.width}×${shot.size?.height}`);
         }

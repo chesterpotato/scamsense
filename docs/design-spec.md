@@ -532,6 +532,7 @@ worker validates `sender.id === chrome.runtime.id` and, per type, the sender kin
 | `SS_REPORT` | popup, warning page, content banner | `{kind: 'false_positive'\|'missed_scam', tabId?, token?}` | `{ok: true}` |
 | `SS_CHECK_URL` | popup / options | `{input}` (<= 2048 chars) | `{verdict}` or `{error}` |
 | `SS_CHECK_LINK` | content script (top frame) | `{url}` of the hovered link (http/https, <= 2048 chars) | `{verdict, tip}` or `{skip}` / `{error}` |
+| `SS_CHECK_LINKS` | content script (top frame) | `{urls}`: 1–100 host root URLs of the page's links | `{results: [{url, level, mark}]}` (same order) or `{skip}` / `{error}` |
 | `SS_GET_STATS` / `SS_EXPORT_STATS` / `SS_CLEAR_STATS` | options | — | stats / export object |
 
 The service worker **never** trusts a URL inside a message for analysis: it uses
@@ -541,6 +542,10 @@ hovering, analysed **as a string only** (URL rules, domain model and the local 1
 list; never a backend lookup, never a navigation). `tip` is true for a medium or high
 verdict on a domain the user does not trust; a high verdict also enters the verdict
 cache, so a click on the link is stopped by the onBeforeNavigate fast path.
+`SS_CHECK_LINKS` applies the same rules to the root URL of every other host linked from
+the page (grouped by host, at most 300 hosts per page, re-scanned when links are added)
+so that links to medium / high-risk hosts get a red wavy underline before any hover; it
+does not write to the verdict cache.
 
 ### 5.3 Service-worker flow
 
