@@ -343,6 +343,23 @@ describe('hosts.json validation', () => {
     rejects((json) => { json.portal.hosts = ['example.com']; }, /must be local/);
     rejects((json) => { json.defaultPort = 70000; }, /defaultPort/);
   });
+
+  test('hoverLinks are real root https URLs with a level and a note', () => {
+    const link = (overrides) => ({ href: 'https://newebpay2.online/', expectedLevel: 'high', note: '假冒藍新金流', ...overrides });
+    const withLinks = (links) => (json) => { json.sites[0].hoverLinks = links; };
+    rejects(withLinks([]), /non-empty array/);
+    rejects(withLinks('https://newebpay2.online/'), /non-empty array/);
+    rejects(withLinks([link({ href: 'http://newebpay2.online/' })]), /https:\/\/<domain>\//);
+    rejects(withLinks([link({ href: 'https://newebpay2.online/login?x=1' })]), /https:\/\/<domain>\//);
+    rejects(withLinks([link({ href: 'https://cathaybk-login.com.localhost/' })]), /real domains/);
+    rejects(withLinks([link(), link()]), /duplicate href/);
+    rejects(withLinks([link({ expectedLevel: 'critical' })]), /expectedLevel/);
+    rejects(withLinks([link({ note: ' ' })]), /note/);
+    const json = base();
+    json.sites[0].hoverLinks = [link()];
+    assert.deepEqual(buildHostMap(json, realSitesDir).sites[0].hoverLinks, [link()]);
+    assert.deepEqual(buildHostMap(base(), realSitesDir).sites[0].hoverLinks, []);
+  });
 });
 
 describe('demo server command line', () => {

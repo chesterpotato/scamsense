@@ -10,7 +10,8 @@
  * - Every string is inserted as a text node; document methods are called through the
  *   prototypes so DOM clobbering (<img name="createElement">) cannot interfere.
  * - Also provides a one-time bubble shown when the user focuses a password / card / OTP
- *   field on a medium-risk page.
+ *   field on a medium-risk page, and the link tooltip shown next to a link whose URL
+ *   looks medium or high risk (pointer-events: none, so it never blocks the page).
  */
 (() => {
   'use strict';
@@ -90,6 +91,28 @@
     }
     .bubble p { margin: 0 0 8px; }
     .bubble .title { margin-bottom: 4px; }
+    .tip {
+      position: fixed;
+      box-sizing: border-box;
+      pointer-events: none;
+      max-width: 380px;
+      padding: 10px 14px;
+      border: 2px solid #f29900;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+      font: 14px/1.5 system-ui, -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      color: #3b2a00;
+      background: #fff4e0;
+      text-align: start;
+    }
+    .tip.high { border-color: #c5221f; background: #fce8e6; color: #5c0b07; }
+    .tip p { margin: 0; }
+    .tip .title { font-size: 15px; font-weight: 700; }
+    .tip .summary { margin-top: 2px; overflow-wrap: anywhere; }
+    .tip ul { margin: 6px 0 0; padding: 0 0 0 18px; }
+    .tip li { margin: 4px 0 0; }
+    .tip .advice { margin-top: 8px; font-weight: 600; }
+    .tip.high .reason-detail { color: #7a1a14; }
     [hidden] { display: none !important; }
     @media (max-width: 640px) {
       .banner { flex-wrap: wrap; border-radius: 0; }
@@ -109,6 +132,7 @@
     const documentElement = Object.getOwnPropertyDescriptor(DocumentProto, 'documentElement').get;
     const body = Object.getOwnPropertyDescriptor(DocumentProto, 'body').get;
     const createElement = (tag) => DocumentProto.createElement.call(doc, tag);
+    const boundingRect = (node) => win.Element.prototype.getBoundingClientRect.call(node);
 
     let host = null;
     let shadow = null;
@@ -116,6 +140,7 @@
     let bubble = null;
     let bubbleShown = false;
     let bubbleTimer = null;
+    let tip = null;
 
     function element(tag, className, text) {
       const node = createElement(tag);
@@ -163,7 +188,7 @@
     }
 
     function removeHostIfEmpty() {
-      if (host && !banner && !bubble) host.remove();
+      if (host && !banner && !bubble && !tip) host.remove();
     }
 
     function hide() {
@@ -269,8 +294,57 @@
       return true;
     }
 
+    function hideLinkTip() {
+      if (tip) tip.remove();
+      tip = null;
+      removeHostIfEmpty();
+    }
+
+    /**
+     * Shows the warning tooltip for a risky link, below it (or above when there is no
+     * room). Replaces any tooltip shown for another link.
+     * @param {Element} anchor the link the pointer rests on
+     * @param {{level: 'medium'|'high', title: string, summary: string,
+     *   reasons: Array<{title: string, detail?: string}>, advice: string}} view
+     * @returns {boolean} false when the document cannot host the tooltip
+     */
+    function showLinkTip(anchor, view) {
+      hideLinkTip();
+      const root = ensureShadow();
+      if (!root) return false;
+      tip = element('div', view.level === 'high' ? 'tip high' : 'tip');
+      tip.setAttribute('role', 'status');
+      tip.setAttribute('aria-live', 'polite');
+      tip.append(element('p', 'title', view.title), element('p', 'summary', view.summary));
+      if (view.reasons.length > 0) {
+        const reasons = element('ul');
+        for (const reason of view.reasons) {
+          const item = element('li');
+          item.append(element('span', 'reason-title', reason.title));
+          if (reason.detail) item.append(element('span', 'reason-detail', reason.detail));
+          reasons.append(item);
+        }
+        tip.append(reasons);
+      }
+      tip.append(element('p', 'advice', view.advice));
+
+      const rect = boundingRect(anchor);
+      const width = Math.max(220, Math.min(380, win.innerWidth - 16));
+      const left = Math.min(Math.max(8, rect.left), Math.max(8, win.innerWidth - width - 8));
+      tip.style.width = `${width}px`;
+      tip.style.left = `${Math.round(left)}px`;
+      tip.style.top = `${Math.round(rect.bottom + 8)}px`;
+      root.append(tip);
+      const height = boundingRect(tip).height || 180;
+      if (rect.bottom + 8 + height > win.innerHeight && rect.top - 8 - height >= 0) {
+        tip.style.top = `${Math.round(rect.top - 8 - height)}px`;
+      }
+      return true;
+    }
+
     /** Removes everything and re-arms the one-time bubble (after an SPA navigation). */
     function reset() {
+      hideLinkTip();
       hideBubble();
       hide();
       bubbleShown = false;
@@ -281,7 +355,10 @@
       hide,
       warnField,
       reset,
+      showLinkTip,
+      hideLinkTip,
       isShown: () => banner !== null,
+      isLinkTipShown: () => tip !== null,
       /** The closed shadow root (reachable only from the extension's isolated world). */
       get shadowRoot() {
         return shadow;

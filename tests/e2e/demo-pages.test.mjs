@@ -5,7 +5,8 @@
  *   no images or logos, Traditional Chinese, no e-mail addresses;
  * - the behaviour of the shared demo.js and of the portal's port fix-up;
  * - that each page demonstrates what demo/sites/hosts.json claims, using the
- *   extension's real collector and engine in demo mode (tests/e2e/lib/offline-verdicts.mjs).
+ *   extension's real collector and engine in demo mode (tests/e2e/lib/offline-verdicts.mjs),
+ *   including the URL-only level of every real scam link of the hover demo (page L).
  */
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -15,7 +16,7 @@ import { describe, test } from 'node:test';
 import { JSDOM } from 'jsdom';
 
 import { loadHostMap } from '../../demo/lib/host-map.mjs';
-import { ROOT, demoVerdict, describeFindings } from './lib/offline-verdicts.mjs';
+import { FIXED_NOW, ROOT, demoVerdict, describeFindings, loadEngine } from './lib/offline-verdicts.mjs';
 
 const hostMap = loadHostMap();
 const SITES_DIR = path.join(ROOT, 'demo', 'sites');
@@ -127,6 +128,21 @@ describe('shared demo.js', () => {
     dom.window.close();
   });
 
+  test('external links cannot be opened by middle click, the context menu or dragging', () => {
+    const dom = load('<main><article><a data-demo-external href="https://newebpay2.online/"><span>連結</span></a></article><a href="/">站內</a></main>');
+    const { document, MouseEvent, Event } = dom.window;
+    for (const type of ['auxclick', 'contextmenu', 'dragstart']) {
+      const event = type === 'dragstart' ? new Event(type, { bubbles: true, cancelable: true }) : new MouseEvent(type, { bubbles: true, cancelable: true, button: 1 });
+      document.querySelector('span').dispatchEvent(event);
+      assert.equal(event.defaultPrevented, true, type);
+    }
+    assert.ok(document.querySelector('article > .demo-notice'), 'notice shown next to the message');
+    const local = new MouseEvent('click', { bubbles: true, cancelable: true });
+    document.querySelector('a[href="/"]').dispatchEvent(local);
+    assert.equal(local.defaultPrevented, false, 'same-site links still work');
+    dom.window.close();
+  });
+
   test('countdowns render as HH:MM:SS and invalid values are ignored', () => {
     const dom = load('<span id="a" data-demo-countdown="5400">x</span><span id="b" data-demo-countdown="abc">keep</span>');
     const { document } = dom.window;
@@ -167,6 +183,24 @@ describe('each demo page demonstrates what hosts.json claims (real collector + e
       for (const id of site.expectedFindings) assert.ok(ids(local).has(id), `missing finding ${id}: ${detail}`);
       if (site.kind === 'benign') assert.ok(['safe', 'low'].includes(local.level), 'a benign control must never warn');
     });
+  }
+
+  for (const site of hostMap.sites.filter((entry) => entry.hoverLinks.length > 0)) {
+    test(`${site.code}: the page carries exactly the hover links of hosts.json, and clicks on them are blocked`, () => {
+      const document = parse(site.site);
+      const links = [...document.querySelectorAll('a[data-hover-check]')];
+      assert.deepEqual(links.map((link) => link.getAttribute('href')).sort(), site.hoverLinks.map((link) => link.href).sort());
+      for (const link of links) assert.ok(link.hasAttribute('data-demo-external'), `${link.getAttribute('href')} must be click-blocked by demo.js`);
+      assert.ok(site.hoverLinks.some((link) => link.expectedLevel === 'high'), 'at least one high-risk link');
+      assert.ok(site.hoverLinks.some((link) => link.expectedLevel === 'safe'), 'at least one official control link');
+    });
+
+    for (const link of site.hoverLinks) {
+      test(`${site.code}: hovering ${link.href} -> ${link.expectedLevel} (URL only, real engine)`, () => {
+        const verdict = loadEngine().analyze({ url: link.href, context: { sensitivity: 'balanced', now: FIXED_NOW } });
+        assert.equal(verdict.level, link.expectedLevel, `${verdict.score}: ${describeFindings(verdict)}`);
+      });
+    }
   }
 
   test('the scam pages are recognisable from the URL alone only where the domain itself is suspicious', () => {

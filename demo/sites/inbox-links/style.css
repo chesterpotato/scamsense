@@ -1,0 +1,54 @@
+/* Page L: webmail inbox whose messages carry real, government-listed scam links (hover demo). */
+.topbar {
+  background: #00695c;
+}
+
+.inbox {
+  max-width: 760px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.intro {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #e0f2f1;
+  color: #004d40;
+}
+
+.mail {
+  margin: 0 0 16px;
+  padding: 16px 20px;
+  border: 1px solid #dadce0;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.mail header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #5f6368;
+  font-size: 14px;
+}
+
+.mail .from {
+  font-weight: 700;
+  color: #202124;
+}
+
+.mail h2 {
+  margin: 6px 0 8px;
+  font-size: 18px;
+}
+
+.mail p {
+  margin: 6px 0;
+}
+
+.mail .link {
+  color: #1a0dab;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}

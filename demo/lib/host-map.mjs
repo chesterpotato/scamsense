@@ -18,6 +18,7 @@ export const KINDS = Object.freeze(['scam', 'benign']);
 const SITE_DIR_PATTERN = /^[a-z0-9][a-z0-9-]{0,62}$/;
 const HOST_PATTERN = /^(?=.{1,253}$)[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)*$/;
 const FINDING_ID_PATTERN = /^[a-z0-9_]{1,64}$/;
+const HOVER_LINK_PATTERN = /^https:\/\/[a-z0-9.-]+\/$/;
 const SHARED_DIR = '_shared';
 
 /**
@@ -63,6 +64,27 @@ function checkLevels(value, where) {
     fail(`${where}: levels must be a non-empty subset of ${LEVELS.join(', ')}`);
   }
   return Object.freeze([...value]);
+}
+
+/**
+ * Links whose tooltip the page demonstrates: [{href, expectedLevel, note}], where href is
+ * the root URL of a real domain (https://<domain>/). Absent -> empty list.
+ */
+function checkHoverLinks(value, where) {
+  if (value === undefined) return Object.freeze([]);
+  if (!Array.isArray(value) || value.length === 0) fail(`${where}: must be a non-empty array`);
+  const seen = new Set();
+  return Object.freeze(value.map((link, index) => {
+    const at = `${where}[${index}]`;
+    if (link === null || typeof link !== 'object') fail(`${at}: not an object`);
+    if (typeof link.href !== 'string' || !HOVER_LINK_PATTERN.test(link.href)) fail(`${at}: href must look like https://<domain>/`);
+    if (link.href.includes('.localhost/')) fail(`${at}: hover links are real domains, not demo hosts`);
+    if (seen.has(link.href)) fail(`${at}: duplicate href ${link.href}`);
+    seen.add(link.href);
+    if (!LEVELS.includes(link.expectedLevel)) fail(`${at}: expectedLevel must be one of ${LEVELS.join(', ')}`);
+    if (typeof link.note !== 'string' || link.note.trim() === '') fail(`${at}: note is required`);
+    return Object.freeze({ href: link.href, expectedLevel: link.expectedLevel, note: link.note });
+  }));
 }
 
 /**
@@ -118,7 +140,8 @@ export function buildHostMap(json, sitesDir = DEFAULT_SITES_DIR) {
     // Level from the page content alone, i.e. before the 165 blocklist is synced.
     const heuristicLevels = raw.heuristicLevels === undefined ? null : checkLevels(raw.heuristicLevels, `${where}.heuristicLevels`);
     if (heuristicLevels && !blocklisted) fail(`${where}: heuristicLevels is only meaningful for a blocklisted page`);
-    const entry = Object.freeze({ ...raw, allowedLevels, expectedFindings: Object.freeze([...findings]), blocklisted, heuristicLevels, dir });
+    const hoverLinks = checkHoverLinks(raw.hoverLinks, `${where}.hoverLinks`);
+    const entry = Object.freeze({ ...raw, allowedLevels, expectedFindings: Object.freeze([...findings]), blocklisted, heuristicLevels, hoverLinks, dir });
     add(host, { site, dir, entry }, where);
     return entry;
   });

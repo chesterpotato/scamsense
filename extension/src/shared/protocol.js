@@ -8,8 +8,11 @@
  * service worker (GET_ALLOWLIST … SYNC_BLOCKLIST below), because only the worker holds
  * the engine (PSL) needed to reduce user input to a registrable domain.
  *
+ * CHECK_LINK (also additive) lets the top-frame content script ask for a URL-only verdict
+ * of a link the user is hovering, for the link tooltip; it never triggers a backend lookup.
+ *
  * Content scripts are classic scripts and cannot import this module; they use the same
- * literal strings ('SS_PAGE_SIGNALS', 'SS_REPORT', 'SS_RESCAN'), which
+ * literal strings ('SS_PAGE_SIGNALS', 'SS_REPORT', 'SS_RESCAN', 'SS_CHECK_LINK'), which
  * tests/unit/extension-static.test.mjs keeps in sync with this file.
  */
 
@@ -21,6 +24,7 @@ export const MSG = Object.freeze({
   LEAVE: 'SS_LEAVE',
   REPORT: 'SS_REPORT',
   CHECK_URL: 'SS_CHECK_URL',
+  CHECK_LINK: 'SS_CHECK_LINK',
   GET_STATS: 'SS_GET_STATS',
   EXPORT_STATS: 'SS_EXPORT_STATS',
   CLEAR_STATS: 'SS_CLEAR_STATS',

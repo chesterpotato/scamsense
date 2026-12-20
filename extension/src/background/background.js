@@ -15,8 +15,14 @@
  * registrable domain. It is therefore not put in the per-domain verdict cache (which would
  * block all of google.com for 24 h), "仍要前往" trusts only that page (trust.js), and such
  * hosts cannot be added to the permanent allowlist.
+ *
+ * Link warnings (addition to the spec): the content script sends the URL of a link the
+ * user is hovering (SS_CHECK_LINK). Only that URL string is analysed, locally, with the
+ * synced 165 list but WITHOUT backend reputation, so hovering never sends a domain
+ * anywhere. A high verdict goes into the verdict cache, so a click on that link is
+ * stopped by the onBeforeNavigate fast path before the page loads.
  */
-import { LEAVE_URL, MSG, PAGES, REPORT_KINDS } from '../shared/protocol.js';
+import { LEAVE_URL, MAX_CHECK_INPUT_LENGTH, MSG, PAGES, REPORT_KINDS } from '../shared/protocol.js';
 import { SETTINGS_KEY, backendPermissionPattern, loadSettings, normalizeSettings } from '../shared/settings.js';
 import { createBadge } from './badge.js';
 import { createBlocklist } from './blocklist.js';
@@ -426,6 +432,23 @@ export function createBackground({
     return { verdict: slimVerdict(verdict) };
   }
 
+  /**
+   * URL-only verdict of a link the user is hovering (link tooltip). The URL comes from
+   * the page, so it is only ever analysed as a string: no backend lookup, no navigation.
+   */
+  async function onCheckLink(message) {
+    if (!state.settings.protectionEnabled) return { skip: 'protection_disabled' };
+    const { url } = message;
+    if (typeof url !== 'string' || url.length > MAX_CHECK_INPUT_LENGTH || !isHttpUrl(url)) return { error: 'invalid_message' };
+    const host = parseHost(url);
+    if (host.skip) return { skip: host.reason };
+    const verdict = slimVerdict(analyze(url, null, null, await buildContext(host)));
+    const trusted = isTrustedPage(host, url);
+    if (verdict.level === 'high' && !trusted && !isSharedHost(host)) await verdictCache.set(host.registrableDomain, verdict);
+    const tip = !trusted && (verdict.level === 'medium' || verdict.level === 'high');
+    return { verdict: contentVerdict(verdict), tip };
+  }
+
   async function onAllowlistAdd(message) {
     const parsed = parseUserUrl(message.input);
     if (!parsed.ok) return { error: 'invalid_input', message: parsed.error };
@@ -497,6 +520,7 @@ export function createBackground({
     [MSG.LEAVE]: { from: ['warning'], handle: onLeave },
     [MSG.REPORT]: { from: ['popup', 'warning', 'content'], handle: onReport },
     [MSG.CHECK_URL]: { from: ['popup', 'options'], handle: onCheckUrl },
+    [MSG.CHECK_LINK]: { from: ['content'], handle: onCheckLink },
     [MSG.GET_STATS]: { from: ['options'], handle: () => ({ stats: stats.snapshot() }) },
     [MSG.EXPORT_STATS]: { from: ['options'], handle: onExportStats },
     [MSG.CLEAR_STATS]: { from: ['options'], handle: onClearStats },

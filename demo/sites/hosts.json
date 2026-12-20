@@ -1,5 +1,5 @@
 {
-  "$comment": "Host map of the ScamSense demo server (demo/server.mjs). Every host ends in .localhost, which Chrome resolves to 127.0.0.1; in demo mode the extension analyses the host without the .localhost suffix (analysedAs). allowedLevels is the contract checked by tests/e2e (benign controls may only be safe or low); expectedLevel is what the extension shows today; expectedFindings must all fire. All brand and shop names are text only, all other names are fictional.",
+  "$comment": "Host map of the ScamSense demo server (demo/server.mjs). Every host ends in .localhost, which Chrome resolves to 127.0.0.1; in demo mode the extension analyses the host without the .localhost suffix (analysedAs). allowedLevels is the contract checked by tests/e2e (benign controls may only be safe or low); expectedLevel is what the extension shows today; expectedFindings must all fire. hoverLinks (page L) lists real scam domains published by the Ministry of Digital Affairs that appear as links on the page, with the URL-only level the link tooltip must show; the page blocks every click, and the domains are only ever analysed as strings. All brand and shop names are text only, all other names are fictional.",
   "defaultPort": 8787,
   "portal": {
     "site": "portal",
@@ -129,6 +129,23 @@
       "blocklisted": true,
       "heuristicLevels": ["low", "medium"],
       "expectedFindings": ["blocklist_165"]
+    },
+    {
+      "code": "L",
+      "host": "mitao-mail.com.localhost",
+      "analysedAs": "mitao-mail.com",
+      "site": "inbox-links",
+      "kind": "benign",
+      "scenario": "滑鼠停留警告：模擬網頁信箱，信件裡的連結是數位發展部公告的真實詐騙網域（另有一則官方網址對照）；滑鼠停在連結上會跳出提示框，頁面本身安全，所有點擊都會被擋下",
+      "expectedLevel": "safe",
+      "allowedLevels": ["safe", "low"],
+      "expectedFindings": [],
+      "hoverLinks": [
+        { "href": "https://newebpay2.online/", "expectedLevel": "high", "note": "假冒藍新金流（數位部 2026-09-01 公告）；連結文字偽裝成官方網址" },
+        { "href": "https://shopee-tw-app.github.io/", "expectedLevel": "high", "note": "假冒蝦皮購物（數位部 2026-09-17 公告）" },
+        { "href": "https://mycard-520.com/", "expectedLevel": "medium", "note": "假冒 MyCard（數位部 2026-09-29 公告）" },
+        { "href": "https://shopee.tw/", "expectedLevel": "safe", "note": "對照：蝦皮購物官方網站，不跳提示" }
+      ]
     }
   ]
 }

@@ -8,6 +8,10 @@
  * - Re-sends once new password / card / OTP inputs appear later (debounced
  *   MutationObserver, at most 3 re-sends) and rescans after SPA navigations (SS_RESCAN)
  *   and back/forward-cache restores.
+ * - Link warnings: when the pointer rests on (or the keyboard focuses) a link to another
+ *   host for a moment, sends that link's URL to the worker (SS_CHECK_LINK) and shows a
+ *   tooltip next to it for a medium or high URL-only verdict. Hovering never loads the
+ *   link; the worker analyses the URL string locally (no backend lookup).
  *
  * Classic script: message types are literal strings kept in sync with
  * src/shared/protocol.js by tests/unit/extension-static.test.mjs. Defines
@@ -17,8 +21,10 @@
 (() => {
   'use strict';
 
-  const MESSAGE = Object.freeze({ PAGE_SIGNALS: 'SS_PAGE_SIGNALS', REPORT: 'SS_REPORT', RESCAN: 'SS_RESCAN' });
-  const DEFAULT_TIMING = Object.freeze({ resendDelayMs: 1500, rescanDelayMs: 500 });
+  const MESSAGE = Object.freeze({ PAGE_SIGNALS: 'SS_PAGE_SIGNALS', REPORT: 'SS_REPORT', RESCAN: 'SS_RESCAN', CHECK_LINK: 'SS_CHECK_LINK' });
+  const DEFAULT_TIMING = Object.freeze({ resendDelayMs: 1500, rescanDelayMs: 500, hoverDelayMs: 250 });
+  const MAX_LINK_URL_LENGTH = 2048;
+  const MAX_TIP_REASONS = 2;
   const MAX_RESENDS = 3;
   const MAX_INPUTS_CHECKED = 2000;
   const SENSITIVE_AUTOCOMPLETE = /^(?:cc-number|cc-csc|cc-exp(?:-month|-year)?|one-time-code)$/;
@@ -48,7 +54,7 @@
    * @param {typeof chrome.runtime} deps.runtime
    * @param {{collectPageSignals: Function}} deps.collector
    * @param {ReturnType<typeof ScamSenseBanner.create>} deps.banner
-   * @param {{resendDelayMs: number, rescanDelayMs: number}} [deps.timing]
+   * @param {{resendDelayMs: number, rescanDelayMs: number, hoverDelayMs?: number}} [deps.timing]
    */
   function createController({ doc, win, runtime, collector, banner, timing = DEFAULT_TIMING }) {
     // Document methods are taken from the prototypes: <img name="querySelectorAll"> or
@@ -58,6 +64,11 @@
     const documentElement = Object.getOwnPropertyDescriptor(DocumentProto, 'documentElement').get;
     const prerenderingGetter = Object.getOwnPropertyDescriptor(DocumentProto, 'prerendering')?.get;
     const listen = (target, type, handler, options) => win.EventTarget.prototype.addEventListener.call(target, type, handler, options);
+    const baseURI = Object.getOwnPropertyDescriptor(win.Node.prototype, 'baseURI').get;
+    const closest = (element, selector) => win.Element.prototype.closest.call(element, selector);
+    const getAttribute = (element, name) => win.Element.prototype.getAttribute.call(element, name);
+    const contains = (node, other) => win.Node.prototype.contains.call(node, other);
+    const hoverDelayMs = Number.isFinite(timing.hoverDelayMs) ? timing.hoverDelayMs : DEFAULT_TIMING.hoverDelayMs;
 
     let generation = 0;
     let resends = 0;
@@ -66,6 +77,9 @@
     let rescanTimer = null;
     let observer = null;
     let bannerActive = false;
+    let hoverTimer = null;
+    let hoverAnchor = null;
+    let hoverGeneration = 0;
 
     function countSensitiveInputs() {
       const inputs = querySelectorAll('input');
@@ -159,6 +173,7 @@
       resends = 0;
       knownSensitive = countSensitiveInputs();
       bannerActive = false;
+      clearLink();
       banner.reset();
       scan();
       observe();
@@ -169,8 +184,105 @@
       rescanTimer = win.setTimeout(rescan, timing.rescanDelayMs);
     }
 
+    // ---- link warnings ---------------------------------------------------------------
+
+    /**
+     * The link under `target` when it points to an http(s) URL on another host, with the
+     * fragment removed; null otherwise. Same-host links are covered by the page verdict.
+     */
+    function linkAt(target) {
+      if (!(target instanceof win.Element)) return null;
+      const anchor = closest(target, 'a[href], area[href]');
+      if (!anchor) return null;
+      const raw = String(getAttribute(anchor, 'href') ?? '').trim();
+      if (raw === '' || raw.length > MAX_LINK_URL_LENGTH) return null;
+      let url;
+      try {
+        url = new win.URL(raw, baseURI.call(doc));
+      } catch {
+        return null;
+      }
+      if (url.protocol !== 'http:' && url.protocol !== 'https:') return null;
+      if (url.host === win.location.host) return null;
+      url.hash = '';
+      return url.href.length > MAX_LINK_URL_LENGTH ? null : { anchor, url: url.href };
+    }
+
+    function linkTipView(verdict) {
+      const findings = Array.isArray(verdict.findings) ? verdict.findings : [];
+      const domain = String(verdict.unicodeRegistrableDomain || verdict.unicodeHostname || '');
+      const score = Number.isFinite(verdict.score) ? verdict.score : 0;
+      const high = verdict.level === 'high';
+      return {
+        level: high ? 'high' : 'medium',
+        title: high ? 'ScamSense 警告：這個連結很可能是詐騙網站' : 'ScamSense 提醒：這個連結可能是詐騙網站',
+        summary: `${String(verdict.levelLabel || '有風險')}・風險分數 ${score}／100・${domain}`,
+        reasons: findings
+          .filter((finding) => finding && typeof finding.title === 'string' && finding.title)
+          .slice(0, MAX_TIP_REASONS)
+          .map((finding) => ({ title: finding.title, detail: typeof finding.detail === 'string' ? finding.detail : '' })),
+        advice: '請不要點擊這個連結，也不要輸入任何資料。如有疑慮，請撥打 165 反詐騙專線。',
+      };
+    }
+
+    /** Forgets the pending or shown link warning. */
+    function clearLink() {
+      win.clearTimeout(hoverTimer);
+      hoverTimer = null;
+      hoverAnchor = null;
+      hoverGeneration += 1;
+      banner.hideLinkTip();
+    }
+
+    async function checkLink(link, generation) {
+      hoverTimer = null;
+      let response;
+      try {
+        response = await runtime.sendMessage({ type: MESSAGE.CHECK_LINK, url: link.url });
+      } catch {
+        return; // Extension reloaded or worker unavailable: never break the page.
+      }
+      if (generation !== hoverGeneration || hoverAnchor !== link.anchor) return;
+      const verdict = response && typeof response === 'object' ? response.verdict : null;
+      if (!verdict || response.tip !== true) return;
+      try {
+        banner.showLinkTip(link.anchor, linkTipView(verdict));
+      } catch {
+        // The page's DOM could not host the tooltip.
+      }
+    }
+
+    function watchLink(target) {
+      const link = linkAt(target);
+      if (!link || link.anchor === hoverAnchor) return;
+      clearLink();
+      hoverAnchor = link.anchor;
+      const generation = hoverGeneration;
+      hoverTimer = win.setTimeout(() => checkLink(link, generation), hoverDelayMs);
+    }
+
+    function onPointerOver(event) {
+      watchLink(event.target);
+    }
+
+    function onPointerOut(event) {
+      if (!hoverAnchor) return;
+      const next = event.relatedTarget;
+      if (next instanceof win.Node && contains(hoverAnchor, next)) return;
+      clearLink();
+    }
+
+    function onFocusOut(event) {
+      if (hoverAnchor && event.target instanceof win.Node && contains(hoverAnchor, event.target)) clearLink();
+    }
+
+    function onKeyDown(event) {
+      if (event.key === 'Escape' && hoverAnchor) clearLink();
+    }
+
     function onFocusIn(event) {
       if (bannerActive && isSensitiveField(event.target)) banner.warnField(event.target);
+      else watchLink(event.target);
     }
 
     function onMessage(message, sender) {
@@ -183,6 +295,12 @@
       scan();
       observe();
       listen(doc, 'focusin', onFocusIn, true);
+      listen(doc, 'focusout', onFocusOut, true);
+      listen(doc, 'mouseover', onPointerOver, true);
+      listen(doc, 'mouseout', onPointerOut, true);
+      listen(doc, 'keydown', onKeyDown, true);
+      listen(win, 'scroll', clearLink, { capture: true, passive: true });
+      listen(win, 'pagehide', clearLink);
       listen(win, 'pageshow', (event) => {
         if (event.persisted) scheduleRescan();
       });
@@ -199,8 +317,8 @@
         }
       },
       scan,
-      /** For tests: re-sends used so far, and whether the banner is active. */
-      state: () => ({ resends, bannerActive, observing: observer !== null }),
+      /** For tests: re-sends used so far, whether the banner is active, the watched link. */
+      state: () => ({ resends, bannerActive, observing: observer !== null, watchingLink: hoverAnchor !== null }),
     };
   }
 

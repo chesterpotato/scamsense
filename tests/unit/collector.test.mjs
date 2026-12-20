@@ -1,8 +1,8 @@
 /**
  * Content-script tests in jsdom: the page-signal collector (design spec §2.4) against
  * fixture pages and hostile documents, the in-page banner (closed shadow root, zh-TW,
- * accessible buttons) and the content-script controller (messages, banner, re-sends,
- * SPA rescans).
+ * accessible buttons, link tooltip) and the content-script controller (messages, banner,
+ * re-sends, SPA rescans, link warnings on hover).
  *
  * The classic scripts are run inside each jsdom window with vm.Script, exactly as they
  * are injected by Chrome (no bundling, no module system).
@@ -390,6 +390,35 @@ describe('banner: closed shadow root, zh-TW, accessible', () => {
     assert.equal(banner.warnField(field), true, 're-armed after reset');
   });
 
+  test('the link tooltip shows level, reasons and advice as text, and never takes pointer events', () => {
+    const { banner, document, dom } = setup('<body><a id="l" href="https://newebpay2.online/">連結</a></body>');
+    const tipView = {
+      level: 'high',
+      title: 'ScamSense 警告：這個連結很可能是詐騙網站',
+      summary: '高風險・風險分數 80／100・newebpay2.online',
+      reasons: [{ title: '網域與知名品牌官網極為相似', detail: '<img src=x onerror="globalThis.pwned=1">' }],
+      advice: '請不要點擊這個連結，也不要輸入任何資料。如有疑慮，請撥打 165 反詐騙專線。',
+    };
+    assert.equal(banner.showLinkTip(document.getElementById('l'), tipView), true);
+    assert.equal(banner.isLinkTipShown(), true);
+    const tip = banner.shadowRoot.querySelector('.tip');
+    assert.ok(tip.classList.contains('high'));
+    assert.equal(tip.getAttribute('role'), 'status');
+    assert.match(tip.textContent, /高風險・風險分數 80／100・newebpay2\.online/);
+    assert.match(tip.textContent, /網域與知名品牌官網極為相似/);
+    assert.match(tip.textContent, /165/);
+    assert.equal(tip.querySelectorAll('img, script, button').length, 0, 'text only, nothing to click');
+    assert.equal(dom.window.pwned, undefined);
+    assert.equal(banner.isShown(), false, 'the page banner is a separate element');
+
+    banner.showLinkTip(document.getElementById('l'), { ...tipView, level: 'medium', reasons: [] });
+    assert.equal(banner.shadowRoot.querySelectorAll('.tip').length, 1, 'replaced, not stacked');
+    assert.ok(!banner.shadowRoot.querySelector('.tip').classList.contains('high'));
+    banner.hideLinkTip();
+    assert.equal(banner.isLinkTipShown(), false);
+    assert.equal(document.querySelector('scamsense-banner'), null, 'host removed when nothing is shown');
+  });
+
   test('re-attaches when the page removes the host, and degrades without a body', () => {
     const { banner, document } = setup();
     banner.show(view);
@@ -588,6 +617,141 @@ describe('content script controller', () => {
     assert.equal(runtime.sent.length, 1);
     assert.equal(runtime.sent[0].type, 'SS_PAGE_SIGNALS');
     assert.equal(runtime.listeners.length, 1);
+  });
+
+  describe('link warnings on hover', () => {
+    const LINK_HIGH = {
+      verdict: {
+        level: 'high',
+        levelLabel: '高風險',
+        score: 80,
+        unicodeHostname: 'newebpay2.online',
+        unicodeRegistrableDomain: 'newebpay2.online',
+        findings: [
+          { id: 'lookalike_typo', severity: 'critical', title: '網域與知名品牌官網極為相似', detail: '與藍新金流官方網域只差 1 個字元。' },
+          { id: 'domain_pattern_model', severity: 'medium', title: '網域命名方式與已知詐騙網站相似', detail: '' },
+          { id: 'suspicious_tld', severity: 'medium', title: '使用詐騙網站常見的網域結尾', detail: '' },
+        ],
+      },
+      tip: true,
+    };
+    const LINKS = `<body>
+      <p id="text">文字 <a id="scam" href="https://newebpay2.online/#x"><b id="inner">更新資料</b></a></p>
+      <a id="safe" href="https://shopee.tw/">官方</a>
+      <a id="local" href="/orders">站內</a>
+      <a id="js" href="javascript:alert(1)">js</a>
+      <a id="mail" href="mailto:help">mail</a>
+    </body>`;
+    const pageRespond = (linkAnswer) => (message) => (message.type === 'SS_CHECK_LINK' ? linkAnswer(message) : { verdict: null, skip: 'x' });
+    const linkMessages = (runtime) => runtime.sent.filter((message) => message.type === 'SS_CHECK_LINK');
+
+    function hover(window, element, relatedTarget = null) {
+      element.dispatchEvent(new window.MouseEvent('mouseover', { bubbles: true, relatedTarget }));
+    }
+    function leave(window, element, relatedTarget) {
+      element.dispatchEvent(new window.MouseEvent('mouseout', { bubbles: true, relatedTarget }));
+    }
+    function linkSetup(answer = () => LINK_HIGH) {
+      const context = setup(LINKS, { respond: pageRespond(answer) });
+      context.controller.start();
+      return context;
+    }
+
+    test('resting on a link to another host asks for its URL (fragment removed) and shows the tooltip', async () => {
+      const { runtime, banner, window, document, controller } = linkSetup();
+      await sleep(0);
+      hover(window, document.getElementById('inner'));
+      assert.equal(controller.state().watchingLink, true);
+      assert.equal(linkMessages(runtime).length, 0, 'waits for the pointer to rest');
+      await sleep(320);
+      assert.deepEqual(json(linkMessages(runtime)), [{ type: 'SS_CHECK_LINK', url: 'https://newebpay2.online/' }]);
+      assert.equal(banner.isLinkTipShown(), true);
+      const text = banner.shadowRoot.querySelector('.tip').textContent;
+      assert.match(text, /這個連結很可能是詐騙網站/);
+      assert.match(text, /高風險・風險分數 80／100・newebpay2\.online/);
+      assert.equal(banner.shadowRoot.querySelectorAll('.tip li').length, 2, 'at most two reasons');
+      assert.equal(banner.isShown(), false, 'no page banner for a link');
+
+      leave(window, document.getElementById('inner'), document.getElementById('scam'));
+      assert.equal(banner.isLinkTipShown(), true, 'moving inside the link keeps the tooltip');
+      leave(window, document.getElementById('scam'), document.getElementById('text'));
+      assert.equal(banner.isLinkTipShown(), false);
+      assert.equal(controller.state().watchingLink, false);
+    });
+
+    test('same-host, non-http and quickly-left links are never sent', async () => {
+      const { runtime, window, document } = linkSetup();
+      await sleep(0);
+      for (const id of ['local', 'js', 'mail', 'text']) {
+        hover(window, document.getElementById(id));
+        await sleep(300);
+      }
+      hover(window, document.getElementById('scam'));
+      leave(window, document.getElementById('scam'), document.getElementById('text'));
+      await sleep(300);
+      assert.equal(linkMessages(runtime).length, 0);
+    });
+
+    test('no tooltip for safe links, failed messaging or a stale answer', async () => {
+      for (const answer of [
+        () => ({ verdict: { ...LINK_HIGH.verdict, level: 'safe', score: 0 }, tip: false }),
+        () => ({ skip: 'protection_disabled' }),
+        () => undefined,
+        () => Promise.reject(new Error('Extension context invalidated.')),
+      ]) {
+        const { banner, window, document } = linkSetup(answer);
+        await sleep(0);
+        hover(window, document.getElementById('safe'));
+        await sleep(300);
+        assert.equal(banner.isLinkTipShown(), false);
+      }
+
+      let release;
+      const { banner, window, document } = linkSetup(() => new Promise((resolve) => { release = resolve; }));
+      await sleep(0);
+      hover(window, document.getElementById('scam'));
+      await sleep(300);
+      leave(window, document.getElementById('scam'), document.body);
+      release(LINK_HIGH);
+      await sleep(0);
+      assert.equal(banner.isLinkTipShown(), false, 'the pointer left before the answer arrived');
+    });
+
+    test('keyboard focus shows the tooltip; Escape, blur and scrolling hide it', async () => {
+      const { banner, window, document } = linkSetup();
+      await sleep(0);
+      const scam = document.getElementById('scam');
+      scam.dispatchEvent(new window.FocusEvent('focusin', { bubbles: true }));
+      await sleep(300);
+      assert.equal(banner.isLinkTipShown(), true);
+      document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      assert.equal(banner.isLinkTipShown(), false);
+
+      hover(window, document.getElementById('safe'));
+      hover(window, scam);
+      await sleep(300);
+      assert.equal(banner.isLinkTipShown(), true);
+      scam.dispatchEvent(new window.FocusEvent('focusout', { bubbles: true }));
+      assert.equal(banner.isLinkTipShown(), false);
+
+      hover(window, document.getElementById('safe'));
+      hover(window, scam);
+      await sleep(300);
+      window.dispatchEvent(new window.Event('scroll'));
+      assert.equal(banner.isLinkTipShown(), false);
+    });
+
+    test('page-side clobbering of baseURI and closest does not break link warnings', async () => {
+      const context = setup('<body><img name="baseURI"><a id="scam" href="https://newebpay2.online/">x</a></body>', { respond: pageRespond(() => LINK_HIGH) });
+      context.controller.start();
+      await sleep(0);
+      const anchor = context.document.getElementById('scam');
+      anchor.closest = () => null;
+      hover(context.window, anchor);
+      await sleep(300);
+      assert.equal(linkMessages(context.runtime).length, 1);
+      assert.equal(context.banner.isLinkTipShown(), true);
+    });
   });
 
   test('isSensitiveField recognises password, card, CVV and one-time-code inputs', () => {

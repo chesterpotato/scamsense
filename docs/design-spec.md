@@ -531,10 +531,16 @@ worker validates `sender.id === chrome.runtime.id` and, per type, the sender kin
 | `SS_LEAVE` | warning page | `{token}` | navigates the tab to `chrome://newtab/` |
 | `SS_REPORT` | popup, warning page, content banner | `{kind: 'false_positive'\|'missed_scam', tabId?, token?}` | `{ok: true}` |
 | `SS_CHECK_URL` | popup / options | `{input}` (<= 2048 chars) | `{verdict}` or `{error}` |
+| `SS_CHECK_LINK` | content script (top frame) | `{url}` of the hovered link (http/https, <= 2048 chars) | `{verdict, tip}` or `{skip}` / `{error}` |
 | `SS_GET_STATS` / `SS_EXPORT_STATS` / `SS_CLEAR_STATS` | options | — | stats / export object |
 
 The service worker **never** trusts a URL inside a message for analysis: it uses
 `sender.tab.url` (content scripts) or re-parses user input (manual check).
+`SS_CHECK_LINK` is the one exception by design: its URL is a link on the page the user is
+hovering, analysed **as a string only** (URL rules, domain model and the local 165 hash
+list; never a backend lookup, never a navigation). `tip` is true for a medium or high
+verdict on a domain the user does not trust; a high verdict also enters the verdict
+cache, so a click on the link is stopped by the onBeforeNavigate fast path.
 
 ### 5.3 Service-worker flow
 

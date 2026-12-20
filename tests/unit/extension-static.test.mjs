@@ -204,6 +204,7 @@ describe('source hygiene (no injection sinks, no remote code, no secrets)', () =
     assert.equal(literal('PAGE_SIGNALS'), MSG.PAGE_SIGNALS);
     assert.equal(literal('REPORT'), MSG.REPORT);
     assert.equal(literal('RESCAN'), MSG.RESCAN);
+    assert.equal(literal('CHECK_LINK'), MSG.CHECK_LINK);
   });
 
   test('the package contains no API keys, private keys or hard-coded credentials', () => {

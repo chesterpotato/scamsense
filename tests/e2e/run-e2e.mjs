@@ -12,7 +12,9 @@
  *    badge / popup against the expectations, then the behaviour around the warning page
  *    ("仍要前往", "離開此網站", forged and foreign tokens, web pages cannot open it),
  *    the backend path of a manual check and the latency of first and cached visits.
- * 5. Writes the screenshots of docs/images/ (1280×800) and prints a summary table.
+ * 5. Hovers the real scam links of page L and checks the link tooltip (and that nothing
+ *    is sent to the reputation service).
+ * 6. Writes the screenshots of docs/images/ (1280×800) and prints a summary table.
  *    Exit code 0 = all checks passed, 1 = a check failed, 2 = the run could not start.
  *
  *   node tests/e2e/run-e2e.mjs [--headful] [--runs <n ≥ 10>] [--screenshots <dir> | --no-screenshots]
@@ -487,6 +489,51 @@ async function run(options) {
       return banner.texts.find((text) => text.includes('請小心'));
     });
 
+    // ---- link warnings on hover (page L) ------------------------------------------------
+    for (const site of hostMap.sites.filter((entry) => entry.hoverLinks.length > 0)) {
+      for (const link of site.hoverLinks) {
+        const warns = link.expectedLevel === 'medium' || link.expectedLevel === 'high';
+        await check('連結停留', `${site.code} 滑鼠停在 ${link.href} 上：${warns ? `跳出${LEVEL_TEXT[link.expectedLevel]}提示框` : '不跳提示'}`, async () => {
+          expect(visits[site.code], `缺少 ${site.code} 頁`);
+          const page = visits[site.code].page;
+          await page.bringToFront();
+          await page.mouse.move(5, 5);
+          await waitFor(async () => !(await readBanner(page)).present, { what: '先前的提示框消失' });
+          await page.hover(`a[data-hover-check][href="${link.href}"]`);
+          if (!warns) {
+            await sleep(800);
+            const state = await readBanner(page);
+            expect(!state.present, `安全連結跳出了提示框：${(state.texts ?? []).join('／')}`);
+            return '沒有提示框';
+          }
+          const tip = await waitFor(async () => {
+            const state = await readBanner(page);
+            return state.texts?.some((text) => text.includes('這個連結')) ? state : null;
+          }, { what: '連結提示框' });
+          expect(tip.shadowRootType === 'closed', `提示框不是 closed shadow root（${tip.shadowRootType}）`);
+          expect(tip.texts.some((text) => text.includes(LEVEL_TEXT[link.expectedLevel])), `提示框等級不是${LEVEL_TEXT[link.expectedLevel]}：${tip.texts.join('／')}`);
+          expect(tip.texts.some((text) => text.includes('165')), '提示框沒有 165 專線');
+          if (link === site.hoverLinks[0]) {
+            await saveShot(page, 'link-hover.png');
+            await saveFrame(page, 'frame-link-hover.png', '滑鼠停在詐騙連結上：還沒點就先警告', 3);
+          }
+          return tip.texts.find((text) => text.includes('風險分數'));
+        });
+      }
+
+      await check('連結停留', `${site.code} 點擊真實詐騙連結會被示範頁擋下，停留時也沒有送出任何網域`, async () => {
+        expect(visits[site.code], `缺少 ${site.code} 頁`);
+        const page = visits[site.code].page;
+        const before = page.url();
+        await page.click(`a[data-hover-check][href="${site.hoverLinks[0].href}"]`);
+        await sleep(500);
+        expect(page.url() === before, `頁面被導向 ${page.url()}`);
+        const lookups = stub.requests.filter((request) => request.path === '/api/v1/reputation');
+        expect(lookups.length === 0, `信譽查詢 ${lookups.length} 次`);
+        return '仍停留在示範頁；信譽查詢 0 次';
+      });
+    }
+
     await check('彈出視窗', '分頁停在警告頁時，彈出視窗說明「這是 ScamSense 的警告頁面。」', async () => {
       expect(visits.F && driver.isWarningUrl(visits.F.page.url()), '缺少停在警告頁的分頁（F）');
       const { popup, content } = await openPopup(visits.F.page, '#pp-verdict > *');
@@ -584,7 +631,7 @@ async function run(options) {
 
     if (options.screenshots) {
       await check('截圖', 'docs/images 截圖皆為 1280×800 PNG', async () => {
-        expect(screenshots.length === 4, `只產生 ${screenshots.length} 張截圖`);
+        expect(screenshots.length === 5, `產生了 ${screenshots.length} 張截圖，應為 5 張`);
         for (const shot of screenshots) {
           expect(shot.size?.width === 1280 && shot.size?.height === 800, `${path.basename(shot.file)} 是 ${shot.size?.width}×${shot.size?.height}`);
         }

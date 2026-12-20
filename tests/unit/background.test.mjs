@@ -923,6 +923,66 @@ describe('manual check, allowlist and caches (popup / options)', () => {
   });
 });
 
+describe('link warnings on hover (SS_CHECK_LINK)', () => {
+  const checkLink = (h, url, sender = contentSender(1, SAFE_URL)) => h.send({ type: MSG.CHECK_LINK, url }, sender);
+
+  test('only the top-frame content script may ask, with an http(s) URL of bounded length', async () => {
+    const h = await createHarness();
+    for (const sender of [POPUP, OPTIONS, warningSender(1), contentSender(1, SAFE_URL, { frameId: 2 })]) {
+      assert.deepEqual(await checkLink(h, SCAM_URL, sender), { error: 'forbidden' });
+    }
+    for (const url of [undefined, 42, '', 'javascript:alert(1)', 'mailto:x', 'file:///etc/passwd', 'cathaybk-login.com', `https://a.example/${'x'.repeat(2048)}`]) {
+      assert.deepEqual(await checkLink(h, url), { error: 'invalid_message' }, String(url).slice(0, 40));
+    }
+    assert.deepEqual(await checkLink(h, 'http://192.168.0.1/'), { skip: 'local_or_private' });
+  });
+
+  test('medium and high links get a tooltip, safe and official links do not', async () => {
+    const h = await createHarness();
+    const high = await checkLink(h, SCAM_URL);
+    assert.equal(high.tip, true);
+    assert.equal(high.verdict.level, 'high');
+    assert.equal(high.verdict.levelLabel, '高風險');
+    assert.equal(high.verdict.unicodeRegistrableDomain, 'cathaybk-login.com');
+    assert.ok(high.verdict.findings.length > 0 && !('url' in high.verdict));
+    assert.equal((await checkLink(h, MEDIUM_URL)).tip, true);
+    assert.equal((await checkLink(h, SAFE_URL)).tip, false);
+    assert.equal((await checkLink(h, 'https://www.cathaybk.com.tw/')).tip, false);
+  });
+
+  test('hovering never contacts the backend, even for links that would need reputation', async () => {
+    const routes = { '/api/v1/reputation': ({ body }) => jsonResponse(reputationJson(body.domain, { ageDays: 3 })) };
+    const h = await createHarness({ routes });
+    await checkLink(h, MEDIUM_URL);
+    await checkLink(h, SCAM_URL);
+    assert.equal(h.backendCalls().length, 0);
+  });
+
+  test('a hovered high-risk link is cached, so clicking it is blocked before the page loads', async () => {
+    const h = await createHarness();
+    await checkLink(h, 'https://cathaybk-login.com/promo');
+    const analyses = h.engine.calls.length;
+    assert.equal(await h.visit(2, SCAM_URL), false, 'navigation was redirected');
+    assert.equal(h.engine.calls.length, analyses, 'blocked from the cache');
+    const token = h.lastWarningToken(2);
+    const warning = await h.send({ type: MSG.GET_WARNING, token }, warningSender(2, token));
+    assert.equal(warning.source, 'verdict_cache');
+
+    await checkLink(h, MEDIUM_URL);
+    assert.equal((await h.send({ type: MSG.GET_STATUS }, OPTIONS)).verdictCacheSize, 1, 'medium links are not cached');
+  });
+
+  test('allowlisted domains and a disabled protection switch show no tooltip', async () => {
+    const h = await createHarness();
+    await h.send({ type: MSG.ALLOWLIST_ADD, input: 'suspicious-shop.top' }, OPTIONS);
+    assert.equal((await checkLink(h, MEDIUM_URL)).tip, false);
+
+    const off = await createHarness({ settings: { ...DEFAULT_SETTINGS, protectionEnabled: false } });
+    assert.deepEqual(await checkLink(off, SCAM_URL), { skip: 'protection_disabled' });
+    assert.equal(off.engine.calls.length, 0);
+  });
+});
+
 describe('shared hosts: pages anyone can publish on an official domain', () => {
   const SITES_URL = 'https://sites.google.com/view/cathay-refund/login?ref=sms';
   const OTHER_SITES_URL = 'https://sites.google.com/view/another-scam/';

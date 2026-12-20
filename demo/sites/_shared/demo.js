@@ -3,8 +3,9 @@
  *
  * - No form ever sends anything: every submit is cancelled and a notice is shown.
  *   The server's CSP (form-action 'none') blocks submissions even without this script.
- * - Elements marked data-demo-external (mock "LINE group" links, social-login buttons)
- *   never navigate; they only show a notice.
+ * - Elements marked data-demo-external (mock "LINE group" links, social-login buttons,
+ *   the real scam links of the hover demo) never navigate: clicks, middle clicks, the
+ *   context menu ("open in new tab") and dragging the link are all cancelled.
  * - Elements with data-demo-countdown="<seconds>" show a ticking HH:MM:SS countdown,
  *   the kind of pressure timer real scam pages use.
  *
@@ -33,12 +34,22 @@
     if (form instanceof HTMLFormElement) showNotice(form, FORM_NOTICE);
   }, true);
 
-  document.addEventListener('click', (event) => {
-    const target = event.target instanceof Element ? event.target.closest('[data-demo-external]') : null;
-    if (!target) return;
-    event.preventDefault();
-    showNotice(target.closest('form, section, main') || document.body, LINK_NOTICE);
-  }, true);
+  const externalTarget = (event) => (event.target instanceof Element ? event.target.closest('[data-demo-external]') : null);
+
+  for (const type of ['click', 'auxclick']) {
+    document.addEventListener(type, (event) => {
+      const target = externalTarget(event);
+      if (!target) return;
+      event.preventDefault();
+      showNotice(target.closest('form, section, article, main') || document.body, LINK_NOTICE);
+    }, true);
+  }
+
+  for (const type of ['contextmenu', 'dragstart']) {
+    document.addEventListener(type, (event) => {
+      if (externalTarget(event)) event.preventDefault();
+    }, true);
+  }
 
   const pad = (value) => String(value).padStart(2, '0');
   for (const element of document.querySelectorAll('[data-demo-countdown]')) {
