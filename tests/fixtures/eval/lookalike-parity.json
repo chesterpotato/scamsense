@@ -2,7 +2,7 @@
  "format": "scamsense-lookalike-parity",
  "formatVersion": 1,
  "note": "Registrable domains (strings only, never resolved) on which evaluation/tune_lookalike.py must equal engine.brandIndex.findLookalikes. Regenerate with `node evaluation/lib/parity-fixture.mjs`.",
- "brandsSha256": "d0c80e00c3068466e27cf39ce5ed5ecaa0d3dd50eea9a3db76cb9309720e2d62",
+ "brandsSha256": "10f1b83eb9d5744ea84d86f725d6be2033f1deb6bc06fc02425036e92ce31592",
  "origins": {
   "136y2qfi.cfd": "165:none",
   "1yahoo.help": "165:lookalike_typo",
@@ -22,7 +22,6 @@
   "amaron.com": "tranco:lookalike_typo",
   "amazonalexa.com": "tranco:lookalike_combo",
   "amazonaws.com": "edge",
-  "amazontrust.com": "tranco:lookalike_combo",
   "amazonvideo.com": "tranco:lookalike_combo",
   "ambitiouswq.top": "165:none",
   "apple-id-verify.com": "edge",
@@ -669,16 +668,6 @@
    }
   ],
   "amazonaws.com": [],
-  "amazontrust.com": [
-   {
-    "type": "lookalike_combo",
-    "brandId": "amazon",
-    "official": "amazon.com",
-    "token": "amazon",
-    "matched": "amazontrust",
-    "distance": 0
-   }
-  ],
   "amazonvideo.com": [
    {
     "type": "lookalike_combo",

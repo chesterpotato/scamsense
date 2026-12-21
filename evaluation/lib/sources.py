@@ -214,11 +214,30 @@ def read_moda_fraud_urls(path: Path) -> Iterator[RawEntry]:
         )
 
 
+import re
+from urllib.parse import urlsplit, urlunsplit
+
+_EMAIL_IN_PATH = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+
+def _redact_phishing_url(raw_url: str) -> str:
+    """Strip query/fragment and redact e-mail literals in the path (BE-07)."""
+    text = raw_url.strip()
+    try:
+        parts = urlsplit(text)
+    except ValueError:
+        return _EMAIL_IN_PATH.sub("[redacted]", text.split("?", 1)[0].split("#", 1)[0])
+    if not parts.scheme or not parts.netloc:
+        return _EMAIL_IN_PATH.sub("[redacted]", text.split("?", 1)[0].split("#", 1)[0])
+    clean_path = _EMAIL_IN_PATH.sub("[redacted]", parts.path)
+    return urlunsplit((parts.scheme, parts.netloc, clean_path, "", ""))
+
+
 def read_openphish(path: Path, snapshot_date: str) -> Iterator[RawEntry]:
     """OpenPhish community feed: one URL per line, no timestamps (``snapshot_date`` is used)."""
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.strip():
-            yield RawEntry(line, snapshot_date)
+            yield RawEntry(_redact_phishing_url(line), snapshot_date)
 
 
 def read_phishtank(path: Path) -> Iterator[RawEntry]:
@@ -232,7 +251,7 @@ def read_phishtank(path: Path) -> Iterator[RawEntry]:
             if row["verified"].strip().lower() != "yes":
                 continue
             yield RawEntry(
-                row["url"], _or_empty(datetime_to_date, row["submission_time"]),
+                _redact_phishing_url(row["url"]), _or_empty(datetime_to_date, row["submission_time"]),
                 category=_fix_mojibake(html.unescape(row["target"])),
             )
 

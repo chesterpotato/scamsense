@@ -42,6 +42,7 @@ describe('config: defaults (spec §2.6, §2.7, §3)', () => {
       apk_download: [15, 'medium'],
       null_links: [8, 'low'],
       meta_refresh_external: [5, 'low'],
+      taiwan_action: [70, 'high'],
       awareness_context: [-15, 'info'],
       blocklist_165: [100, 'critical'],
       safe_browsing: [100, 'critical'],

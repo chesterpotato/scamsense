@@ -127,7 +127,7 @@ describe('message routing and sender validation (spec §5.2)', () => {
       assert.deepEqual(await h.send({ type, token }, POPUP), { error: 'forbidden' }, type);
       assert.deepEqual(await h.send({ type, token }, pageSender(WARNING_PAGE)), { error: 'forbidden' }, `${type} without tab`);
     }
-    for (const type of [MSG.GET_STATS, MSG.EXPORT_STATS, MSG.CLEAR_STATS, MSG.GET_ALLOWLIST, MSG.ALLOWLIST_ADD, MSG.ALLOWLIST_REMOVE, MSG.CLEAR_CACHES, MSG.SYNC_BLOCKLIST]) {
+    for (const type of [MSG.GET_STATS, MSG.EXPORT_STATS, MSG.CLEAR_STATS, MSG.GET_ALLOWLIST, MSG.ALLOWLIST_ADD, MSG.ALLOWLIST_REMOVE, MSG.CLEAR_CACHES, MSG.SYNC_BLOCKLIST, MSG.RESET_BLOCKLIST]) {
       assert.deepEqual(await h.send({ type }, contentSender(1, SAFE_URL)), { error: 'forbidden' }, type);
       assert.deepEqual(await h.send({ type }, POPUP), { error: 'forbidden' }, type);
       assert.deepEqual(await h.send({ type }, warningSender(1)), { error: 'forbidden' }, type);
@@ -920,6 +920,31 @@ describe('manual check, allowlist and caches (popup / options)', () => {
     assert.equal((await h.send({ type: MSG.GET_STATUS }, POPUP)).verdictCacheSize, 0);
     await h.visit(2, SCAM_URL);
     assert.equal((await h.sendSignals(2, SCAM_URL)).ui.warning, true, 'session trust was cleared');
+  });
+
+  test('IP-literal phishing pages cache per-IP and "仍要前往" trusts only that IP without looping (EXT-07)', async () => {
+    const h = await createHarness({ engineFactory: createEngine, settings: { ...DEFAULT_SETTINGS, backendEnabled: false } });
+    const ipPhish = 'http://203.0.113.9/login';
+    const otherIp = 'http://198.51.100.7/readme';
+    const phishSignals = { ...signalsFor({ password: true }), title: '國泰世華銀行 網路銀行' };
+    await h.visit(1, ipPhish);
+    const blocked = await h.sendSignals(1, ipPhish, phishSignals);
+    assert.equal(blocked.verdict.level, 'high');
+    assert.equal(blocked.ui.warning, true);
+
+    // A different IP address must not hit a shared `null` verdict-cache key.
+    await h.visit(2, otherIp);
+    assert.equal(h.tabUpdates.some((u) => u.tabId === 2), false, 'other IP is not blocked by cached verdict');
+
+    // Proceeding on 203.0.113.9 trusts that IP for the session and does not loop.
+    const token = h.lastWarningToken(1);
+    const proceed = await h.send({ type: MSG.PROCEED, token }, warningSender(1, token));
+    assert.equal(proceed.url, ipPhish);
+    const updatesBefore = h.tabUpdates.length;
+    await h.visit(1, ipPhish);
+    assert.equal(h.tabUpdates.length, updatesBefore, 'revisiting trusted IP does not redirect back to warning');
+    const after = await h.sendSignals(1, ipPhish, phishSignals);
+    assert.equal(after.ui.warning, false);
   });
 });
 

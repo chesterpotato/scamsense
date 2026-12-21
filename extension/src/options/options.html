@@ -23,15 +23,15 @@
       <div class="toggles">
         <label class="toggle">
           <input type="checkbox" data-setting="protectionEnabled">
-          <span><strong>即時防護</strong><small>瀏覽時自動分析網頁，發現高風險網站時顯示警告頁。</small></span>
+          <span><strong>即時防護</strong><small>自動分析網頁及可見連結。滑鼠停留或用 Tab 選取可查核目的地，點選高風險連結時會先暫停跳轉。</small></span>
         </label>
         <label class="toggle">
           <input type="checkbox" data-setting="backendEnabled">
-          <span><strong>查詢網域信譽</strong><small>本機判斷已經可疑時，才把「網域名稱」送到信譽服務查詢註冊時間與 165 清單。</small></span>
+          <span><strong>查詢網域信譽</strong><small>本機分數已可疑（≥ 15 分）或頁面索取卡號、驗證碼等高敏資料時，才把「網域名稱」送到信譽服務查詢註冊時間與 165 清單；一般單純登入頁不外送。</small></span>
         </label>
         <label class="toggle">
           <input type="checkbox" data-setting="blocklistSyncEnabled">
-          <span><strong>同步 165 詐騙網站清單</strong><small>每 6 小時下載經過雜湊處理的清單，在本機比對，不會送出您瀏覽的網址。</small></span>
+          <span><strong>同步 165 詐騙網站清單</strong><small>內建主機清單隨時生效；同步後會一併比對最新下載的清單，每 6 小時自動更新。</small></span>
         </label>
         <label class="toggle">
           <input type="checkbox" data-setting="localStatsEnabled">
@@ -65,7 +65,10 @@
       <p class="hint">接受 https:// 網址，或本機測試用的 http://127.0.0.1 與 http://localhost。使用其他 https 網域時，Chrome 會請您授權連線到該網域。</p>
       <p class="status" id="op-backend-status" role="status"></p>
       <dl class="facts" id="op-blocklist"></dl>
-      <button type="button" id="op-sync">立即同步 165 清單</button>
+      <div class="buttons">
+        <button type="button" id="op-sync">立即同步 165 清單</button>
+        <button type="button" id="op-reset-blocklist">清除已同步清單</button>
+      </div>
     </section>
 
     <section class="card" aria-labelledby="op-allowlist-heading">
@@ -101,7 +104,7 @@
       <h2 id="op-privacy-heading">隱私聲明</h2>
       <ul>
         <li>網頁內容只在您的瀏覽器內分析，<strong>不會</strong>離開您的電腦。</li>
-        <li>只有在本機分析已經判定網站可疑時，才會把<strong>網域名稱</strong>（不含完整網址、路徑或網頁內容）傳送到信譽服務。</li>
+        <li>只有在本機分數已達可疑門檻（≥ 15 分）、頁面索取信用卡／簡訊驗證碼／身分證／銀行帳號，或密碼頁同時出現其他異常特徵（≥ 10 分）時，才會把<strong>網域名稱</strong>（不含完整網址、路徑或網頁內容）傳送到信譽服務；一般正常網站的單純密碼登入頁不會外送。</li>
         <li>165 詐騙網站清單以雜湊形式下載後在本機比對，不會送出您瀏覽的網址。</li>
         <li>統計資料只存在本機，只有您按下「匯出 JSON」時才會產生檔案，ScamSense 不會自動上傳。</li>
         <li>遇到可疑情況，請撥打 165 反詐騙諮詢專線，或前往 <a href="https://165.npa.gov.tw/" target="_blank" rel="noopener noreferrer">165 全民防騙網</a>。</li>

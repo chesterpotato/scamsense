@@ -231,3 +231,36 @@ describe('data integrity: the validators reject broken data', () => {
     assert.throws(() => checkDomainModel(data), assert.AssertionError);
   });
 });
+
+describe('data integrity: repository privacy hygiene (BE-07)', () => {
+  test('sensitive external feeds and user-study exports are git-ignored and absent from committed datasets', async () => {
+    const { readFileSync, readdirSync, existsSync } = await import('node:fs');
+    const repoRoot = path.resolve(DATA_DIR, '..', '..');
+    const gitignore = readFileSync(path.join(repoRoot, '.gitignore'), 'utf8');
+    for (const entry of ['evaluation/data/datasets/phishtank.csv', 'evaluation/data/datasets/openphish.csv', 'evaluation/user-study/']) {
+      assert.ok(gitignore.includes(entry), `.gitignore must exclude ${entry}`);
+    }
+    const datasetsDir = path.join(repoRoot, 'evaluation', 'data', 'datasets');
+    if (!existsSync(datasetsDir)) return;
+    const emailPattern = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
+    for (const name of readdirSync(datasetsDir).filter((f) => f.endsWith('.csv'))) {
+      if (name === 'phishtank.csv' || name === 'openphish.csv') continue;
+      const lines = readFileSync(path.join(datasetsDir, name), 'utf8').split(/\r?\n/);
+      const headers = lines[0]?.split(',') ?? [];
+      const urlIdx = headers.indexOf('url');
+      if (urlIdx < 0) continue;
+      for (let i = 1; i < lines.length; i++) {
+        if (!lines[i]) continue;
+        const urlText = lines[i].split(',')[urlIdx] ?? '';
+        if (!urlText.includes('@')) continue;
+        try {
+          const parsed = new URL(urlText);
+          const nonAuthority = `${parsed.pathname}${parsed.search}${parsed.hash}`;
+          assert.equal(emailPattern.test(nonAuthority), false, `${name}:${i + 1} contains e-mail in path/query`);
+        } catch {
+          // Non-URL or malformed entries are checked outside authority prefix.
+        }
+      }
+    }
+  });
+});

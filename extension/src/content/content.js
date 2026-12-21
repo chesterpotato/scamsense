@@ -173,9 +173,13 @@
       if (bannerActive && isSensitiveField(event.target)) banner.warnField(event.target);
     }
 
+    let fieldsTimer, fieldScans=0;
     function onMessage(message, sender) {
       if (!sender || sender.id !== runtime.id || sender.tab) return;
-      if (message && message.type === MESSAGE.RESCAN) scheduleRescan();
+      if (message?.type === MESSAGE.RESCAN) { fieldScans=0; scheduleRescan(); }
+      if (message?.type === 'SS_FIELDS_CHANGED' && fieldScans<8 && !fieldsTimer) {
+        fieldsTimer=win.setTimeout(()=>{ fieldsTimer=null; fieldScans++; scan(); },300);
+      }
     }
 
     function begin() {

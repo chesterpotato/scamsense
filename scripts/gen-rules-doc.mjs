@@ -46,7 +46,7 @@ export const CONDITIONS = {
   nonstandard_port: '網址指定 80、443 以外的連接埠（示範模式不計）。',
   domain_pattern_model: '網域模式模型（字元 n-gram 邏輯斯迴歸，以 165 詐騙網域與熱門網站訓練）算出的機率超過門檻；官方品牌網域不計。',
   // Page layer
-  brand_impersonation_form: '網頁在標題、og 標籤、前幾個標題或標誌圖片中自稱某品牌（最多 2 個品牌），但不是該品牌官網，且要求輸入密碼、信用卡號、簡訊驗證碼、身分證字號或銀行帳號。',
+  brand_impersonation_form: '網頁在標題、og 標籤、前幾個標題或標誌圖片中自稱某品牌（最多 2 個品牌；僅藏在不可見 og 標籤的多餘品牌不會抵銷可見品牌宣稱），但不是該品牌官網，且要求輸入密碼、信用卡號、簡訊驗證碼、身分證字號或銀行帳號。',
   brand_claim_unofficial: '網頁自稱某品牌（最多 2 個品牌）但不是官網，且沒有機敏欄位。',
   brand_mention_sensitive: '品牌只出現在內文（最多 2 個品牌），且頁面有機敏欄位。',
   lookalike_and_claim: '網址仿冒品牌 B，網頁內容也自稱或提到 B。',
@@ -61,11 +61,12 @@ export const CONDITIONS = {
   insecure_sensitive_form: '未加密的 http: 網頁卻有機敏欄位（示範模式不計）。',
   scam_phrases: '每個話術類別依命中的不同說法數計分：第 1 個給「首個」分、之後每個加「每個」分，最多到「上限」（見下表）。',
   scam_phrases_multi: '命中 3 個以上話術類別（「催促時限」不算）。',
-  contact_push: '有 LINE／Telegram／WhatsApp 連結，且出現投資、博弈或打工刷單用語。',
+  contact_push: '有 LINE／Telegram／WhatsApp 連結，且出現 2 個以上投資、博弈或打工刷單用語。',
   apk_download: '有 .apk 下載連結，且出現任何詐騙話術。',
   null_links: '有機敏欄位，且 10 個以上連結中一半以上點了不會前往任何頁面。',
   meta_refresh_external: '網頁設定自動跳轉到另一個可註冊網域。',
-  awareness_context: '出現 3 個以上新聞或防詐宣導用語（lexicon.json 的 awarenessTerms），例如新聞報導詐騙案例時，降低分數。',
+  taiwan_action: '短文中的台灣詐騙話術同時要求具體操作或交付敏感資料。頁面層只加到 70 分，避免與同一段話重複計分。',
+  awareness_context: '在可見標題或內文出現 3 個以上新聞或防詐宣導用語（lexicon.json 的 awarenessTerms；不可見 meta 標籤不計），例如新聞報導詐騙案例時，降低分數。',
   // Reputation layer
   blocklist_165: '網域在 165 詐騙網站清單中（本機雜湊比對，或後端查詢確認）。',
   safe_browsing: 'Google 安全瀏覽將網域列為危險網站。',
@@ -84,7 +85,7 @@ const LAYERS = [
   },
   {
     title: '頁面層（內容腳本擷取的頁面特徵，只在本機分析）',
-    ids: ['brand_impersonation_form', 'brand_claim_unofficial', 'brand_mention_sensitive', 'lookalike_and_claim', 'brand_resource_hotlink', 'sensitive_card', 'sensitive_card_full', 'sensitive_otp', 'sensitive_id', 'sensitive_password', 'sensitive_combo', 'cross_domain_form', 'insecure_sensitive_form', 'scam_phrases', 'scam_phrases_multi', 'contact_push', 'apk_download', 'null_links', 'meta_refresh_external', 'awareness_context'],
+    ids: ['brand_impersonation_form', 'brand_claim_unofficial', 'brand_mention_sensitive', 'lookalike_and_claim', 'brand_resource_hotlink', 'sensitive_card', 'sensitive_card_full', 'sensitive_otp', 'sensitive_id', 'sensitive_password', 'sensitive_combo', 'cross_domain_form', 'insecure_sensitive_form', 'scam_phrases', 'scam_phrases_multi', 'contact_push', 'apk_download', 'null_links', 'meta_refresh_external', 'taiwan_action', 'awareness_context'],
   },
   {
     title: '信譽層（只把網域送到後端查詢，且只在網站已可疑時）',

@@ -45,6 +45,7 @@ const PARAMS = {
   apk_download: {},
   null_links: { total: 14, nullCount: 11 },
   meta_refresh_external: { target: 'evil.example.net' },
+  taiwan_action: { reason: '以貸款為由要求先匯款。' },
   awareness_context: { examples: ['警方', '165反詐騙', '記者'] },
   blocklist_165: { domain: 'evil.top', sources: ['165_dns_suspended'] },
   safe_browsing: { domain: 'evil.top', threats: ['SOCIAL_ENGINEERING'] },

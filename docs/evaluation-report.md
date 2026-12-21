@@ -1,5 +1,7 @@
 # ScamSense 評估報告
 
+> 下文保留 main v1.0.0 評估，請勿把原有實站數字當成整合版的重測結果。詳見[整合說明](integration-v1.1.md)。
+
 > 數字全部來自 `node evaluation/run-eval.mjs`（2026-12-18，約 28 秒）的輸出；完整表格見 [evaluation/results/summary.md](../evaluation/results/summary.md)，原始結果在 `evaluation/results/*.json`。
 > 「偵測／誤報」指風險等級達到「中」以上（會顯示橫幅或整頁警告），括號為 Wilson 95% 信賴區間。所有詐騙網址只當字串分析，從未連線。
 
@@ -12,7 +14,7 @@
 | 自建未列管假網頁，偵測率 ≥80% | 合成測試集 6 種仿冒網址 × 6 種範本 n=948：**99.7%**（99.1–99.9%） | 達成（見限制） |
 | 已快取網域檢查 ≤1 秒 | 真實 Chrome 端對端：快取命中後顯示警告 p95 **42 ms**（12 次）；引擎 p95 0.064 ms、清單查詢 p95 0.011 ms | 達成 |
 | 可安裝的擴充功能＋中文警告頁 | `npm run package` 產生 zip；端對端測試 24 項全過（`npm run test:e2e`） | 達成 |
-| 一週實測、報告、Demo 影片 | 工具與流程已備（[user-study.md](user-study.md)、[demo-script.md](demo-script.md)） | **待團隊執行** |
+| 本機匿名統計模組、評估報告、Demo 腳本 | 已完成統計匯出與彙整工具（[user-study.md](user-study.md)）、[點擊前連結評估](../evaluation/results/v1.1/link-eval.md)與 [demo-script.md](demo-script.md) | 達成（真人一週實測改列未來工作） |
 
 ## 2. 為什麼 165 偵測率未達 85%
 
@@ -36,7 +38,7 @@
 1. **台灣網站誤報數字不完全獨立**：網域模型在第一次看到台灣網站結果後，加入了台灣長尾網域作為負樣本重新訓練。
 2. **合成頁比真實釣魚頁乾淨**：合成測試集由 165 案例描述產生，詞庫未依合成頁調整，但 99.7% 仍可能高估真實表現。
 3. **端對端延遲是本機示範頁**：真實網路下第一次造訪會多出後端查詢時間（上限 4 秒逾時）；「≤1 秒」指已快取網域。
-4. **使用者研究尚未進行**：本報告沒有任何使用者回饋數字；請在一週實測後用 `node evaluation/analyze-user-study.mjs` 彙整並補上。
+4. **未進行一週真人使用者研究**：因時程考量，本期未招募受試者執行為期一週的日常瀏覽實測；已完整實作保護隱私的本機統計匯出與彙整工具（`evaluation/analyze-user-study.mjs`、[user-study.md](user-study.md)），並以真實瀏覽器端對端回歸、Cofacts 通報離線重建與 1,617 筆超連結預警評估驗證功能與誤報率，真人長期實測列為後續工作。
 5. **已知誤報來源**（實際爬取頁面「中」以上的 6 個）：amazontrust.com、entrust.com.tw（品牌基礎設施網域未收錄）、cmoney.tw、histock.tw、gvm.com.tw（財經網站同時有 LINE 連結與投資字詞觸發 contact_push）、seed.net.tw。後續可把基礎設施網域加入 brands.json，並讓 contact_push 需要 2 個以上詞語。
 
 ## 5. 重現

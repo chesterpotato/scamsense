@@ -462,6 +462,23 @@
         } catch {
           state.truncated = true;
         }
+      } else {
+        // EXT-16: hidden inputs must not crowd out real password / card / OTP fields.
+        const rawType = (typeof control.type === 'string' ? control.type : dom.attr(control, 'type') || 'text').trim().toLowerCase();
+        if (rawType !== 'hidden') {
+          const hiddenIndex = signals.inputs.findIndex((entry) => entry.type === 'hidden');
+          if (hiddenIndex >= 0) {
+            try {
+              const described = describeControl(dom, control, index, labels, layout, state);
+              if (described.type !== 'hidden') {
+                signals.inputs.splice(hiddenIndex, 1);
+                signals.inputs.push(described);
+              }
+            } catch {
+              state.truncated = true;
+            }
+          }
+        }
       }
     }
   }

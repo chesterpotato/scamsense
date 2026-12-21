@@ -32,7 +32,7 @@ describe('engine: verdict shape (spec §2.5)', () => {
       assert.ok(Object.hasOwn(verdict, key), key);
     }
     assert.equal(verdict.engineVersion, ENGINE_VERSION);
-    assert.equal(ENGINE_VERSION, '1.0.0');
+    assert.equal(ENGINE_VERSION, '1.1.0');
     assert.equal(verdict.analyzedAt, '2026-12-18T00:00:00.000Z');
     assert.equal(typeof verdict.elapsedMs, 'number');
     assert.ok(Number.isInteger(verdict.score) && verdict.score >= 0 && verdict.score <= 100);
@@ -244,15 +244,23 @@ describe('engine: user-content hosts and platform domains (spec §4.1)', () => {
 });
 
 describe('engine: shouldQueryReputation (spec §2.8)', () => {
-  test('only for suspicious, non-official, non-demo hosts with a registrable domain', () => {
+  test('only for suspicious, non-official, non-demo hosts with a registrable domain (SS-CORE-04)', () => {
     assert.equal(analyze('https://cathaybk.net/', {}, urlOnly).needsReputation, true); // score 30
     assert.equal(analyze('https://example.com/', {}, urlOnly).needsReputation, false); // score 0
     assert.equal(analyze('https://www.cathaybk.com.tw/', {}, urlOnly).needsReputation, false);
     assert.equal(analyze('http://203.0.113.9/', {}, urlOnly).needsReputation, false); // no registrable domain
     const login = { inputs: [{ form: -1, type: 'password', visible: true }] };
     const quiet = analyze('https://example.com/login', { signals: login }, urlOnly);
-    assert.ok(quiet.score < 15);
-    assert.equal(quiet.needsReputation, true); // sensitive field
+    assert.equal(quiet.score, 3);
+    assert.equal(quiet.needsReputation, false); // bare HTTPS password login stays local
+    const suspiciousLogin = analyze('http://example.com/login', { signals: login }, urlOnly);
+    assert.ok(suspiciousLogin.score >= 10);
+    assert.equal(suspiciousLogin.needsReputation, true); // password + insecure_sensitive_form (or other anomaly)
+    const cardPage = analyze('https://example.com/pay', {
+      signals: { inputs: [{ form: -1, type: 'text', autocomplete: 'cc-number', visible: true }] },
+    }, urlOnly);
+    assert.ok(cardPage.score < 15);
+    assert.equal(cardPage.needsReputation, true); // high-risk financial field still queries
   });
 
   test('works on any object and rejects garbage', () => {
@@ -260,6 +268,8 @@ describe('engine: shouldQueryReputation (spec §2.8)', () => {
     assert.equal(q({ registrableDomain: 'x.com', score: 15 }), true);
     assert.equal(q({ registrableDomain: 'x.com', score: 14 }), false);
     assert.equal(q({ registrableDomain: 'x.com', score: 0, facts: { sensitive: { otp: 1 } } }), true);
+    assert.equal(q({ registrableDomain: 'x.com', score: 3, facts: { sensitive: { password: 1 } } }), false);
+    assert.equal(q({ registrableDomain: 'x.com', score: 10, facts: { sensitive: { password: 1 } } }), true);
     assert.equal(q({ registrableDomain: 'x.com', score: 0, facts: { sensitive: { cvv: 1 } } }), false);
     assert.equal(q({ registrableDomain: 'x.com', score: 90, officialBrand: { id: 'a' } }), false);
     assert.equal(q({ registrableDomain: 'x.com', score: 90, userAllowlisted: true }), false);

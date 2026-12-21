@@ -1,0 +1,13 @@
+a[data-scamsense-link="high"], a[data-scamsense-link="review"] {
+  text-decoration-line: underline !important;
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: .25em !important;
+}
+a[data-scamsense-link="high"] {
+  text-decoration-color: #d64027 !important;
+  text-decoration-style: wavy !important;
+}
+a[data-scamsense-link="review"] {
+  text-decoration-color: #cc7c00 !important;
+  text-decoration-style: dashed !important;
+}

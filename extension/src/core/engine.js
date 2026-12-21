@@ -32,7 +32,7 @@ import { createSkeletonizer } from './similarity.js';
 import { analyzeUrl, prepareTlds } from './url-analyzer.js';
 
 /** Version of the detection rules, reported in every Verdict. */
-export const ENGINE_VERSION = '1.0.0';
+export const ENGINE_VERSION = '1.1.0';
 
 function isPlainObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -103,9 +103,11 @@ export function createEngine(data, overrides) {
   }
 
   /**
-   * True when the domain should be sent to the reputation backend (spec §2.8):
-   * not official, not trusted by the user, not a demo host, has a registrable
-   * domain, and already looks suspicious or asks for sensitive data.
+   * True when the domain should be sent to the reputation backend (spec §2.8, SS-CORE-04):
+   * not official, not trusted by the user, not a demo host, has a registrable domain,
+   * and either already looks suspicious (`score >= minScore`), asks for financial/identity
+   * fields (`card`, `otp`, `nationalId`, `bankAccount`), or asks for a password alongside
+   * at least one other risk signal (`score >= minScoreWithPassword`).
    * @param {object} verdict
    * @returns {boolean}
    */
@@ -113,9 +115,16 @@ export function createEngine(data, overrides) {
     if (!isPlainObject(verdict)) return false;
     if (verdict.officialBrand || verdict.userAllowlisted === true || verdict.isDemo === true) return false;
     if (typeof verdict.registrableDomain !== 'string' || verdict.registrableDomain === '') return false;
-    if (typeof verdict.score === 'number' && verdict.score >= config.reputationQuery.minScore) return true;
+    const rq = config.reputationQuery;
+    const score = typeof verdict.score === 'number' ? verdict.score : 0;
+    if (score >= rq.minScore) return true;
     const sensitive = isPlainObject(verdict.facts) && isPlainObject(verdict.facts.sensitive) ? verdict.facts.sensitive : {};
-    return SENSITIVE_FORM_FIELDS.some((kind) => typeof sensitive[kind] === 'number' && sensitive[kind] > 0);
+    const directFields = rq.directSensitiveFields ?? SENSITIVE_FORM_FIELDS;
+    if (directFields.some((kind) => typeof sensitive[kind] === 'number' && sensitive[kind] > 0)) return true;
+    if (typeof sensitive.password === 'number' && sensitive.password > 0 && score >= (rq.minScoreWithPassword ?? rq.minScore)) {
+      return true;
+    }
+    return false;
   }
 
   /**
@@ -213,6 +222,7 @@ export function createEngine(data, overrides) {
     analyze,
     shouldQueryReputation,
     brandIndex,
+    psl,
     config,
     domainModelError,
     dataVersions: Object.freeze({

@@ -11,7 +11,7 @@
  * silence warnings for every other page on google.com. These page keys are kept in a
  * second session list.
  */
-import { isAsciiDomain, isHttpUrl } from './validate.js';
+import { isHostKey, isHttpUrl } from './validate.js';
 
 const SESSION_KEY = 'trustedDomains';
 const SESSION_PAGES_KEY = 'trustedPages';
@@ -22,7 +22,7 @@ const MAX_PAGE_KEY_LENGTH = 2048;
 export const MAX_ALLOWLIST_ENTRIES = 1000;
 
 function readDomainSet(value, max) {
-  return new Set((Array.isArray(value) ? value : []).filter(isAsciiDomain).slice(0, max));
+  return new Set((Array.isArray(value) ? value : []).filter(isHostKey).slice(0, max));
 }
 
 /**
@@ -89,7 +89,7 @@ export function createTrustStore({ session, local }) {
      * @returns {Promise<boolean>} false when `domain` is not a valid registrable domain
      */
     async trustForSession(domain) {
-      if (!isAsciiDomain(domain)) return false;
+      if (!isHostKey(domain)) return false;
       addRecent(sessionTrusted, domain, MAX_SESSION_ENTRIES);
       await session.set({ [SESSION_KEY]: [...sessionTrusted] });
       return true;
@@ -118,7 +118,7 @@ export function createTrustStore({ session, local }) {
      * @returns {Promise<{ok: true} | {ok: false, error: 'invalid_domain' | 'allowlist_full'}>}
      */
     async addToAllowlist(domain) {
-      if (!isAsciiDomain(domain)) return { ok: false, error: 'invalid_domain' };
+      if (!isHostKey(domain)) return { ok: false, error: 'invalid_domain' };
       if (!allowlist.has(domain) && allowlist.size >= MAX_ALLOWLIST_ENTRIES) {
         return { ok: false, error: 'allowlist_full' };
       }

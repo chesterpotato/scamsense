@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ScamSense 防詐偵測",
   "short_name": "ScamSense",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "即時偵測詐騙與釣魚網站，並用繁體中文說明可疑原因。網頁內容只在瀏覽器內分析。",
   "minimum_chrome_version": "120",
   "icons": {
@@ -34,6 +34,19 @@
   ],
   "optional_host_permissions": ["https://*/*"],
   "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content/link-ui.js", "src/content/links.js"],
+      "css": ["src/content/links.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content/frame.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    },
     {
       "matches": ["http://*/*", "https://*/*"],
       "js": ["src/content/collector.js", "src/content/banner.js", "src/content/content.js"],

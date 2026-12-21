@@ -1,0 +1,260 @@
+{
+  "source": "Cofacts 真的假的，CC BY-SA 4.0。沿用 GMN v0.5.0 節錄、改寫的測試案例。僅供離線測試，切勿開啟目的網址。",
+  "reportedLinks": [
+    {
+      "id": "link-mvdisg",
+      "cofactsId": "d6qchk5s0tos",
+      "reportedDate": "2026-11-20",
+      "category": "假交通違規罰鍰",
+      "snippet": "【警察局】超速違規 通知編號：交監字第 1142026096552 號。逾期未繳交者將移送強制執行，可透過線上繳費管道繳納：",
+      "label": "https://mvdisg.net/tw",
+      "href": "https://mvdisg.net/tw",
+      "in165": true,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-newebpay1",
+      "cofactsId": "263g4w7yy02v1",
+      "reportedDate": "2026-12-01",
+      "category": "假自動扣款取消",
+      "snippet": "溫馨提醒：您的訂單已啟用「連續訂購／週期性扣款服務」，系統將自動續約。不想被自動扣款？請點擊以下連結並輸入門號取消：",
+      "label": "https://newebpay1.shop/",
+      "href": "https://newebpay1.shop/",
+      "in165": true,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-einvoice-ku",
+      "cofactsId": "lZU-PJsBvuNcPglU_JDp",
+      "reportedDate": "2025-12-20",
+      "category": "假電子發票中獎",
+      "snippet": "恭喜您！您在 Yahoo奇摩購物開立的電子發票已中獎（五獎 1,000 元），請於期限前點擊連結完成載具歸戶領獎：",
+      "label": "https://einvoice-ku-natgov-tw.com/yahoo",
+      "href": "https://einvoice-ku-natgov-tw.com/yahoo",
+      "in165": true,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-haoping",
+      "cofactsId": "tp89icc3mzj4",
+      "reportedDate": "2026-09-01",
+      "category": "假好評刷單任務",
+      "snippet": "我是好評五星客服小咕，只要完成商家指定任務，即可領取 1500 體驗金，首先註冊帳號：",
+      "label": "https://haopingwuxing.com",
+      "href": "https://haopingwuxing.com/",
+      "in165": true,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-opayshub",
+      "cofactsId": "pC2rpp4BEY7yIwhpFZwQ",
+      "reportedDate": "2026-06-08",
+      "category": "假金流分期扣款",
+      "snippet": "歐付寶即將扣款通知：您的無卡分期訂單將於 72 小時內進行扣款 $3,250，點擊連結查詢帳單明細：",
+      "label": "https://opayshub.com/form.html",
+      "href": "https://opayshub.com/form.html",
+      "in165": true,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-newebpayglobal",
+      "cofactsId": "rC3rnJ4BEY7yIwhpnI59",
+      "reportedDate": "2026-06-06",
+      "category": "假藍新授權扣款",
+      "snippet": "NewebPay 藍新金流即將進行授權扣款！訂單金額 $14,980，如有任何問題請前往線上表單聯繫：",
+      "label": "https://newebpayglobal.com/form.html",
+      "href": "https://newebpayglobal.com/form.html",
+      "in165": true,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-ctbc-spoof",
+      "cofactsId": "QLJm7ZkBFga8s_RazQO_",
+      "reportedDate": "2025-10-16",
+      "category": "假銀行異常驗證（未列入 165）",
+      "snippet": "【中國信託商業銀行】偵測到您的信用卡帳戶存在異常登入活動，將於 48 小時內暫停部分交易功能，請造訪官方安全驗證頁面驗證帳戶：",
+      "label": "www.ctbcbank.com/verify-auth",
+      "href": "https://twctbtctbank.com/verify-auth",
+      "in165": false,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-taishin-typo",
+      "cofactsId": "eBnltJoBElZarx-VL59u",
+      "reportedDate": "2025-11-24",
+      "category": "假台新加綴近似網域（未列入 165）",
+      "snippet": "【台新銀行交易安全提醒】系統偵測到您的台新銀行帳戶有異常消費活動，已暫時限制交易功能，請點擊連結登入驗證帳戶：",
+      "label": "https://taishibnbank-tw.com/help",
+      "href": "https://taishibnbank-tw.com/help",
+      "in165": false,
+      "expectedLevel": "high"
+    },
+    {
+      "id": "link-cht-shortener",
+      "cofactsId": "3vmmpthsd9jop",
+      "reportedDate": "2026-08-25",
+      "category": "短網址隱藏點數到期釣魚（未列入 165）",
+      "snippet": "【中華電信通知】您的 5,340 會員點數即將到期，逾期清零，請立即點擊短網址登入兌換禮品：",
+      "label": "https://t.ly/cht-tw",
+      "href": "https://t.ly/cht-tw",
+      "in165": false,
+      "expectedLevel": "high"
+    }
+  ],
+  "unlistedReplayPages": [
+    {
+      "id": "replay-ctbc",
+      "cofactsId": "QLJm7ZkBFga8s_RazQO_",
+      "reportedDate": "2025-10-16",
+      "category": "假冒銀行帳戶異常釣魚（未在 165 名單）",
+      "url": "https://twctbtctbank.com/verify-auth",
+      "title": "【中國信託商業銀行】帳戶安全緊急通知",
+      "heading": "中國信託商業銀行｜信用卡安全驗證中心",
+      "body": "尊敬的客戶您好：本行於近期安全監測中，偵測到您的信用卡帳戶存在異常登入活動，該卡片將於 48 小時內暫停使用。請立即驗證以恢復帳戶正常使用，依指示輸入信用卡卡號與簡訊驗證碼。",
+      "fields": [
+        "card",
+        "otp"
+      ],
+      "actionLabel": "立即驗證帳戶",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-taishin",
+      "cofactsId": "eBnltJoBElZarx-VL59u",
+      "reportedDate": "2025-11-24",
+      "category": "假冒台新近似拼字網域（未在 165 名單）",
+      "url": "https://taishibnbank-tw.com/help",
+      "title": "台新銀行交易安全提醒",
+      "heading": "台新國際商業銀行｜帳戶身分驗證",
+      "body": "親愛的客戶您好：系統偵測到您的台新銀行網銀帳戶異常，已暫時鎖定部分交易功能。請於 24 小時內重新登入並完成身份驗證以恢復使用。",
+      "fields": [
+        "password",
+        "otp"
+      ],
+      "actionLabel": "驗證帳戶",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-einvoice",
+      "cofactsId": "0MFJYZoBWwAUNc5b4CYv",
+      "reportedDate": "2025-11-08",
+      "category": "假冒財政部電子發票載具歸戶（未在 165 名單）",
+      "url": "https://einvoice-carrier-query.top/verify",
+      "title": "財政部電子發票整合服務平台 - 中獎發票查詢",
+      "heading": "財政部電子發票整合服務平台",
+      "body": "本通知為財政部電子發票整合服務平台發送，您本期持有之載具中獎發票尚未完成歸戶退費設定。請點選載具中獎發票查詢，進入作業頁面後輸入您的信用卡號與簡訊驗證碼以完成領取獎金。",
+      "fields": [
+        "card",
+        "otp"
+      ],
+      "actionLabel": "填寫卡號領取",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-momo-invoice",
+      "cofactsId": "tKDsdJ0BoX_cNU7j5NR3",
+      "reportedDate": "2026-04-10",
+      "category": "假冒 momo 購物發票中獎綁卡（未在 165 名單）",
+      "url": "https://momo-invoice-award.shop/claim",
+      "title": "momo購物網 - 雲端電子發票中獎通知",
+      "heading": "momo購物｜雲端發票五獎領獎中心",
+      "body": "親愛的會員您好：恭喜您！您在 momo購物 消費的雲端電子發票已中獎（五獎 新臺幣 1,000 元）。請限時完成發票歸戶才能領取獎金，並輸入綁定信用卡號驗證，獎金將透過信用卡進行撥付處理。",
+      "fields": [
+        "card"
+      ],
+      "actionLabel": "立即驗證領獎",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-shopee-account",
+      "cofactsId": "2xu3labvlntez",
+      "reportedDate": "2026-12-17",
+      "category": "假冒蝦皮購物帳號凍結通知（未在 165 名單）",
+      "url": "https://shopee-tw-support.vip/security",
+      "title": "【蝦皮購物 支援中心】帳號安全防護提醒",
+      "heading": "蝦皮購物｜帳號異常活動與安全凍結通知",
+      "body": "系統安全機制偵測到您的蝦皮帳號異常，一筆高額數位商品訂單透過陌生裝置送出，系統將啟動帳戶凍結機制。請於今日 23:59 前重新登入驗證，或加入支援客服 LINE 協助止付。",
+      "fields": [
+        "password"
+      ],
+      "actionLabel": "驗證帳戶",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-cht-points",
+      "cofactsId": "10wc3n9ons1he",
+      "reportedDate": "2026-08-25",
+      "category": "假冒中華電信點數到期兌換（未在 165 名單）",
+      "url": "https://cht-ccm-tw.trj2.xyz/redeem",
+      "title": "中華電信網路門市 - 會員點數到期兌換",
+      "heading": "中華電信｜HamiPoint 積分到期清零通知",
+      "body": "尊敬的中華電信客戶，您有 5,340 會員點數將於今日即將到期，逾期歸零。請立即輸入信用卡與簡訊驗證碼完成小額補貼扣款與禮品兌換。",
+      "fields": [
+        "card",
+        "otp"
+      ],
+      "actionLabel": "立即付款兌換",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-post-parcel",
+      "cofactsId": "Ueygc5wBFWYyqTEo1w_T",
+      "reportedDate": "2026-02-19",
+      "category": "假冒中華郵政包裹補繳運費（未在 165 名單）",
+      "url": "https://twpost-parcel-track.top/pay",
+      "title": "中華郵政 - 包裹投遞狀態更新通知",
+      "heading": "中華郵政｜包裹配送滯留與補繳郵資",
+      "body": "親愛的客戶您好：您的包裹投遞失敗，目前因地址不詳及尚未支付配送費而被暫時保留，限時補繳運費 NT$38 後即可重新安排配送，逾時將予退回。",
+      "fields": [
+        "card"
+      ],
+      "actionLabel": "立即付款",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-myship-seller",
+      "cofactsId": "PzlZPKIBEY7yIwhpK0UM",
+      "reportedDate": "2026-12-03",
+      "category": "假冒 7-11 賣貨便金流轉帳驗證（未在 165 名單）",
+      "url": "https://myship-711-tw.shoopp.link/verify",
+      "title": "7-ELEVEN 賣貨便 - 訂單鎖定與金流驗證",
+      "heading": "7-ELEVEN 賣貨便｜賣家金流認證專區",
+      "body": "訂單鎖定提示：由於賣場未開通金流與誠信交易簽署導致買家無法完成訂購，請聯絡線上專員並操作網銀完成轉帳驗證以解除訂單鎖定，超時未處理將永久凍結帳戶。",
+      "fields": [],
+      "actionLabel": "轉帳驗證",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-post-iframe",
+      "cofactsId": "Ueygc5wBFWYyqTEo1w_T",
+      "reportedDate": "2026-02-19",
+      "category": "跨網域 iframe 嵌入刷卡表單之假郵局補費（未在 165）",
+      "url": "https://twpost-iframe-notice.top/track",
+      "title": "中華郵政 - 郵件配送異常通知",
+      "heading": "中華郵政｜國際包裹投遞保留通知",
+      "body": "您的包裹投遞失敗，因地址資訊不完整需補繳運費 NT$38，請於下方內嵌結帳視窗完成付款。",
+      "fields": [],
+      "actionLabel": "",
+      "iframeUrl": "https://pay-widget.checkout-embed.test/card",
+      "iframeFields": [
+        "card",
+        "otp"
+      ],
+      "iframeAction": "立即付款",
+      "expectedLevel": "high"
+    },
+    {
+      "id": "replay-myship-early",
+      "cofactsId": "PzlZPKIBEY7yIwhpK0UM",
+      "reportedDate": "2026-12-03",
+      "category": "假冒賣貨便前期引導加 LINE 頁（未索資、未在 165）",
+      "url": "https://myship-711-tw.shoopp.link/notice",
+      "title": "7-ELEVEN賣貨便-確認提交",
+      "heading": "訂單鎖定提示",
+      "body": "系統偵測到異常，訂單已被暫時鎖定。由於收件人尚未簽署《實名認證》導致訂單被鎖定，請聯絡線上客服 LINE 完成簽署後將自動解除，超時未處理將視為風險帳戶做永久凍結。",
+      "fields": [],
+      "actionLabel": "聯絡線上客服",
+      "expectedLevel": "review"
+    }
+  ]
+}

@@ -14,6 +14,8 @@
  */
 
 export const MSG = Object.freeze({
+  LINK_CHECK: 'SS_LINK_CHECK',
+  FRAME_FIELDS: 'SS_FRAME_FIELDS',
   PAGE_SIGNALS: 'SS_PAGE_SIGNALS',
   GET_TAB_VERDICT: 'SS_GET_TAB_VERDICT',
   GET_WARNING: 'SS_GET_WARNING',
@@ -30,6 +32,7 @@ export const MSG = Object.freeze({
   CLEAR_CACHES: 'SS_CLEAR_CACHES',
   GET_STATUS: 'SS_GET_STATUS',
   SYNC_BLOCKLIST: 'SS_SYNC_BLOCKLIST',
+  RESET_BLOCKLIST: 'SS_RESET_BLOCKLIST',
   /** Service worker -> content script (chrome.tabs.sendMessage) after an SPA navigation. */
   RESCAN: 'SS_RESCAN',
 });
@@ -49,5 +52,5 @@ export const PAGES = Object.freeze({
   OPTIONS: 'src/options/options.html',
 });
 
-/** Where "離開此網站" sends the tab. */
-export const LEAVE_URL = 'chrome://newtab/';
+/** Where "離開此網站" sends the tab (cross-browser & offline safe). */
+export const LEAVE_URL = 'about:blank';
