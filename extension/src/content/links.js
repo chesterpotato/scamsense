@@ -3,7 +3,7 @@
   'use strict';
   const ui=globalThis.ScamLinkUI;
   const runtime=chrome.runtime;
-  const queue=new Map(), visible=new Set(), replay=new WeakSet();
+  const queue=new Map(), visible=new Set();
   let cache=new WeakMap(), generation=0, active=0, enabled=true, scheduled=false;
   let hovering, timer, hoverId=0;
   function read(a) {
@@ -158,16 +158,20 @@
     if(!enabled || !runtime.id || e.defaultPrevented || !e.cancelable ||
        (e.type==='auxclick'?e.button!==1:e.button!==0)) return;
     const a=anchor(e);
-    if(!a || replay.has(a)) return;
+    if(!a) return;
     const r=read(a);
     if(!r) return;
     hide();
     const id=++active, source=location.href, target=a.target || document.querySelector('base[target]')?.target || '';
     const separate=e.ctrlKey || e.metaKey || e.shiftKey || e.button===1 ||
       (target && !['_self','_top','_parent'].includes(target.toLowerCase()));
+    // Only links already classified as high risk are held back (synchronously, from the
+    // preview cache). Every other click, including links not classified yet, goes through
+    // untouched, so site scripts and single-page-app routers keep working and nobody waits;
+    // the background fast path (165 lists, high-risk cache) and the page scan still catch
+    // the destination before or right after it loads.
     const saved=cached(a,r);
-    if(saved && saved.result?.level!=='high' && saved.result?.listed!==null) return;
-    // Cold clicks must pause synchronously, before the first asynchronous message.
+    if(!saved || saved.result?.level!=='high') return;
     e.preventDefault();e.stopImmediatePropagation();
     const unchanged=()=>a.isConnected && location.href===source && read(a)?.key===r.key;
     function proceed() {
@@ -177,15 +181,7 @@
       if(a.hasAttribute('download')) next.download=a.download;
       next.click();
     }
-    const result=saved?saved.result:await enqueue(a,r);
-    if((enabled && id!==active) || !unchanged()) return;
-    if(enabled && (result?.level==='high' || result?.listed===null)) ui.confirm(result,proceed);
-    else if(enabled && !cached(a,r)) ui.confirm({host:r.item.host,score:0,level:'review',listed:null,reasons:[]},proceed);
-    else if(separate) proceed();
-    else {
-      replay.add(a);
-      try {a.click();} finally {replay.delete(a);}
-    }
+    if(id===active && unchanged()) ui.confirm(saved.result,proceed);
   }
   addEventListener('click',intercept,true);
   addEventListener('auxclick',intercept,true);

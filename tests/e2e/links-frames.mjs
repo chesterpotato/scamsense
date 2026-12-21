@@ -166,15 +166,21 @@ try {
   await page.keyboard.press('Escape');await page.waitForSelector(modal,{hidden:true});
   await page.click(first,{button:'middle'});await page.waitForSelector(modal);
   await page.keyboard.press('Escape');await page.waitForSelector(modal,{hidden:true});
-  await page.evaluate(selector=>{
-    const a=document.querySelector(selector).cloneNode(true);
-    a.id='late';a.removeAttribute('data-scamsense-link');
+  // A link that is not classified as high risk is never held back: the click goes
+  // through at once (no dialog, no delay), so site scripts and routers keep working.
+  const plain=inbox+(inbox.includes('?')?'&':'?')+'plain=1';
+  // The harness aborts every request except the inbox, so the navigation request for
+  // this harmless URL proves the click was not held; it is not a reported-link attempt.
+  const before=attempts;
+  const sent=page.waitForRequest(r=>r.url()===plain,{timeout:2000});
+  await page.evaluate(href=>{
+    const a=document.createElement('a');a.id='plain';a.href=href;a.textContent='plain';
     document.body.prepend(a);a.click();
-  },first);
-  await page.waitForSelector(modal);
-  await page.evaluate(()=>{document.getElementById('late').href='https://www.post.gov.tw/';});
-  await page.keyboard.press('Tab');await page.keyboard.press('Enter');
-  await page.waitForSelector(modal,{hidden:true});
+  },plain).catch(()=>{});
+  await sent;
+  await sleep(100);attempts=before;
+  await page.goto(inbox,{waitUntil:'domcontentloaded'});
+  await page.waitForSelector(first+'[data-scamsense-link=high]');
   await sleep(160);assert.equal(attempts,0);assert.equal(page.url(),inbox);
   await setOptions({protectionEnabled:false});
   await page.waitForSelector('a[data-scamsense-link]',{hidden:true});
@@ -182,7 +188,7 @@ try {
   await page.waitForSelector(first+'[data-scamsense-link=high]');
   await page.close();
   output.observedTargetRequests=attempts;
-  console.log('PASS',output.links.length,'clicks, hover, keyboard, middle, cold click, stale link, protection toggle');
+  console.log('PASS',output.links.length,'clicks, hover, keyboard, middle, unclassified click passes, protection toggle');
   for(const item of dataset.unlistedReplayPages){
     const {page:p,id}=await tab(item.url);
     const warning=base+'warning/warning.html#';
