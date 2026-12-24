@@ -37,3 +37,6 @@ dist/
 
 # PhishTank URLs can contain e-mail addresses; re-download with npm run eval:fetch
 evaluation/data/datasets/phishtank.csv
+
+# Live study: screenshots and page text of real scam sites
+evaluation/live-study/

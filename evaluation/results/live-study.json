@@ -1,0 +1,708 @@
+{
+  "meta": {
+    "seed": "scamsense-live-2026-12-22",
+    "since": "2026-11-01",
+    "poolSize": 3107,
+    "n": 500,
+    "sampledAt": "2026-12-22T04:59:47.057Z",
+    "engineVersion": "1.1.0",
+    "reportEngineVersion": "1.1.0"
+  },
+  "agreement": {
+    "people": 3,
+    "revised": 6,
+    "decided": 33,
+    "firstRound": {
+      "compared": 30,
+      "pairs": 90,
+      "agreed": 48
+    },
+    "compared": 30,
+    "pairs": 90,
+    "agreed": 72,
+    "conflicts": []
+  },
+  "sampled": 500,
+  "visited": 500,
+  "loaded": 320,
+  "failures": {
+    "dns": 152,
+    "timeout": 22,
+    "connection": 3,
+    "tls": 3
+  },
+  "labels": {
+    "scam": 184,
+    "gone": 131,
+    "other": 2,
+    "unsure": 3,
+    "unlabelled": 0
+  },
+  "scam": {
+    "url": {
+      "low": {
+        "k": 124,
+        "n": 184,
+        "rate": 0.673913,
+        "ci95": [
+          0.603224,
+          0.737489
+        ]
+      },
+      "medium": {
+        "k": 45,
+        "n": 184,
+        "rate": 0.244565,
+        "ci95": [
+          0.1881,
+          0.311478
+        ]
+      },
+      "high": {
+        "k": 0,
+        "n": 184,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.020451
+        ]
+      }
+    },
+    "page": {
+      "low": {
+        "k": 139,
+        "n": 184,
+        "rate": 0.755435,
+        "ci95": [
+          0.688522,
+          0.8119
+        ]
+      },
+      "medium": {
+        "k": 64,
+        "n": 184,
+        "rate": 0.347826,
+        "ci95": [
+          0.282756,
+          0.41912
+        ]
+      },
+      "high": {
+        "k": 8,
+        "n": 184,
+        "rate": 0.043478,
+        "ci95": [
+          0.022193,
+          0.083436
+        ]
+      }
+    }
+  },
+  "scamOrUnsure": {
+    "url": {
+      "low": {
+        "k": 127,
+        "n": 187,
+        "rate": 0.679144,
+        "ci95": [
+          0.609211,
+          0.741865
+        ]
+      },
+      "medium": {
+        "k": 45,
+        "n": 187,
+        "rate": 0.240642,
+        "ci95": [
+          0.184989,
+          0.306735
+        ]
+      },
+      "high": {
+        "k": 0,
+        "n": 187,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.020129
+        ]
+      }
+    },
+    "page": {
+      "low": {
+        "k": 142,
+        "n": 187,
+        "rate": 0.759358,
+        "ci95": [
+          0.693265,
+          0.815011
+        ]
+      },
+      "medium": {
+        "k": 64,
+        "n": 187,
+        "rate": 0.342246,
+        "ci95": [
+          0.278031,
+          0.412811
+        ]
+      },
+      "high": {
+        "k": 8,
+        "n": 187,
+        "rate": 0.042781,
+        "ci95": [
+          0.021835,
+          0.082134
+        ]
+      }
+    }
+  },
+  "byCategory": {
+    "資訊服務": {
+      "k": 54,
+      "n": 127,
+      "rate": 0.425197,
+      "ci95": [
+        0.342655,
+        0.512131
+      ]
+    },
+    "金融保險": {
+      "k": 6,
+      "n": 46,
+      "rate": 0.130435,
+      "ci95": [
+        0.061178,
+        0.256659
+      ]
+    },
+    "釣魚網站": {
+      "k": 1,
+      "n": 6,
+      "rate": 0.166667,
+      "ci95": [
+        0.030053,
+        0.563503
+      ]
+    },
+    "電子商務": {
+      "k": 2,
+      "n": 4,
+      "rate": 0.5,
+      "ci95": [
+        0.150039,
+        0.849961
+      ]
+    },
+    "政府機構與國營事業": {
+      "k": 1,
+      "n": 1,
+      "rate": 1,
+      "ci95": [
+        0.206549,
+        1
+      ]
+    }
+  },
+  "findings": {
+    "domain_pattern_model": 148,
+    "suspicious_tld": 133,
+    "scam_phrases_contact_push": 44,
+    "scam_phrases_romance_prize": 17,
+    "scam_phrases_investment": 16,
+    "scam_phrases_multi": 13,
+    "scam_phrases_shopping": 12,
+    "scam_phrases_gambling_crypto": 10,
+    "scam_phrases_urgency": 7,
+    "digit_heavy": 6,
+    "free_hosting": 5,
+    "sensitive_password": 4,
+    "brand_impersonation_form": 2,
+    "sensitive_id": 2,
+    "lookalike_combo": 1,
+    "brand_claim_unofficial": 1
+  },
+  "missed": [
+    {
+      "domain": "xjsnbyn[.]top",
+      "score": 38
+    },
+    {
+      "domain": "klmzzi[.]space",
+      "score": 10
+    },
+    {
+      "domain": "synapselattice[.]top",
+      "score": 18
+    },
+    {
+      "domain": "gefinantw[.]cc",
+      "score": 38
+    },
+    {
+      "domain": "tiosbui[.]top",
+      "score": 38
+    },
+    {
+      "domain": "k3qwnp[.]xyz",
+      "score": 35
+    },
+    {
+      "domain": "xtdbfk[.]xyz",
+      "score": 35
+    },
+    {
+      "domain": "mbztaz[.]xyz",
+      "score": 15
+    },
+    {
+      "domain": "irylis[.]com",
+      "score": 0
+    },
+    {
+      "domain": "dbv[.]autos",
+      "score": 15
+    },
+    {
+      "domain": "dpxxch[.]website",
+      "score": 28
+    },
+    {
+      "domain": "za1or-fun[.]shop",
+      "score": 37
+    },
+    {
+      "domain": "sslim[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "zhenpindian[.]top",
+      "score": 13
+    },
+    {
+      "domain": "oynn[.]asia",
+      "score": 22
+    },
+    {
+      "domain": "kkafn[.]xyz",
+      "score": 25
+    },
+    {
+      "domain": "nzdhck[.]top",
+      "score": 28
+    },
+    {
+      "domain": "abyias[.]beer",
+      "score": 32
+    },
+    {
+      "domain": "1a711tw47[.]skin",
+      "score": 22
+    },
+    {
+      "domain": "01jenny[.]autos",
+      "score": 25
+    },
+    {
+      "domain": "mitradetie[.]com",
+      "score": 20
+    },
+    {
+      "domain": "pgyydh[.]xyz",
+      "score": 25
+    },
+    {
+      "domain": "wazqin[.]space",
+      "score": 10
+    },
+    {
+      "domain": "mubevapd[.]xyz",
+      "score": 20
+    },
+    {
+      "domain": "ijgnis[.]asia",
+      "score": 32
+    },
+    {
+      "domain": "mosadra[.]com",
+      "score": 9
+    },
+    {
+      "domain": "rnzly[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "zbedbw[.]xyz",
+      "score": 25
+    },
+    {
+      "domain": "gvsrl35[.]cn",
+      "score": 0
+    },
+    {
+      "domain": "jhgtjf[.]top",
+      "score": 38
+    },
+    {
+      "domain": "burydr[.]top",
+      "score": 33
+    },
+    {
+      "domain": "vellrorise[.]com",
+      "score": 9
+    },
+    {
+      "domain": "revenuing[.]net",
+      "score": 0
+    },
+    {
+      "domain": "breathnook[.]store",
+      "score": 12
+    },
+    {
+      "domain": "bluawaterdataopen[.]com",
+      "score": 0
+    },
+    {
+      "domain": "xibquv[.]space",
+      "score": 20
+    },
+    {
+      "domain": "lkoqqy[.]com",
+      "score": 19
+    },
+    {
+      "domain": "dbcsgc[.]asia",
+      "score": 32
+    },
+    {
+      "domain": "sdrivy[.]beer",
+      "score": 32
+    },
+    {
+      "domain": "lizizi[.]store",
+      "score": 32
+    },
+    {
+      "domain": "ioopooi[.]top",
+      "score": 38
+    },
+    {
+      "domain": "safepayearnu[.]top",
+      "score": 38
+    },
+    {
+      "domain": "axpivg[.]xyz",
+      "score": 25
+    },
+    {
+      "domain": "tzuvqex[.]space",
+      "score": 20
+    },
+    {
+      "domain": "lsimplr[.]store",
+      "score": 32
+    },
+    {
+      "domain": "humadeyl[.]com",
+      "score": 10
+    },
+    {
+      "domain": "jingdianyi[.]store",
+      "score": 32
+    },
+    {
+      "domain": "haiguangxinxi[.]com",
+      "score": 8
+    },
+    {
+      "domain": "qosswalrr[.]com",
+      "score": 9
+    },
+    {
+      "domain": "ycasino[.]shop",
+      "score": 22
+    },
+    {
+      "domain": "uuwya[.]xyz",
+      "score": 25
+    },
+    {
+      "domain": "lttuyn[.]com",
+      "score": 10
+    },
+    {
+      "domain": "shacy[.]xyz",
+      "score": 38
+    },
+    {
+      "domain": "goldgool[.]com",
+      "score": 0
+    },
+    {
+      "domain": "md04xk[.]top",
+      "score": 28
+    },
+    {
+      "domain": "sounab[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "twzhe[.]com",
+      "score": 19
+    },
+    {
+      "domain": "yrqurp[.]com",
+      "score": 0
+    },
+    {
+      "domain": "mytdhzy[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "lerqovian[.]com",
+      "score": 10
+    },
+    {
+      "domain": "hwwsdg[.]xyz",
+      "score": 35
+    },
+    {
+      "domain": "nrhoyrv[.]com",
+      "score": 9
+    },
+    {
+      "domain": "pqbart[.]xyz",
+      "score": 15
+    },
+    {
+      "domain": "bjdsnwp[.]com",
+      "score": 0
+    },
+    {
+      "domain": "vybaxvix[.]space",
+      "score": 10
+    },
+    {
+      "domain": "udafcb[.]xyz",
+      "score": 15
+    },
+    {
+      "domain": "fitwiop-vip[.]com",
+      "score": 29
+    },
+    {
+      "domain": "rqvxqh[.]website",
+      "score": 38
+    },
+    {
+      "domain": "oworrj[.]com",
+      "score": 19
+    },
+    {
+      "domain": "szfxlbzle[.]shop",
+      "score": 22
+    },
+    {
+      "domain": "fcebqiv[.]space",
+      "score": 20
+    },
+    {
+      "domain": "dclszx[.]asia",
+      "score": 32
+    },
+    {
+      "domain": "aszcoe[.]top",
+      "score": 38
+    },
+    {
+      "domain": "cyjbkj[.]icu",
+      "score": 32
+    },
+    {
+      "domain": "gotolailoan[.]com",
+      "score": 0
+    },
+    {
+      "domain": "alsexlabr[.]com",
+      "score": 10
+    },
+    {
+      "domain": "tnjylt[.]asia",
+      "score": 32
+    },
+    {
+      "domain": "ladieskinprotection[.]com",
+      "score": 0
+    },
+    {
+      "domain": "pbfajc[.]asia",
+      "score": 32
+    },
+    {
+      "domain": "wanesion[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "inwxfv[.]asia",
+      "score": 32
+    },
+    {
+      "domain": "andzhr[.]website",
+      "score": 18
+    },
+    {
+      "domain": "podai[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "spdretf7[.]com",
+      "score": 10
+    },
+    {
+      "domain": "beytfa[.]xyz",
+      "score": 15
+    },
+    {
+      "domain": "noddles[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "liankonge[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "webr-herd[.]wiki",
+      "score": 15
+    },
+    {
+      "domain": "bfdcx[.]com",
+      "score": 10
+    },
+    {
+      "domain": "baobaola[.]store",
+      "score": 32
+    },
+    {
+      "domain": "x0qjwp[.]study",
+      "score": 32
+    },
+    {
+      "domain": "cvvdgsdv[.]top",
+      "score": 38
+    },
+    {
+      "domain": "nvosv[.]top",
+      "score": 38
+    },
+    {
+      "domain": "mysown[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "sicxyz[.]asia",
+      "score": 32
+    },
+    {
+      "domain": "healthy-slim[.]online",
+      "score": 5
+    },
+    {
+      "domain": "yesqti1y[.]top",
+      "score": 28
+    },
+    {
+      "domain": "rbrh[.]cloud",
+      "score": 5
+    },
+    {
+      "domain": "kqum[.]beer",
+      "score": 22
+    },
+    {
+      "domain": "calvireqo[.]com",
+      "score": 10
+    },
+    {
+      "domain": "oandcis[.]com",
+      "score": 22
+    },
+    {
+      "domain": "tqwtchz[.]com",
+      "score": 0
+    },
+    {
+      "domain": "wpxvqtc[.]online",
+      "score": 15
+    },
+    {
+      "domain": "mvdhjt[.]xyz",
+      "score": 25
+    },
+    {
+      "domain": "bitxxe[.]com",
+      "score": 30
+    },
+    {
+      "domain": "vbbdfshbs[.]top",
+      "score": 38
+    },
+    {
+      "domain": "lxvno[.]shop",
+      "score": 32
+    },
+    {
+      "domain": "moneyoba[.]xyz",
+      "score": 38
+    },
+    {
+      "domain": "rcktmi[.]asia",
+      "score": 22
+    },
+    {
+      "domain": "oieanw[.]xyz",
+      "score": 35
+    },
+    {
+      "domain": "byextw1[.]com",
+      "score": 20
+    },
+    {
+      "domain": "osnsa[.]top",
+      "score": 38
+    },
+    {
+      "domain": "freshes-airbreathe[.]com",
+      "score": 0
+    },
+    {
+      "domain": "novlexo[.]com",
+      "score": 9
+    },
+    {
+      "domain": "yuuhdhsbfs[.]top",
+      "score": 38
+    },
+    {
+      "domain": "uvghxbgxe24[.]top",
+      "score": 38
+    },
+    {
+      "domain": "cvcjtr[.]com",
+      "score": 0
+    },
+    {
+      "domain": "pcpsgd[.]website",
+      "score": 28
+    },
+    {
+      "domain": "eokuwgas[.]xyz",
+      "score": 38
+    },
+    {
+      "domain": "nuvqez[.]space",
+      "score": 0
+    }
+  ]
+}

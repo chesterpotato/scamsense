@@ -20,6 +20,8 @@
     "eval:synthetic": "node evaluation/build-synthetic.mjs",
     "eval:crawl": "node evaluation/crawl.mjs",
     "eval": "node evaluation/run-eval.mjs",
+    "eval:live": "node evaluation/live-study.mjs",
+    "eval:live-selftest": "node evaluation/live-study.mjs selftest",
     "eval:links": "node evaluation/eval-links.mjs",
     "docs:rules": "node scripts/gen-rules-doc.mjs",
     "package": "node scripts/package-extension.mjs"

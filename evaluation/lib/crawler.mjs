@@ -193,7 +193,7 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
  * @param {{chromePath: string, profileRoot: string}} options
  * @returns {Promise<{browser: object, userAgent: string, profileDir: string, close: () => Promise<void>}>}
  */
-export async function launchBrowser(puppeteer, { chromePath, profileRoot }) {
+export async function launchBrowser(puppeteer, { chromePath, profileRoot, extraArgs = [] }) {
   const profileDir = await mkdtemp(path.join(profileRoot, 'scamsense-crawl-'));
   // "Preload pages" off: no DNS prefetch / preconnect for links on visited pages.
   await mkdir(path.join(profileDir, 'Default'), { recursive: true });
@@ -210,7 +210,7 @@ export async function launchBrowser(puppeteer, { chromePath, profileRoot }) {
       headless: true,
       pipe: true,
       userDataDir: profileDir,
-      args: ['--no-first-run', '--no-default-browser-check', '--use-mock-keychain', '--disable-extensions', '--disable-sync', '--disable-notifications', '--mute-audio'],
+      args: ['--no-first-run', '--no-default-browser-check', '--use-mock-keychain', '--disable-extensions', '--disable-sync', '--disable-notifications', '--mute-audio', ...extraArgs],
     });
     const cdp = await browser.target().createCDPSession();
     await cdp.send('Browser.setDownloadBehavior', { behavior: 'deny' });
@@ -236,11 +236,14 @@ async function preparePage(browser, userAgent, guard) {
   await page.setRequestInterception(true);
   page.on('request', (request) => {
     if (request.isInterceptResolutionHandled()) return;
-    if (isListedUrl(request.url(), guard.scamHosts)) {
+    if (guard.blockRequest?.(request.url())) {
+      guard.blockedRequests += 1;
+      request.abort('blockedbyclient').catch(() => {});
+    } else if (isListedUrl(request.url(), guard.scamHosts)) {
       guard.blockedRequests += 1;
       if (request.isNavigationRequest() && request.frame() === page.mainFrame()) guard.mainFrameBlocked = true;
       request.abort('blockedbyclient').catch(() => {});
-    } else if (BLOCKED_RESOURCE_TYPES.has(request.resourceType())) {
+    } else if ((guard.blockedResourceTypes ?? BLOCKED_RESOURCE_TYPES).has(request.resourceType())) {
       request.abort('blockedbyclient').catch(() => {});
     } else {
       request.continue().catch(() => {});
@@ -256,9 +259,13 @@ async function preparePage(browser, userAgent, guard) {
  * @param {{dataset: string, domain: string, url: string}} target
  * @param {object} [options]
  * @param {Set<string>} [options.scamHosts]  hosts / domains never to be requested
+ * @param {Set<string>} [options.blockedResourceTypes]  default: images, media, fonts
+ * @param {(url: string) => boolean} [options.blockRequest]  extra requests to abort
+ * @param {boolean} [options.httpFallback]  also try http:// when https:// cannot connect
+ * @param {(page: object, record: object) => Promise<void>} [options.afterCollect]  runs once signals were collected (live study: screenshot)
  * @returns {Promise<object>} crawl record {dataset, domain, url, finalUrl, status, contentType, timedOut, signals, error, errorKind, attempts, blockedRequests, elapsedMs}
  */
-export async function crawlOne(browser, userAgent, target, { timeoutMs = DEFAULTS.timeoutMs, settleMs = DEFAULTS.settleMs, collectTimeoutMs = DEFAULTS.collectTimeoutMs, expression, scamHosts = new Set(), state = {} } = {}) {
+export async function crawlOne(browser, userAgent, target, { timeoutMs = DEFAULTS.timeoutMs, settleMs = DEFAULTS.settleMs, collectTimeoutMs = DEFAULTS.collectTimeoutMs, expression, scamHosts = new Set(), state = {}, blockedResourceTypes, blockRequest, httpFallback = false, afterCollect } = {}) {
   const started = Date.now();
   const record = { dataset: target.dataset, domain: target.domain, url: target.url, finalUrl: null, status: null, contentType: null, timedOut: false, signals: null, error: null, errorKind: null, attempts: [], blockedRequests: 0 };
   if (isListedUrl(target.url, scamHosts)) {
@@ -267,9 +274,10 @@ export async function crawlOne(browser, userAgent, target, { timeoutMs = DEFAULT
   const candidates = [target.url];
   const { hostname } = new URL(target.url);
   if (!hostname.startsWith('www.') && new URL(target.url).pathname === '/') candidates.push(`https://www.${hostname}/`);
+  if (httpFallback && target.url.startsWith('https:')) candidates.push(target.url.replace(/^https:/, 'http:'));
 
   let page = null;
-  const guard = { scamHosts, blockedRequests: 0, mainFrameBlocked: false };
+  const guard = { scamHosts, blockedRequests: 0, mainFrameBlocked: false, blockedResourceTypes, blockRequest };
   try {
     for (const url of candidates) {
       if (page !== null) await page.close().catch(() => {});
@@ -317,6 +325,7 @@ export async function crawlOne(browser, userAgent, target, { timeoutMs = DEFAULT
       }
       try {
         record.signals = await collectInIsolatedWorld(page, expression, collectTimeoutMs);
+        if (afterCollect) await afterCollect(page, record);
       } catch (error) {
         record.error = shortMessage(error);
         record.errorKind = record.timedOut ? 'timeout' : 'collector';
